@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 18,
+    "slug": "chile",
+    "name": "Chile",
+    "region": "Latin America",
+    "regionOrder": 4,
+    "sortOrder": 1,
+    "flagImage": "/assets/flags/chile.png",
+    "eyebrow": "COUNTRY PAGE  /  CHILE",
+    "h1": "Finished medicines for Chile",
+    "intro": "Zeovus Health offers finished pharmaceutical formulations from India for Chilean distributors and institutional buyers. For an oral generic, our offer identifies the medicine, strength, release form and pack size so the buyer can assess the proposed product against the purchase specification.",
+    "supplyHeading": "Choosing the formulation for a Chilean order",
+    "supplyBody": "An immediate-release tablet and a prolonged-release tablet can carry the same generic name. We identify the release form in the quotation and confirm which product-specific equivalence evidence is available before agreeing the order.",
+    "regulatoryHeading": "ISP registration and therapeutic equivalence",
+    "regulatoryBody": "Chile’s Instituto de Salud Pública (ISP) registers medicines for distribution in Chile. Where the ISP requires proof of therapeutic equivalence, the evidence must cover the relevant formulation. We can provide the registration dossier and applicable equivalence documentation for the product offered.",
+    "ctaText": "Discuss a Chilean product requirement",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"ISP Chile pharmaceutical registration\",\"url\":\"https://www.ispch.cl/anamed/medicamentos/registro-sanitario-de-productos-farmaceuticos/\"},{\"label\":\"ISP Chile therapeutic equivalence\",\"url\":\"https://www.ispch.cl/anamed/bioequivalencia/\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/chile/",
+    "metaTitle": "Finished Pharmaceutical Formulations for Chile | Zeovus Health",
+    "metaDescription": "Explore finished generics from India for Chile. Review release form, pack size, ISP registration and applicable therapeutic equivalence evidence with Zeovus Health.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.334Z",
+    "updatedAt": "2026-12-14T13:51:32.334Z",
+    "references": [
+      {
+        "label": "ISP Chile pharmaceutical registration",
+        "url": "https://www.ispch.cl/anamed/medicamentos/registro-sanitario-de-productos-farmaceuticos/"
+      },
+      {
+        "label": "ISP Chile therapeutic equivalence",
+        "url": "https://www.ispch.cl/anamed/bioequivalencia/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 14,
+    "slug": "sri-lanka",
+    "name": "Sri Lanka",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 5,
+    "flagImage": "/assets/flags/sri-lanka.png",
+    "eyebrow": "COUNTRY PAGE  /  SRI LANKA",
+    "h1": "Pharmaceutical exports to Sri Lanka",
+    "intro": "Zeovus Health supplies finished formulations to Sri Lanka for distributor and institutional requirements. We handle commercial packs and tender orders where the same medicine may be purchased in stages against one award.",
+    "supplyHeading": "Deliveries against an institutional order",
+    "supplyBody": "A single tender line can call for several deliveries. We agree the quantity in each instalment, the pack count and the remaining shelf life at receipt, giving the buyer a schedule it can use to manage stock.",
+    "regulatoryHeading": "Sri Lankan market requirements",
+    "regulatoryBody": "Supply follows the National Medicines Regulatory Authority (NMRA) product registration and applicable overseas-site approval. Regulatory samples follow the separate sample import licence process.",
+    "ctaText": "Request a Sri Lanka supply quotation",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Sri Lanka NMRA overseas manufacturing sites\",\"url\":\"https://www.nmra.gov.lk/pages/manufacturing-sites\"},{\"label\":\"Sri Lanka NMRA sample import requirements\",\"url\":\"https://www.nmra.gov.lk/announcements/applying-sample-import-license-of-medicines\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/sri-lanka/",
+    "metaTitle": "Pharmaceutical Supplier for Sri Lanka | Zeovus Health",
+    "metaDescription": "Zeovus Health exports finished medicines from India to Sri Lanka for distributors and institutional buyers, including tenders with phased deliveries.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.330Z",
+    "updatedAt": "2026-12-14T13:51:32.330Z",
+    "references": [
+      {
+        "label": "Sri Lanka NMRA overseas manufacturing sites",
+        "url": "https://www.nmra.gov.lk/pages/manufacturing-sites"
+      },
+      {
+        "label": "Sri Lanka NMRA sample import requirements",
+        "url": "https://www.nmra.gov.lk/announcements/applying-sample-import-license-of-medicines"
+      }
+    ]
+  }
+}

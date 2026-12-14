@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "data": {
+    "id": 11,
+    "slug": "nepal",
+    "name": "Nepal",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 2,
+    "flagImage": "/assets/flags/nepal.png",
+    "eyebrow": "COUNTRY PAGE  /  NEPAL",
+    "h1": "Pharmaceutical exports from India to Nepal",
+    "intro": "Zeovus Health supplies Nepalese distributors with finished pharmaceutical formulations from India. We can supply established strengths on repeat orders and discuss opening quantities when a distributor adds a new presentation to its range.",
+    "supplyHeading": "Replenishment by strength",
+    "supplyBody": "A buyer may need regular volumes of one tablet strength and a smaller quantity of another. We quote the presentations individually so the order reflects the demand for each medicine.",
+    "regulatoryHeading": "Nepalese market requirements",
+    "regulatoryBody": "The Department of Drug Administration (DDA) distinguishes overseas company registration from the product licence and import recommendation. We match the medicine supplied to the authorised strength and dosage form.",
+    "ctaText": "Nepal pharmaceutical supply enquiries",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Nepal DDA medicine registration guidance\",\"url\":\"https://www.dda.gov.np/download/Medicine%20registration%20guidance.pdf\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/nepal/",
+    "metaTitle": "Pharmaceutical Supplier for Nepal | Zeovus Health",
+    "metaDescription": "Finished pharmaceutical exports to Nepal from India. Zeovus Health supplies distributors with commercial packs, opening quantities and repeat orders.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.327Z",
+    "updatedAt": "2026-12-14T13:51:32.327Z",
+    "references": [
+      {
+        "label": "Nepal DDA medicine registration guidance",
+        "url": "https://www.dda.gov.np/download/Medicine%20registration%20guidance.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "slug": "country-supply-guides-published-across-twenty-markets",
+      "title": "Zeovus Health publishes 20 country pharmaceutical supply guides",
+      "category": "Market Access",
+      "excerpt": "New regional guides outline commercial pack structures, quotation units, and national regulatory registration pathways across Africa, CIS, Asia, and Latin America.",
+      "body": "Zeovus Health has published dedicated market supply guides covering twenty export destinations across Africa, CIS, Asia, and Latin America. Each guide explains how finished medicines are quoted by strength, dosage form, and commercial pack alongside official registration references from local regulatory authorities.",
+      "imageUrl": "/assets/editorial/export-logistics.jpg",
+      "publishedAt": "2026-11-28T09:00:00.000Z",
+      "isPublished": true,
+      "metaTitle": "Zeovus Health publishes 20 country pharmaceutical supply guides | Zeovus Health",
+      "metaDescription": "New regional guides outline commercial pack structures, quotation units, and national regulatory registration pathways across Africa, CIS, Asia, and Latin America.",
+      "createdAt": "2026-12-14T13:51:32.339Z",
+      "updatedAt": "2026-12-14T13:51:32.339Z"
+    },
+    {
+      "id": 2,
+      "slug": "phased-tender-deliveries-and-shelf-life-scheduling",
+      "title": "Structured delivery scheduling for multi-instalment hospital tenders",
+      "category": "Supply Operations",
+      "excerpt": "How Zeovus Health aligns vial and carton conversions, batch remaining shelf life, and staged shipment windows for institutional buyers.",
+      "body": "Institutional pharmaceutical tenders frequently quote unit demand across twelve months while warehouse intake happens in scheduled consignments. Our export operations team structures line-by-line quotations that state units per blister or vial, packs per carton, and guaranteed remaining shelf life at dispatch.",
+      "imageUrl": "/assets/editorial/commercial-packaging.jpg",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "isPublished": true,
+      "metaTitle": "Structured delivery scheduling for multi-instalment hospital tenders | Zeovus Health",
+      "metaDescription": "How Zeovus Health aligns vial and carton conversions, batch remaining shelf life, and staged shipment windows for institutional buyers.",
+      "createdAt": "2026-12-14T13:51:32.340Z",
+      "updatedAt": "2026-12-14T13:51:32.340Z"
+    },
+    {
+      "id": 3,
+      "slug": "ctd-ectd-and-copp-dossier-readiness-for-distributors",
+      "title": "Dossier and CoPP readiness for distributor product launches",
+      "category": "Regulatory Quality",
+      "excerpt": "Supporting regional registrations with CTD/eCTD product files, stability Zone IVb data, and country-specific artwork alignment.",
+      "body": "Launching a finished generic formulation requires matching the commercial presentation to the approved registration file. Zeovus Health prepares Certificates of a Pharmaceutical Product (CoPP), GMP site evidence, stability reports, and bilingual or Spanish-language labelling checks prior to commercial batch release.",
+      "imageUrl": "/assets/editorial/quality-control.jpg",
+      "publishedAt": "2026-10-24T09:00:00.000Z",
+      "isPublished": true,
+      "metaTitle": "Dossier and CoPP readiness for distributor product launches | Zeovus Health",
+      "metaDescription": "Supporting regional registrations with CTD/eCTD product files, stability Zone IVb data, and country-specific artwork alignment.",
+      "createdAt": "2026-12-14T13:51:32.341Z",
+      "updatedAt": "2026-12-14T13:51:32.341Z"
+    },
+    {
+      "id": 4,
+      "slug": "expanded-unit-dose-respules-and-dry-injectables-capacity",
+      "title": "Expanded export availability for unit-dose respules and dry injectables",
+      "category": "Portfolio Update",
+      "excerpt": "Additional commercial capacity for respiratory nebuliser formulations and sterile powders for hospital and distributor supply.",
+      "body": "Zeovus Health has strengthened export allocations across respiratory unit-dose respules and sterile dry injectables, supporting both modest opening quantities for private distributors and full-carton institutional orders.",
+      "imageUrl": "/assets/editorial/facility-manufacturing.jpg",
+      "publishedAt": "2026-10-08T09:00:00.000Z",
+      "isPublished": true,
+      "metaTitle": "Expanded export availability for unit-dose respules and dry injectables | Zeovus Health",
+      "metaDescription": "Additional commercial capacity for respiratory nebuliser formulations and sterile powders for hospital and distributor supply.",
+      "createdAt": "2026-12-14T13:51:32.342Z",
+      "updatedAt": "2026-12-14T13:51:32.342Z"
+    }
+  ]
+}

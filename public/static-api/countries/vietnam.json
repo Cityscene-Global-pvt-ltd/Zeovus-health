@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 17,
+    "slug": "vietnam",
+    "name": "Vietnam",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 8,
+    "flagImage": "/assets/flags/vietnam.png",
+    "eyebrow": "COUNTRY PAGE  /  VIETNAM",
+    "h1": "Finished pharmaceutical formulations for Vietnam",
+    "intro": "Zeovus Health exports finished medicines from India, including antihistamines, antidiabetics and cardiovascular medicines. For a buyer in Vietnam comparing two offers for the same molecule, dosage form and pack size can make a material difference to the price.",
+    "supplyHeading": "Matching an existing product line",
+    "supplyBody": "For a repeat requirement, we describe each medicine as it will be ordered and received. For example, the quotation identifies a modified-release tablet explicitly, together with its strength and the number of tablets per sale pack.",
+    "regulatoryHeading": "Marketing authorisation in Vietnam",
+    "regulatoryBody": "Vietnam’s Drug Administration publishes drug marketing authorisations. We compare the proposed medicine with the relevant record and approved particulars, including the dosage form, strength and pack, and can provide the product quality dossier for registration review.",
+    "ctaText": "Enquire about formulations for Vietnam",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Drug Administration of Vietnam marketing authorisation database\",\"url\":\"https://dichvucong.dav.gov.vn/congbothuoc/index\"},{\"label\":\"Vietnam Ministry of Health registration rules\",\"url\":\"https://vanban.chinhphu.vn/?classid=0&docid=213708&pageid=27160\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/vietnam/",
+    "metaTitle": "Finished Medicines for Vietnam | Zeovus Health",
+    "metaDescription": "Explore Indian finished formulations for Vietnam, with commercial quotations that identify release form, strength and sale pack for each product line.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.333Z",
+    "updatedAt": "2026-12-14T13:51:32.333Z",
+    "references": [
+      {
+        "label": "Drug Administration of Vietnam marketing authorisation database",
+        "url": "https://dichvucong.dav.gov.vn/congbothuoc/index"
+      },
+      {
+        "label": "Vietnam Ministry of Health registration rules",
+        "url": "https://vanban.chinhphu.vn/?classid=0&docid=213708&pageid=27160"
+      }
+    ]
+  }
+}

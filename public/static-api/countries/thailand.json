@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "data": {
+    "id": 15,
+    "slug": "thailand",
+    "name": "Thailand",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 6,
+    "flagImage": "/assets/flags/thailand.png",
+    "eyebrow": "COUNTRY PAGE  /  THAILAND",
+    "h1": "Finished medicines from India for Thailand",
+    "intro": "Zeovus Health offers tablets, capsules and oral liquids for pharmaceutical buyers in Thailand. For a syrup, the selling unit is a bottle. A useful quotation identifies the strength per measured dose as well as the volume in each bottle.",
+    "supplyHeading": "Comparing oral liquid presentations",
+    "supplyBody": "We specify the concentration, bottle fill, closure and any measuring device included in the pack. A buyer can then compare like-for-like presentations and agree the quantity needed for an opening order.",
+    "regulatoryHeading": "Thai FDA approval for imported medicines",
+    "regulatoryBody": "The Thai FDA sets out separate requirements for import facility licensing, finished-product registration and overseas-site GMP clearance. Its registration guidance allows the ASEAN or ICH Common Technical Dossier. We can provide the quality file for the selected formulation and site.",
+    "ctaText": "Request a quotation for Thailand",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Thai FDA drug approval and facility licensing\",\"url\":\"https://en.fda.moph.go.th/entrepreneurs-medicines/category/how-to-apply-for-drug-approval\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/thailand/",
+    "metaTitle": "Finished Pharmaceutical Formulations for Thailand | Zeovus Health",
+    "metaDescription": "Explore oral medicines from India for Thailand. Compare syrup concentrations, bottle sizes and pack quantities, with Thai FDA requirements for commercial supply.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.331Z",
+    "updatedAt": "2026-12-14T13:51:32.331Z",
+    "references": [
+      {
+        "label": "Thai FDA drug approval and facility licensing",
+        "url": "https://en.fda.moph.go.th/entrepreneurs-medicines/category/how-to-apply-for-drug-approval"
+      }
+    ]
+  }
+}

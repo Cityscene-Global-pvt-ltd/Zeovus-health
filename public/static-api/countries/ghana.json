@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 3,
+    "slug": "ghana",
+    "name": "Ghana",
+    "region": "Africa",
+    "regionOrder": 1,
+    "sortOrder": 3,
+    "flagImage": "/assets/flags/ghana.png",
+    "eyebrow": "COUNTRY PAGE  /  GHANA",
+    "h1": "Finished pharmaceutical formulations for Ghana",
+    "intro": "For a Ghanaian distributor, the shelf life left when a shipment arrives can matter as much as the unit price. Zeovus Health quotes finished medicines from India by pack size, quantity and remaining shelf life, from a first order to regular replenishment.",
+    "supplyHeading": "Planning around the expiry date",
+    "supplyBody": "For a syrup, we specify the bottle size, labelled storage conditions and shelf life of the unopened bottle. We can agree a delivery window and check the proposed batch against the buyer’s shelf-life requirement before dispatch.",
+    "regulatoryHeading": "FDA Ghana registration and import permits",
+    "regulatoryBody": "FDA Ghana’s ordinary commercial import route calls for a registered product, a licensed importer and a permit for the consignment. Its import guidance sets different remaining-shelf-life thresholds according to the product’s total shelf life. We check the batch against the applicable threshold.",
+    "ctaText": "Request a Ghana distributor quotation",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"FDA Ghana import and clearance guideline\",\"url\":\"https://fdaghana.gov.gh/wp-content/uploads/2025/07/GUIDELINE-FOR-IMPORT-PHARMA-PRODUCTS.pdf#page=6\"},{\"label\":\"FDA Ghana imported medicine guidance\",\"url\":\"https://fdaghana.gov.gh/imported-products/allopathic-guidelines-imported/\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/ghana/",
+    "metaTitle": "Finished Medicines for Ghana | Zeovus Health",
+    "metaDescription": "Source finished medicines from India for Ghana. Discuss pack sizes, shelf life on arrival and distributor quantities with the Zeovus Health export team.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.320Z",
+    "updatedAt": "2026-12-14T13:51:32.320Z",
+    "references": [
+      {
+        "label": "FDA Ghana import and clearance guideline",
+        "url": "https://fdaghana.gov.gh/wp-content/uploads/2025/07/GUIDELINE-FOR-IMPORT-PHARMA-PRODUCTS.pdf#page=6"
+      },
+      {
+        "label": "FDA Ghana imported medicine guidance",
+        "url": "https://fdaghana.gov.gh/imported-products/allopathic-guidelines-imported/"
+      }
+    ]
+  }
+}

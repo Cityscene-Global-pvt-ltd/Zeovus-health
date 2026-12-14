@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 8,
+    "slug": "russia",
+    "name": "Russia",
+    "region": "CIS",
+    "regionOrder": 2,
+    "sortOrder": 2,
+    "flagImage": "/assets/flags/russia.png",
+    "eyebrow": "COUNTRY PAGE  /  RUSSIA",
+    "h1": "Finished pharmaceutical exports to Russia",
+    "intro": "Zeovus Health supplies finished medicines from India to Russia. Pharmaceutical buyers can source a single formulation or plan orders across several strengths. We confirm the quantities available for the product and pack before agreeing the delivery schedule.",
+    "supplyHeading": "Keeping strengths and shipments aligned",
+    "supplyBody": "Where a buyer orders more than one strength, we quote each pack separately and agree the quantity due at each delivery. This gives the buyer a clear basis for replenishment across the range.",
+    "regulatoryHeading": "Russian market requirements",
+    "regulatoryBody": "We follow the product’s registration status under the applicable Eurasian Economic Union procedure, including reference-state assessment or recognition in Russia. The commercial presentation is matched to the registered strength and pack.",
+    "ctaText": "Discuss pharmaceutical supply to Russia",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Eurasian Economic Commission market guide\",\"url\":\"https://eec.eaeunion.org/upload/medialibrary/750/Guidance-on-the-Eurasian-Economic-Union-Trade-Regulation-2020.pdf\"},{\"label\":\"EAEU agreement on circulation of medicinal products\",\"url\":\"https://eec.eaeunion.org/upload/medialibrary/6ff/AGREEMENT-MEDICINAL-PRODUCTS-WITHIN-THE-EURASIAN-ECONOMIC-UNION_eng_JL.pdf#page=2\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/russia/",
+    "metaTitle": "Pharmaceutical Supplier for Russia | Zeovus Health",
+    "metaDescription": "Zeovus Health exports finished medicines from India to Russia. Discuss pharmaceutical pack sizes, multiple strengths and scheduled commercial supply.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.324Z",
+    "updatedAt": "2026-12-14T13:51:32.324Z",
+    "references": [
+      {
+        "label": "Eurasian Economic Commission market guide",
+        "url": "https://eec.eaeunion.org/upload/medialibrary/750/Guidance-on-the-Eurasian-Economic-Union-Trade-Regulation-2020.pdf"
+      },
+      {
+        "label": "EAEU agreement on circulation of medicinal products",
+        "url": "https://eec.eaeunion.org/upload/medialibrary/6ff/AGREEMENT-MEDICINAL-PRODUCTS-WITHIN-THE-EURASIAN-ECONOMIC-UNION_eng_JL.pdf#page=2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 5,
+    "slug": "nigeria",
+    "name": "Nigeria",
+    "region": "Africa",
+    "regionOrder": 1,
+    "sortOrder": 5,
+    "flagImage": "/assets/flags/nigeria.png",
+    "eyebrow": "COUNTRY PAGE  /  NIGERIA",
+    "h1": "Pharmaceutical exports from India to Nigeria",
+    "intro": "Zeovus Health supplies finished medicines to Nigerian pharmaceutical distributors. Our export range spans oral medicines, topicals, eye drops and nasal drops. For each eligible line, we agree the presentation and opening quantity, with scope to build up volumes on repeat orders.",
+    "supplyHeading": "A portfolio suited to the Nigerian market",
+    "supplyBody": "For a distributor buying across therapeutic areas, a single offer can set out each medicine by generic name, strength, pack and quantity. That makes it straightforward to reorder individual lines at different rates.",
+    "regulatoryHeading": "Nigerian market requirements",
+    "regulatoryBody": "We check eligibility against current import restrictions and the NAFDAC ceiling list. For eligible medicines, the applicable NAFDAC registration, CoPP and approved label support commercial supply.",
+    "ctaText": "Enquire about supply to Nigeria",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"NAFDAC ceiling list\",\"url\":\"https://nafdac.gov.ng/nafdac-ceiling-list/\"},{\"label\":\"NAFDAC imported drug registration guideline\",\"url\":\"https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Guidelines/DR%26R_2025/Guidelines-for-Registration-of-Imported-Drug-Products-in-Nigeria-Human-and-Veterinary-Drugs.pdf\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/nigeria/",
+    "metaTitle": "Pharmaceutical Supplier for Nigeria | Zeovus Health",
+    "metaDescription": "Pharmaceutical exporter supplying finished medicines from India to Nigeria. Discuss eligible formulations, opening quantities and distributor reorders.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.322Z",
+    "updatedAt": "2026-12-14T13:51:32.322Z",
+    "references": [
+      {
+        "label": "NAFDAC ceiling list",
+        "url": "https://nafdac.gov.ng/nafdac-ceiling-list/"
+      },
+      {
+        "label": "NAFDAC imported drug registration guideline",
+        "url": "https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Guidelines/DR%26R_2025/Guidelines-for-Registration-of-Imported-Drug-Products-in-Nigeria-Human-and-Veterinary-Drugs.pdf"
+      }
+    ]
+  }
+}

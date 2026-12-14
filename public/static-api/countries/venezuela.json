@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "data": {
+    "id": 20,
+    "slug": "venezuela",
+    "name": "Venezuela",
+    "region": "Latin America",
+    "regionOrder": 4,
+    "sortOrder": 3,
+    "flagImage": "/assets/flags/venezuela.png",
+    "eyebrow": "COUNTRY PAGE  /  VENEZUELA",
+    "h1": "Finished medicines for Venezuela",
+    "intro": "Zeovus Health offers finished medicines from India for pharmaceutical buyers in Venezuela. Our portfolio includes tablets and capsules for pharmacy orders, as well as liquid and dry injectables for hospital procurement.",
+    "supplyHeading": "Defining an injectable order",
+    "supplyBody": "For a hospital buying dry injectables, we quote the strength per vial, vials per carton and any diluent included in the presentation. The buyer can compare offers on the same basis and plan deliveries against the number of vials required.",
+    "regulatoryHeading": "Venezuelan registration and Spanish product information",
+    "regulatoryBody": "Venezuela’s medicines law provides for registration through a sponsoring pharmacist and technical evaluation by the Instituto Nacional de Higiene Rafael Rangel. Labels and package inserts must be in Spanish. We can supply the product file and align the vial label, carton and insert with the authorised presentation.",
+    "ctaText": "Discuss pharmaceutical supply for Venezuela",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Venezuelan medicines law, articles 18–22\",\"url\":\"https://sherloc.unodc.org/cld/uploads/res/document/ven/ley-de-medicamentos_html/Venezuela_Ley_de_medicamentos.pdf#page=6\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/venezuela/",
+    "metaTitle": "Finished Medicines and Injectables for Venezuela | Zeovus Health",
+    "metaDescription": "Explore oral medicines and hospital injectables from India for Venezuela. Discuss vial strengths, cartons and Spanish-language product information with Zeovus Health.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.336Z",
+    "updatedAt": "2026-12-14T13:51:32.336Z",
+    "references": [
+      {
+        "label": "Venezuelan medicines law, articles 18–22",
+        "url": "https://sherloc.unodc.org/cld/uploads/res/document/ven/ley-de-medicamentos_html/Venezuela_Ley_de_medicamentos.pdf#page=6"
+      }
+    ]
+  }
+}

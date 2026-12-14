@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 12,
+    "slug": "philippines",
+    "name": "Philippines",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 3,
+    "flagImage": "/assets/flags/philippines.png",
+    "eyebrow": "COUNTRY PAGE  /  PHILIPPINES",
+    "h1": "Finished medicines for the Philippines",
+    "intro": "Zeovus Health supplies Philippine pharmaceutical importers and distributors with finished formulations from India. Our portfolio includes medicines for allergy, respiratory conditions, diabetes and other therapeutic areas. Buyers can select by therapeutic class and then by strength and dosage form.",
+    "supplyHeading": "Commercial packs for distributor orders",
+    "supplyBody": "We quote cartons, bottles or unit-dose packs according to the presentation. A distributor buying multiple medicines can see the quantity, pack size and delivery timing for each line in the same offer.",
+    "regulatoryHeading": "Philippine market requirements",
+    "regulatoryBody": "Supply follows the product’s Philippine FDA Certificate of Product Registration (CPR) and the establishment’s applicable License to Operate (LTO). Foreign GMP clearance evidence supports the product where required.",
+    "ctaText": "Philippines supply enquiries",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Philippines FDA drug registration guidance\",\"url\":\"https://www.fda.gov.ph/wp-content/uploads/2023/10/CDRR_REGISTRATION-OF-PHARMACEUTICALDRUG-PRODUCTS.pdf\"},{\"label\":\"Philippine FDA foreign GMP clearance\",\"url\":\"https://www.fda.gov.ph/wp-content/uploads/2021/10/Revised-Guidelines-on-Good-Manufacturing-Practice-GMP-Clearance-for-Foreign-Drug-Manufacturers-2.pdf#page=6\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/philippines/",
+    "metaTitle": "Pharmaceutical Supplier for the Philippines | Zeovus Health",
+    "metaDescription": "Zeovus Health supplies Philippine pharmaceutical distributors with finished formulations from India. Request prices for individual medicines or a product range.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.328Z",
+    "updatedAt": "2026-12-14T13:51:32.328Z",
+    "references": [
+      {
+        "label": "Philippines FDA drug registration guidance",
+        "url": "https://www.fda.gov.ph/wp-content/uploads/2023/10/CDRR_REGISTRATION-OF-PHARMACEUTICALDRUG-PRODUCTS.pdf"
+      },
+      {
+        "label": "Philippine FDA foreign GMP clearance",
+        "url": "https://www.fda.gov.ph/wp-content/uploads/2021/10/Revised-Guidelines-on-Good-Manufacturing-Practice-GMP-Clearance-for-Foreign-Drug-Manufacturers-2.pdf#page=6"
+      }
+    ]
+  }
+}

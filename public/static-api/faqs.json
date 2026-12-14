@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "question": "What medicines does Zeovus Health export?",
+      "answer": "We export finished medicines from India across allergy, diabetes, cardiovascular care, anti-infectives, respiratory care and other therapeutic areas. Dosage forms include tablets, capsules, softgels, syrups, drops, ointments, powders, sachets, respules and parenterals, including liquid and dry injectables.",
+      "sortOrder": 1,
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.337Z",
+      "updatedAt": "2026-12-14T13:51:32.337Z"
+    },
+    {
+      "id": 2,
+      "question": "Can I place a small first order?",
+      "answer": "Yes. The minimum order quantity depends on the medicine, strength and pack. We confirm the feasible opening quantity in the quotation.",
+      "sortOrder": 2,
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.337Z",
+      "updatedAt": "2026-12-14T13:51:32.337Z"
+    },
+    {
+      "id": 3,
+      "question": "Can you supply repeat orders or a large tender?",
+      "answer": "Yes. We quote by product and pack, and can agree staged deliveries with the quantity and remaining shelf life specified for each instalment.",
+      "sortOrder": 3,
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.337Z",
+      "updatedAt": "2026-12-14T13:51:32.337Z"
+    },
+    {
+      "id": 4,
+      "question": "What should I include for an export quotation?",
+      "answer": "Give us the generic name, strength, dosage form, pack size, quantity and country of sale. For a tender, include the submission deadline and required delivery dates.",
+      "sortOrder": 4,
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.337Z",
+      "updatedAt": "2026-12-14T13:51:32.337Z"
+    },
+    {
+      "id": 5,
+      "question": "How long will my order take?",
+      "answer": "We confirm the lead time for the chosen product, pack and quantity in our quotation. Where delivery is phased, we agree a date for each shipment.",
+      "sortOrder": 5,
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.337Z",
+      "updatedAt": "2026-12-14T13:51:32.337Z"
+    },
+    {
+      "id": 6,
+      "question": "Which quality documents can accompany a supply order?",
+      "answer": "Depending on the medicine and destination, we can provide a batch CoA, product specifications, GMP evidence, a CoPP and relevant stability or registration records.",
+      "sortOrder": 6,
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.337Z",
+      "updatedAt": "2026-12-14T13:51:32.337Z"
+    }
+  ]
+}

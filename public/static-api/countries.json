@@ -1,0 +1,685 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "slug": "democratic-republic-of-the-congo",
+      "name": "DR Congo",
+      "region": "Africa",
+      "regionOrder": 1,
+      "sortOrder": 1,
+      "flagImage": "/assets/flags/democratic-republic-of-the-congo.png",
+      "eyebrow": "COUNTRY PAGE  /  DEMOCRATIC REPUBLIC OF THE CONGO",
+      "h1": "Finished medicines for the Democratic Republic of the Congo",
+      "intro": "Zeovus Health exports finished medicines from India. For procurement teams in the Democratic Republic of the Congo (DRC), our range includes oral formulations for pharmacies and liquid and dry injectables for hospitals.",
+      "supplyHeading": "Quoting a hospital order by the vial",
+      "supplyBody": "A hospital buyer may request a price per vial while its warehouse receives full cartons. Our offer shows both quantities. For a dry injectable, it also identifies the vial strength and whether the proposed pack includes a diluent.",
+      "regulatoryHeading": "Product and import authorisations in the DRC",
+      "regulatoryBody": "ACOREP publishes the DRC’s register of authorised medicines. The national trade portal distinguishes the product’s marketing authorisation (AMM) from the authorisation to import a consignment. We match the product and shipment details to the relevant approvals.",
+      "ctaText": "Enquire about a DRC hospital or distributor order",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"ACOREP register of authorised medicines\",\"url\":\"https://acorep.gouv.cd/repertoire-des-medicaments-autorises/\"},{\"label\":\"DRC government medicines import procedure\",\"url\":\"https://portal.commerce.gouv.cd/procedure/212?l=fr\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/democratic-republic-of-the-congo/",
+      "metaTitle": "Finished Medicines for DR Congo | Zeovus Health",
+      "metaDescription": "Explore finished medicines from India for DRC pharmaceutical procurement, including hospital injectables, vial and carton quotations, and ACOREP requirements.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.317Z",
+      "updatedAt": "2026-12-14T13:51:32.317Z",
+      "references": [
+        {
+          "label": "ACOREP register of authorised medicines",
+          "url": "https://acorep.gouv.cd/repertoire-des-medicaments-autorises/"
+        },
+        {
+          "label": "DRC government medicines import procedure",
+          "url": "https://portal.commerce.gouv.cd/procedure/212?l=fr"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "ethiopia",
+      "name": "Ethiopia",
+      "region": "Africa",
+      "regionOrder": 1,
+      "sortOrder": 2,
+      "flagImage": "/assets/flags/ethiopia.png",
+      "eyebrow": "COUNTRY PAGE  /  ETHIOPIA",
+      "h1": "Finished pharmaceutical exports to Ethiopia",
+      "intro": "Zeovus Health supplies finished medicines to Ethiopia for pharmaceutical distribution and institutional orders. We handle tenders quoted by tablet, vial or pack and schedule deliveries against the buyer’s required quantities.",
+      "supplyHeading": "From tender quantity to shipment",
+      "supplyBody": "A tender may quote individual units while the shipment travels in cartons. We set out the units per pack, packs per carton and number of cartons offered. Where deliveries are phased, the same breakdown applies to each instalment.",
+      "regulatoryHeading": "Ethiopian market requirements",
+      "regulatoryBody": "The finished medicine follows Ethiopian Food and Drug Authority (EFDA) registration. For commercial consignments, the registered product and quantities are matched to the applicable import permit in iImport.",
+      "ctaText": "Request an Ethiopian tender quotation",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"EFDA medicine registration guideline\",\"url\":\"https://www.efda.gov.et/wp-content/uploads/2024/06/2024.03.01-Guideline-for-Registration-of-Medicine.pdf\"},{\"label\":\"EFDA electronic regulatory information system\",\"url\":\"https://www.eris.efda.gov.et/\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/ethiopia/",
+      "metaTitle": "Pharmaceutical Supplier for Ethiopia | Zeovus Health",
+      "metaDescription": "Zeovus Health supplies finished pharmaceuticals from India to Ethiopia. Discuss distributor orders, tender packs, delivery quantities and staged shipments.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.319Z",
+      "updatedAt": "2026-12-14T13:51:32.319Z",
+      "references": [
+        {
+          "label": "EFDA medicine registration guideline",
+          "url": "https://www.efda.gov.et/wp-content/uploads/2024/06/2024.03.01-Guideline-for-Registration-of-Medicine.pdf"
+        },
+        {
+          "label": "EFDA electronic regulatory information system",
+          "url": "https://www.eris.efda.gov.et/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "ghana",
+      "name": "Ghana",
+      "region": "Africa",
+      "regionOrder": 1,
+      "sortOrder": 3,
+      "flagImage": "/assets/flags/ghana.png",
+      "eyebrow": "COUNTRY PAGE  /  GHANA",
+      "h1": "Finished pharmaceutical formulations for Ghana",
+      "intro": "For a Ghanaian distributor, the shelf life left when a shipment arrives can matter as much as the unit price. Zeovus Health quotes finished medicines from India by pack size, quantity and remaining shelf life, from a first order to regular replenishment.",
+      "supplyHeading": "Planning around the expiry date",
+      "supplyBody": "For a syrup, we specify the bottle size, labelled storage conditions and shelf life of the unopened bottle. We can agree a delivery window and check the proposed batch against the buyer’s shelf-life requirement before dispatch.",
+      "regulatoryHeading": "FDA Ghana registration and import permits",
+      "regulatoryBody": "FDA Ghana’s ordinary commercial import route calls for a registered product, a licensed importer and a permit for the consignment. Its import guidance sets different remaining-shelf-life thresholds according to the product’s total shelf life. We check the batch against the applicable threshold.",
+      "ctaText": "Request a Ghana distributor quotation",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"FDA Ghana import and clearance guideline\",\"url\":\"https://fdaghana.gov.gh/wp-content/uploads/2025/07/GUIDELINE-FOR-IMPORT-PHARMA-PRODUCTS.pdf#page=6\"},{\"label\":\"FDA Ghana imported medicine guidance\",\"url\":\"https://fdaghana.gov.gh/imported-products/allopathic-guidelines-imported/\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/ghana/",
+      "metaTitle": "Finished Medicines for Ghana | Zeovus Health",
+      "metaDescription": "Source finished medicines from India for Ghana. Discuss pack sizes, shelf life on arrival and distributor quantities with the Zeovus Health export team.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.320Z",
+      "updatedAt": "2026-12-14T13:51:32.320Z",
+      "references": [
+        {
+          "label": "FDA Ghana import and clearance guideline",
+          "url": "https://fdaghana.gov.gh/wp-content/uploads/2025/07/GUIDELINE-FOR-IMPORT-PHARMA-PRODUCTS.pdf#page=6"
+        },
+        {
+          "label": "FDA Ghana imported medicine guidance",
+          "url": "https://fdaghana.gov.gh/imported-products/allopathic-guidelines-imported/"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "kenya",
+      "name": "Kenya",
+      "region": "Africa",
+      "regionOrder": 1,
+      "sortOrder": 4,
+      "flagImage": "/assets/flags/kenya.png",
+      "eyebrow": "COUNTRY PAGE  /  KENYA",
+      "h1": "Finished pharmaceutical supply in Kenya",
+      "intro": "Zeovus Health supplies finished medicines to Kenya for distributor orders and institutional procurement. We can handle a small opening quantity for a new line or a pharmaceutical tender covering several medicines and delivery dates.",
+      "supplyHeading": "Tender volumes in the right units",
+      "supplyBody": "A tender for 100,000 tablets in packs of 100 calls for 1,000 packs. We make that conversion explicit in the offer, then agree delivery quantities and remaining shelf life for each line.",
+      "regulatoryHeading": "Kenyan market requirements",
+      "regulatoryBody": "Commercial supply follows the Pharmacy and Poisons Board (PPB) marketing authorisation. The registration file includes the CTD dossier, CoPP, labelling and samples applicable to the medicine.",
+      "ctaText": "Request a Kenyan supply or tender quotation",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Kenya Pharmacy and Poisons Board registration FAQ\",\"url\":\"https://web.pharmacyboardkenya.org/faq-marketing-authorization/\"},{\"label\":\"KEMSA procurement services\",\"url\":\"https://kemsa.go.ke/content/132/supply-chain-services/procurement-services\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/kenya/",
+      "metaTitle": "Pharmaceutical Supplier for Kenya | Zeovus Health",
+      "metaDescription": "Indian pharmaceutical exporter supplying finished medicines for Kenyan distributors and institutional tenders, from small opening orders to larger volumes.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.321Z",
+      "updatedAt": "2026-12-14T13:51:32.321Z",
+      "references": [
+        {
+          "label": "Kenya Pharmacy and Poisons Board registration FAQ",
+          "url": "https://web.pharmacyboardkenya.org/faq-marketing-authorization/"
+        },
+        {
+          "label": "KEMSA procurement services",
+          "url": "https://kemsa.go.ke/content/132/supply-chain-services/procurement-services"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "region": "Africa",
+      "regionOrder": 1,
+      "sortOrder": 5,
+      "flagImage": "/assets/flags/nigeria.png",
+      "eyebrow": "COUNTRY PAGE  /  NIGERIA",
+      "h1": "Pharmaceutical exports from India to Nigeria",
+      "intro": "Zeovus Health supplies finished medicines to Nigerian pharmaceutical distributors. Our export range spans oral medicines, topicals, eye drops and nasal drops. For each eligible line, we agree the presentation and opening quantity, with scope to build up volumes on repeat orders.",
+      "supplyHeading": "A portfolio suited to the Nigerian market",
+      "supplyBody": "For a distributor buying across therapeutic areas, a single offer can set out each medicine by generic name, strength, pack and quantity. That makes it straightforward to reorder individual lines at different rates.",
+      "regulatoryHeading": "Nigerian market requirements",
+      "regulatoryBody": "We check eligibility against current import restrictions and the NAFDAC ceiling list. For eligible medicines, the applicable NAFDAC registration, CoPP and approved label support commercial supply.",
+      "ctaText": "Enquire about supply to Nigeria",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"NAFDAC ceiling list\",\"url\":\"https://nafdac.gov.ng/nafdac-ceiling-list/\"},{\"label\":\"NAFDAC imported drug registration guideline\",\"url\":\"https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Guidelines/DR%26R_2025/Guidelines-for-Registration-of-Imported-Drug-Products-in-Nigeria-Human-and-Veterinary-Drugs.pdf\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/nigeria/",
+      "metaTitle": "Pharmaceutical Supplier for Nigeria | Zeovus Health",
+      "metaDescription": "Pharmaceutical exporter supplying finished medicines from India to Nigeria. Discuss eligible formulations, opening quantities and distributor reorders.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.322Z",
+      "updatedAt": "2026-12-14T13:51:32.322Z",
+      "references": [
+        {
+          "label": "NAFDAC ceiling list",
+          "url": "https://nafdac.gov.ng/nafdac-ceiling-list/"
+        },
+        {
+          "label": "NAFDAC imported drug registration guideline",
+          "url": "https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Guidelines/DR%26R_2025/Guidelines-for-Registration-of-Imported-Drug-Products-in-Nigeria-Human-and-Veterinary-Drugs.pdf"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "region": "Africa",
+      "regionOrder": 1,
+      "sortOrder": 6,
+      "flagImage": "/assets/flags/tanzania.png",
+      "eyebrow": "COUNTRY PAGE  /  TANZANIA",
+      "h1": "Pharmaceutical exports to mainland Tanzania",
+      "intro": "Zeovus Health supplies finished medicines from India to pharmaceutical buyers in mainland Tanzania. For oral medicines, our range includes tablets, capsules, syrups and powders. We agree the commercial pack and remaining shelf life before scheduling the shipment.",
+      "supplyHeading": "A pack suited to the medicine",
+      "supplyBody": "For tablets in a blister and syrup in a bottle, the packaging is part of what the buyer purchases. Our offer identifies the pack, the number of units and the quantity available for delivery.",
+      "regulatoryHeading": "Mainland Tanzanian market requirements",
+      "regulatoryBody": "Supply follows the applicable Tanzania Medicines and Medical Devices Authority (TMDA) authorisation. Stability data for the intended container and closure support the labelled storage conditions and shelf life.",
+      "ctaText": "Discuss supply to mainland Tanzania",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"TMDA marketing authorisation procedures\",\"url\":\"https://tmda.go.tz/pages/procedures-for-market-authorization\"},{\"label\":\"TMDA stability testing guidance\",\"url\":\"https://www.tmda.go.tz/uploads/publications/en1547290783-guidelines%20on%20stability%20testing%20requirements%20for%20apis%20and%20fpps.pdf\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/tanzania/",
+      "metaTitle": "Pharmaceutical Supplier for Tanzania | Zeovus Health",
+      "metaDescription": "Zeovus Health supplies finished oral medicines from India to mainland Tanzania. Discuss commercial packs, delivery quantities and remaining shelf life.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.323Z",
+      "updatedAt": "2026-12-14T13:51:32.323Z",
+      "references": [
+        {
+          "label": "TMDA marketing authorisation procedures",
+          "url": "https://tmda.go.tz/pages/procedures-for-market-authorization"
+        },
+        {
+          "label": "TMDA stability testing guidance",
+          "url": "https://www.tmda.go.tz/uploads/publications/en1547290783-guidelines%20on%20stability%20testing%20requirements%20for%20apis%20and%20fpps.pdf"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "kazakhstan",
+      "name": "Kazakhstan",
+      "region": "CIS",
+      "regionOrder": 2,
+      "sortOrder": 1,
+      "flagImage": "/assets/flags/kazakhstan.png",
+      "eyebrow": "COUNTRY PAGE  /  KAZAKHSTAN",
+      "h1": "Finished medicines for Kazakhstan",
+      "intro": "Zeovus Health offers Indian finished formulations for Kazakhstan, including tablets, capsules and sterile injectables. When a buyer orders several strengths of the same medicine, each has its own pack specification and artwork.",
+      "supplyHeading": "One strength, one set of pack details",
+      "supplyBody": "For a two-strength tablet range, we quote the strengths separately. That gives the buyer a price and opening quantity for each and allows the two to be reordered at different times.",
+      "regulatoryHeading": "Kazakh and Russian packaging",
+      "regulatoryBody": "Kazakhstan’s registration service identifies the approved leaflet and packaging layouts in both Kazakh and Russian. We use the versions covered by the authorisation valid in Kazakhstan when agreeing the commercial pack.",
+      "ctaText": "Discuss a Kazakhstan product quotation",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Kazakhstan Ministry of Healthcare registration service\",\"url\":\"https://www.gov.kz/services/3769?lang=en\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/kazakhstan/",
+      "metaTitle": "Finished Formulation Supply for Kazakhstan | Zeovus Health",
+      "metaDescription": "Explore finished formulations from India for Kazakhstan, with quotations by strength and pack and attention to approved Kazakh and Russian artwork.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.323Z",
+      "updatedAt": "2026-12-14T13:51:32.323Z",
+      "references": [
+        {
+          "label": "Kazakhstan Ministry of Healthcare registration service",
+          "url": "https://www.gov.kz/services/3769?lang=en"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "russia",
+      "name": "Russia",
+      "region": "CIS",
+      "regionOrder": 2,
+      "sortOrder": 2,
+      "flagImage": "/assets/flags/russia.png",
+      "eyebrow": "COUNTRY PAGE  /  RUSSIA",
+      "h1": "Finished pharmaceutical exports to Russia",
+      "intro": "Zeovus Health supplies finished medicines from India to Russia. Pharmaceutical buyers can source a single formulation or plan orders across several strengths. We confirm the quantities available for the product and pack before agreeing the delivery schedule.",
+      "supplyHeading": "Keeping strengths and shipments aligned",
+      "supplyBody": "Where a buyer orders more than one strength, we quote each pack separately and agree the quantity due at each delivery. This gives the buyer a clear basis for replenishment across the range.",
+      "regulatoryHeading": "Russian market requirements",
+      "regulatoryBody": "We follow the product’s registration status under the applicable Eurasian Economic Union procedure, including reference-state assessment or recognition in Russia. The commercial presentation is matched to the registered strength and pack.",
+      "ctaText": "Discuss pharmaceutical supply to Russia",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Eurasian Economic Commission market guide\",\"url\":\"https://eec.eaeunion.org/upload/medialibrary/750/Guidance-on-the-Eurasian-Economic-Union-Trade-Regulation-2020.pdf\"},{\"label\":\"EAEU agreement on circulation of medicinal products\",\"url\":\"https://eec.eaeunion.org/upload/medialibrary/6ff/AGREEMENT-MEDICINAL-PRODUCTS-WITHIN-THE-EURASIAN-ECONOMIC-UNION_eng_JL.pdf#page=2\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/russia/",
+      "metaTitle": "Pharmaceutical Supplier for Russia | Zeovus Health",
+      "metaDescription": "Zeovus Health exports finished medicines from India to Russia. Discuss pharmaceutical pack sizes, multiple strengths and scheduled commercial supply.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.324Z",
+      "updatedAt": "2026-12-14T13:51:32.324Z",
+      "references": [
+        {
+          "label": "Eurasian Economic Commission market guide",
+          "url": "https://eec.eaeunion.org/upload/medialibrary/750/Guidance-on-the-Eurasian-Economic-Union-Trade-Regulation-2020.pdf"
+        },
+        {
+          "label": "EAEU agreement on circulation of medicinal products",
+          "url": "https://eec.eaeunion.org/upload/medialibrary/6ff/AGREEMENT-MEDICINAL-PRODUCTS-WITHIN-THE-EURASIAN-ECONOMIC-UNION_eng_JL.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "uzbekistan",
+      "name": "Uzbekistan",
+      "region": "CIS",
+      "regionOrder": 2,
+      "sortOrder": 3,
+      "flagImage": "/assets/flags/uzbekistan.png",
+      "eyebrow": "COUNTRY PAGE  /  UZBEKISTAN",
+      "h1": "Pharmaceutical formulations for Uzbekistan",
+      "intro": "A blister of ten tablets and a carton of thirty are very different purchasing units. Zeovus Health quotes finished medicines from India for buyers in Uzbekistan with the unit price, pack count and order quantity shown together.",
+      "supplyHeading": "Comparing packs for a repeat order",
+      "supplyBody": "For tablets and capsules, our offer specifies the number of units per blister and blisters per carton. A buyer comparing prices can see exactly how many saleable packs each offer covers.",
+      "regulatoryHeading": "Checking the registered presentation",
+      "regulatoryBody": "Uzbekistan’s Center for Pharmaceutical Products Safety publishes the State Register of Medicines and a separate resource for commercial packs and instructions for use. We check the proposed formulation and pack against the relevant product record before confirming a commercial order.",
+      "ctaText": "Request prices for Uzbekistan",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Uzbekistan State Register of Medicines\",\"url\":\"https://old.uzpharm-control.uz/en/pages/state-register-of-medicines-and-medical-products\"},{\"label\":\"Commercial packs and instructions for use\",\"url\":\"https://old.uzpharm-control.uz/en/registries/api-mpip\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/uzbekistan/",
+      "metaTitle": "Finished Pharmaceutical Products for Uzbekistan | Zeovus Health",
+      "metaDescription": "Compare finished medicine prices by blister, carton and order quantity for Uzbekistan. Explore Zeovus Health’s oral formulations and product registration resources.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.325Z",
+      "updatedAt": "2026-12-14T13:51:32.325Z",
+      "references": [
+        {
+          "label": "Uzbekistan State Register of Medicines",
+          "url": "https://old.uzpharm-control.uz/en/pages/state-register-of-medicines-and-medical-products"
+        },
+        {
+          "label": "Commercial packs and instructions for use",
+          "url": "https://old.uzpharm-control.uz/en/registries/api-mpip"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "myanmar",
+      "name": "Myanmar",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 1,
+      "flagImage": "/assets/flags/myanmar.png",
+      "eyebrow": "COUNTRY PAGE  /  MYANMAR",
+      "h1": "Finished medicines for Myanmar",
+      "intro": "Zeovus Health offers finished pharmaceutical formulations from India for distributors in Myanmar. A registration sample and a first commercial order serve different purposes. We quote the sale pack separately so buyers can plan a launch around a realistic opening quantity.",
+      "supplyHeading": "From sample presentation to sale pack",
+      "supplyBody": "For an oral liquid, the bottle volume, concentration and carton identify the presentation. We set these out in the commercial offer so the importer can compare it with the medicine submitted for registration.",
+      "regulatoryHeading": "Myanmar FDA registration and import approval",
+      "regulatoryBody": "Myanmar FDA has a product registration process and a separate Drug Importation Approval Certificate for the importer. We provide the product specifications and pack details for the applicable process and confirm the commercial presentation before shipment.",
+      "ctaText": "Discuss a Myanmar launch order",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Myanmar FDA registration guidelines\",\"url\":\"https://www.myanmartradeportal.gov.mm/uploads/legals/2018/5/Guideline%20on%20Drug%20Registration%20Application%202014.pdf\"},{\"label\":\"Myanmar FDA import approval guide\",\"url\":\"https://esubmission.fda.gov.mm/user-guides/drug/ug-diac.pdf\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/myanmar/",
+      "metaTitle": "Finished Medicines for Myanmar | Zeovus Health",
+      "metaDescription": "Explore finished formulations from India for Myanmar, with opening quantities, commercial packs and Myanmar FDA registration and import considerations.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.326Z",
+      "updatedAt": "2026-12-14T13:51:32.326Z",
+      "references": [
+        {
+          "label": "Myanmar FDA registration guidelines",
+          "url": "https://www.myanmartradeportal.gov.mm/uploads/legals/2018/5/Guideline%20on%20Drug%20Registration%20Application%202014.pdf"
+        },
+        {
+          "label": "Myanmar FDA import approval guide",
+          "url": "https://esubmission.fda.gov.mm/user-guides/drug/ug-diac.pdf"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "nepal",
+      "name": "Nepal",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 2,
+      "flagImage": "/assets/flags/nepal.png",
+      "eyebrow": "COUNTRY PAGE  /  NEPAL",
+      "h1": "Pharmaceutical exports from India to Nepal",
+      "intro": "Zeovus Health supplies Nepalese distributors with finished pharmaceutical formulations from India. We can supply established strengths on repeat orders and discuss opening quantities when a distributor adds a new presentation to its range.",
+      "supplyHeading": "Replenishment by strength",
+      "supplyBody": "A buyer may need regular volumes of one tablet strength and a smaller quantity of another. We quote the presentations individually so the order reflects the demand for each medicine.",
+      "regulatoryHeading": "Nepalese market requirements",
+      "regulatoryBody": "The Department of Drug Administration (DDA) distinguishes overseas company registration from the product licence and import recommendation. We match the medicine supplied to the authorised strength and dosage form.",
+      "ctaText": "Nepal pharmaceutical supply enquiries",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Nepal DDA medicine registration guidance\",\"url\":\"https://www.dda.gov.np/download/Medicine%20registration%20guidance.pdf\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/nepal/",
+      "metaTitle": "Pharmaceutical Supplier for Nepal | Zeovus Health",
+      "metaDescription": "Finished pharmaceutical exports to Nepal from India. Zeovus Health supplies distributors with commercial packs, opening quantities and repeat orders.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.327Z",
+      "updatedAt": "2026-12-14T13:51:32.327Z",
+      "references": [
+        {
+          "label": "Nepal DDA medicine registration guidance",
+          "url": "https://www.dda.gov.np/download/Medicine%20registration%20guidance.pdf"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "philippines",
+      "name": "Philippines",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 3,
+      "flagImage": "/assets/flags/philippines.png",
+      "eyebrow": "COUNTRY PAGE  /  PHILIPPINES",
+      "h1": "Finished medicines for the Philippines",
+      "intro": "Zeovus Health supplies Philippine pharmaceutical importers and distributors with finished formulations from India. Our portfolio includes medicines for allergy, respiratory conditions, diabetes and other therapeutic areas. Buyers can select by therapeutic class and then by strength and dosage form.",
+      "supplyHeading": "Commercial packs for distributor orders",
+      "supplyBody": "We quote cartons, bottles or unit-dose packs according to the presentation. A distributor buying multiple medicines can see the quantity, pack size and delivery timing for each line in the same offer.",
+      "regulatoryHeading": "Philippine market requirements",
+      "regulatoryBody": "Supply follows the product’s Philippine FDA Certificate of Product Registration (CPR) and the establishment’s applicable License to Operate (LTO). Foreign GMP clearance evidence supports the product where required.",
+      "ctaText": "Philippines supply enquiries",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Philippines FDA drug registration guidance\",\"url\":\"https://www.fda.gov.ph/wp-content/uploads/2023/10/CDRR_REGISTRATION-OF-PHARMACEUTICALDRUG-PRODUCTS.pdf\"},{\"label\":\"Philippine FDA foreign GMP clearance\",\"url\":\"https://www.fda.gov.ph/wp-content/uploads/2021/10/Revised-Guidelines-on-Good-Manufacturing-Practice-GMP-Clearance-for-Foreign-Drug-Manufacturers-2.pdf#page=6\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/philippines/",
+      "metaTitle": "Pharmaceutical Supplier for the Philippines | Zeovus Health",
+      "metaDescription": "Zeovus Health supplies Philippine pharmaceutical distributors with finished formulations from India. Request prices for individual medicines or a product range.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.328Z",
+      "updatedAt": "2026-12-14T13:51:32.328Z",
+      "references": [
+        {
+          "label": "Philippines FDA drug registration guidance",
+          "url": "https://www.fda.gov.ph/wp-content/uploads/2023/10/CDRR_REGISTRATION-OF-PHARMACEUTICALDRUG-PRODUCTS.pdf"
+        },
+        {
+          "label": "Philippine FDA foreign GMP clearance",
+          "url": "https://www.fda.gov.ph/wp-content/uploads/2021/10/Revised-Guidelines-on-Good-Manufacturing-Practice-GMP-Clearance-for-Foreign-Drug-Manufacturers-2.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "slug": "saudi-arabia",
+      "name": "Saudi Arabia",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 4,
+      "flagImage": "/assets/flags/saudi-arabia.png",
+      "eyebrow": "COUNTRY PAGE  /  SAUDI ARABIA",
+      "h1": "Finished pharmaceutical supply in Saudi Arabia",
+      "intro": "Zeovus Health supplies finished formulations from India to the Saudi pharmaceutical market. We work with buyers introducing a medicine, replenishing distributor stock or purchasing several lines for a tender. Commercial offers can cover individual products or a wider therapeutic range.",
+      "supplyHeading": "Planning a portfolio order",
+      "supplyBody": "Different medicines in the same portfolio can have different pack sizes and opening quantities. We quote each line on its own terms and agree shipment dates for the volumes the buyer needs.",
+      "regulatoryHeading": "Saudi market requirements",
+      "regulatoryBody": "Supply follows the applicable Saudi Food and Drug Authority (SFDA) marketing authorisation, approved artwork and product information. A CoPP, site GMP evidence and stability data are available in support of the applicable registration file.",
+      "ctaText": "Discuss Saudi pharmaceutical supply",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"SFDA data requirements for human drugs\",\"url\":\"https://www.sfda.gov.sa/sites/default/files/2025-08/Data-Human-Drugs-SubV4.pdf\"},{\"label\":\"Pharmexcil Saudi buyer enquiry, 11 November 2026\",\"url\":\"https://pharmexcil.com/circulars/business-opportunity-%E2%80%93-saudi-arabian-pharmaceutical-company-seeking-indian-manufacturers-for-product-registration-and-commercialisation/16176/9c92f10d21754cdbc2c8327770e6b549.html\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/saudi-arabia/",
+      "metaTitle": "Pharmaceutical Supplier for Saudi Arabia | Zeovus Health",
+      "metaDescription": "Indian finished pharmaceutical exporter supplying Saudi buyers. Discuss launch quantities, distributor replenishment and pharmaceutical tender orders.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.329Z",
+      "updatedAt": "2026-12-14T13:51:32.329Z",
+      "references": [
+        {
+          "label": "SFDA data requirements for human drugs",
+          "url": "https://www.sfda.gov.sa/sites/default/files/2025-08/Data-Human-Drugs-SubV4.pdf"
+        },
+        {
+          "label": "Pharmexcil Saudi buyer enquiry, 11 November 2026",
+          "url": "https://pharmexcil.com/circulars/business-opportunity-%E2%80%93-saudi-arabian-pharmaceutical-company-seeking-indian-manufacturers-for-product-registration-and-commercialisation/16176/9c92f10d21754cdbc2c8327770e6b549.html"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 5,
+      "flagImage": "/assets/flags/sri-lanka.png",
+      "eyebrow": "COUNTRY PAGE  /  SRI LANKA",
+      "h1": "Pharmaceutical exports to Sri Lanka",
+      "intro": "Zeovus Health supplies finished formulations to Sri Lanka for distributor and institutional requirements. We handle commercial packs and tender orders where the same medicine may be purchased in stages against one award.",
+      "supplyHeading": "Deliveries against an institutional order",
+      "supplyBody": "A single tender line can call for several deliveries. We agree the quantity in each instalment, the pack count and the remaining shelf life at receipt, giving the buyer a schedule it can use to manage stock.",
+      "regulatoryHeading": "Sri Lankan market requirements",
+      "regulatoryBody": "Supply follows the National Medicines Regulatory Authority (NMRA) product registration and applicable overseas-site approval. Regulatory samples follow the separate sample import licence process.",
+      "ctaText": "Request a Sri Lanka supply quotation",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Sri Lanka NMRA overseas manufacturing sites\",\"url\":\"https://www.nmra.gov.lk/pages/manufacturing-sites\"},{\"label\":\"Sri Lanka NMRA sample import requirements\",\"url\":\"https://www.nmra.gov.lk/announcements/applying-sample-import-license-of-medicines\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/sri-lanka/",
+      "metaTitle": "Pharmaceutical Supplier for Sri Lanka | Zeovus Health",
+      "metaDescription": "Zeovus Health exports finished medicines from India to Sri Lanka for distributors and institutional buyers, including tenders with phased deliveries.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.330Z",
+      "updatedAt": "2026-12-14T13:51:32.330Z",
+      "references": [
+        {
+          "label": "Sri Lanka NMRA overseas manufacturing sites",
+          "url": "https://www.nmra.gov.lk/pages/manufacturing-sites"
+        },
+        {
+          "label": "Sri Lanka NMRA sample import requirements",
+          "url": "https://www.nmra.gov.lk/announcements/applying-sample-import-license-of-medicines"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "slug": "thailand",
+      "name": "Thailand",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 6,
+      "flagImage": "/assets/flags/thailand.png",
+      "eyebrow": "COUNTRY PAGE  /  THAILAND",
+      "h1": "Finished medicines from India for Thailand",
+      "intro": "Zeovus Health offers tablets, capsules and oral liquids for pharmaceutical buyers in Thailand. For a syrup, the selling unit is a bottle. A useful quotation identifies the strength per measured dose as well as the volume in each bottle.",
+      "supplyHeading": "Comparing oral liquid presentations",
+      "supplyBody": "We specify the concentration, bottle fill, closure and any measuring device included in the pack. A buyer can then compare like-for-like presentations and agree the quantity needed for an opening order.",
+      "regulatoryHeading": "Thai FDA approval for imported medicines",
+      "regulatoryBody": "The Thai FDA sets out separate requirements for import facility licensing, finished-product registration and overseas-site GMP clearance. Its registration guidance allows the ASEAN or ICH Common Technical Dossier. We can provide the quality file for the selected formulation and site.",
+      "ctaText": "Request a quotation for Thailand",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Thai FDA drug approval and facility licensing\",\"url\":\"https://en.fda.moph.go.th/entrepreneurs-medicines/category/how-to-apply-for-drug-approval\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/thailand/",
+      "metaTitle": "Finished Pharmaceutical Formulations for Thailand | Zeovus Health",
+      "metaDescription": "Explore oral medicines from India for Thailand. Compare syrup concentrations, bottle sizes and pack quantities, with Thai FDA requirements for commercial supply.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.331Z",
+      "updatedAt": "2026-12-14T13:51:32.331Z",
+      "references": [
+        {
+          "label": "Thai FDA drug approval and facility licensing",
+          "url": "https://en.fda.moph.go.th/entrepreneurs-medicines/category/how-to-apply-for-drug-approval"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "slug": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 7,
+      "flagImage": "/assets/flags/united-arab-emirates.png",
+      "eyebrow": "COUNTRY PAGE  /  UNITED ARAB EMIRATES",
+      "h1": "Finished pharmaceutical supply in the UAE",
+      "intro": "Zeovus Health exports finished pharmaceutical formulations from India to the United Arab Emirates. For UAE buyers, we supply distributor orders and quote institutional requirements by medicine, strength and pack. Our export range covers oral, topical and sterile dosage forms.",
+      "supplyHeading": "A quotation built around the order",
+      "supplyBody": "For a hospital requirement, the unit of purchase may be a vial, an ampoule or a carton. We specify the presentation and units per carton, making the quoted quantity and delivery schedule clear.",
+      "regulatoryHeading": "UAE market requirements",
+      "regulatoryBody": "Medicines for sale in the UAE follow the applicable Emirates Drug Establishment (EDE) marketing authorisation. Product specifications and the commercial presentation must match that authorisation.",
+      "ctaText": "Request a UAE supply quotation",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Emirates Drug Establishment marketing authorisation\",\"url\":\"https://www.ede.gov.ae/en/web/ede/w/issuance-of-marketing-authorization-for-a-drug-or-biopharmaceutical-product\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/united-arab-emirates/",
+      "metaTitle": "Pharmaceutical Supplier for the UAE | Zeovus Health",
+      "metaDescription": "Zeovus Health exports finished medicines from India to the UAE for pharmaceutical distribution and institutional supply. Request a product or tender quotation.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.332Z",
+      "updatedAt": "2026-12-14T13:51:32.332Z",
+      "references": [
+        {
+          "label": "Emirates Drug Establishment marketing authorisation",
+          "url": "https://www.ede.gov.ae/en/web/ede/w/issuance-of-marketing-authorization-for-a-drug-or-biopharmaceutical-product"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "region": "Asia",
+      "regionOrder": 3,
+      "sortOrder": 8,
+      "flagImage": "/assets/flags/vietnam.png",
+      "eyebrow": "COUNTRY PAGE  /  VIETNAM",
+      "h1": "Finished pharmaceutical formulations for Vietnam",
+      "intro": "Zeovus Health exports finished medicines from India, including antihistamines, antidiabetics and cardiovascular medicines. For a buyer in Vietnam comparing two offers for the same molecule, dosage form and pack size can make a material difference to the price.",
+      "supplyHeading": "Matching an existing product line",
+      "supplyBody": "For a repeat requirement, we describe each medicine as it will be ordered and received. For example, the quotation identifies a modified-release tablet explicitly, together with its strength and the number of tablets per sale pack.",
+      "regulatoryHeading": "Marketing authorisation in Vietnam",
+      "regulatoryBody": "Vietnam’s Drug Administration publishes drug marketing authorisations. We compare the proposed medicine with the relevant record and approved particulars, including the dosage form, strength and pack, and can provide the product quality dossier for registration review.",
+      "ctaText": "Enquire about formulations for Vietnam",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Drug Administration of Vietnam marketing authorisation database\",\"url\":\"https://dichvucong.dav.gov.vn/congbothuoc/index\"},{\"label\":\"Vietnam Ministry of Health registration rules\",\"url\":\"https://vanban.chinhphu.vn/?classid=0&docid=213708&pageid=27160\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/vietnam/",
+      "metaTitle": "Finished Medicines for Vietnam | Zeovus Health",
+      "metaDescription": "Explore Indian finished formulations for Vietnam, with commercial quotations that identify release form, strength and sale pack for each product line.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.333Z",
+      "updatedAt": "2026-12-14T13:51:32.333Z",
+      "references": [
+        {
+          "label": "Drug Administration of Vietnam marketing authorisation database",
+          "url": "https://dichvucong.dav.gov.vn/congbothuoc/index"
+        },
+        {
+          "label": "Vietnam Ministry of Health registration rules",
+          "url": "https://vanban.chinhphu.vn/?classid=0&docid=213708&pageid=27160"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "slug": "chile",
+      "name": "Chile",
+      "region": "Latin America",
+      "regionOrder": 4,
+      "sortOrder": 1,
+      "flagImage": "/assets/flags/chile.png",
+      "eyebrow": "COUNTRY PAGE  /  CHILE",
+      "h1": "Finished medicines for Chile",
+      "intro": "Zeovus Health offers finished pharmaceutical formulations from India for Chilean distributors and institutional buyers. For an oral generic, our offer identifies the medicine, strength, release form and pack size so the buyer can assess the proposed product against the purchase specification.",
+      "supplyHeading": "Choosing the formulation for a Chilean order",
+      "supplyBody": "An immediate-release tablet and a prolonged-release tablet can carry the same generic name. We identify the release form in the quotation and confirm which product-specific equivalence evidence is available before agreeing the order.",
+      "regulatoryHeading": "ISP registration and therapeutic equivalence",
+      "regulatoryBody": "Chile’s Instituto de Salud Pública (ISP) registers medicines for distribution in Chile. Where the ISP requires proof of therapeutic equivalence, the evidence must cover the relevant formulation. We can provide the registration dossier and applicable equivalence documentation for the product offered.",
+      "ctaText": "Discuss a Chilean product requirement",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"ISP Chile pharmaceutical registration\",\"url\":\"https://www.ispch.cl/anamed/medicamentos/registro-sanitario-de-productos-farmaceuticos/\"},{\"label\":\"ISP Chile therapeutic equivalence\",\"url\":\"https://www.ispch.cl/anamed/bioequivalencia/\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/chile/",
+      "metaTitle": "Finished Pharmaceutical Formulations for Chile | Zeovus Health",
+      "metaDescription": "Explore finished generics from India for Chile. Review release form, pack size, ISP registration and applicable therapeutic equivalence evidence with Zeovus Health.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.334Z",
+      "updatedAt": "2026-12-14T13:51:32.334Z",
+      "references": [
+        {
+          "label": "ISP Chile pharmaceutical registration",
+          "url": "https://www.ispch.cl/anamed/medicamentos/registro-sanitario-de-productos-farmaceuticos/"
+        },
+        {
+          "label": "ISP Chile therapeutic equivalence",
+          "url": "https://www.ispch.cl/anamed/bioequivalencia/"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "slug": "mexico",
+      "name": "Mexico",
+      "region": "Latin America",
+      "regionOrder": 4,
+      "sortOrder": 2,
+      "flagImage": "/assets/flags/mexico.png",
+      "eyebrow": "COUNTRY PAGE  /  MEXICO",
+      "h1": "Finished pharmaceutical formulations for Mexico",
+      "intro": "Zeovus Health offers commercial packs of finished medicines from India for Mexican importers and distributors. For an oral solid, the price covers a defined presentation, from the blister configuration to the number of tablets or capsules in the carton.",
+      "supplyHeading": "Agreeing the carton before placing an order",
+      "supplyBody": "For a medicine sold in more than one pack size, we identify the exact pack on each quotation line. Before artwork is released, we check the Spanish-language carton and primary label against the presentation agreed with the buyer.",
+      "regulatoryHeading": "COFEPRIS registration and Mexican labelling",
+      "regulatoryBody": "COFEPRIS provides a registration route for foreign-manufactured generic medicines. For the chosen product, we align the supporting quality documents with the applicable filing and check the labelling against the authorised particulars and Mexico’s NOM-072 standard.",
+      "ctaText": "Request a Mexico pack quotation",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"COFEPRIS registration of foreign generics\",\"url\":\"https://www.gob.mx/tramites/ficha/registro-sanitario-de-medicamentos-alopaticos-vacunas-y-hemoderivados-de-fabricacion-extranjera-generico/COFEPRIS399\"},{\"label\":\"Mexican official labelling standard NOM-072\",\"url\":\"https://sidof.segob.gob.mx/notas/docFuente/5278341\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/mexico/",
+      "metaTitle": "Finished Medicines for Mexico | Zeovus Health",
+      "metaDescription": "Discuss finished medicines from India for Mexico, including blister configurations, Spanish-language labels and COFEPRIS requirements for imported generics.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.335Z",
+      "updatedAt": "2026-12-14T13:51:32.335Z",
+      "references": [
+        {
+          "label": "COFEPRIS registration of foreign generics",
+          "url": "https://www.gob.mx/tramites/ficha/registro-sanitario-de-medicamentos-alopaticos-vacunas-y-hemoderivados-de-fabricacion-extranjera-generico/COFEPRIS399"
+        },
+        {
+          "label": "Mexican official labelling standard NOM-072",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5278341"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "slug": "venezuela",
+      "name": "Venezuela",
+      "region": "Latin America",
+      "regionOrder": 4,
+      "sortOrder": 3,
+      "flagImage": "/assets/flags/venezuela.png",
+      "eyebrow": "COUNTRY PAGE  /  VENEZUELA",
+      "h1": "Finished medicines for Venezuela",
+      "intro": "Zeovus Health offers finished medicines from India for pharmaceutical buyers in Venezuela. Our portfolio includes tablets and capsules for pharmacy orders, as well as liquid and dry injectables for hospital procurement.",
+      "supplyHeading": "Defining an injectable order",
+      "supplyBody": "For a hospital buying dry injectables, we quote the strength per vial, vials per carton and any diluent included in the presentation. The buyer can compare offers on the same basis and plan deliveries against the number of vials required.",
+      "regulatoryHeading": "Venezuelan registration and Spanish product information",
+      "regulatoryBody": "Venezuela’s medicines law provides for registration through a sponsoring pharmacist and technical evaluation by the Instituto Nacional de Higiene Rafael Rangel. Labels and package inserts must be in Spanish. We can supply the product file and align the vial label, carton and insert with the authorised presentation.",
+      "ctaText": "Discuss pharmaceutical supply for Venezuela",
+      "ctaUrl": "/contact/",
+      "referencesJson": "[{\"label\":\"Venezuelan medicines law, articles 18–22\",\"url\":\"https://sherloc.unodc.org/cld/uploads/res/document/ven/ley-de-medicamentos_html/Venezuela_Ley_de_medicamentos.pdf#page=6\"}]",
+      "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/venezuela/",
+      "metaTitle": "Finished Medicines and Injectables for Venezuela | Zeovus Health",
+      "metaDescription": "Explore oral medicines and hospital injectables from India for Venezuela. Discuss vial strengths, cartons and Spanish-language product information with Zeovus Health.",
+      "isActive": true,
+      "createdAt": "2026-12-14T13:51:32.336Z",
+      "updatedAt": "2026-12-14T13:51:32.336Z",
+      "references": [
+        {
+          "label": "Venezuelan medicines law, articles 18–22",
+          "url": "https://sherloc.unodc.org/cld/uploads/res/document/ven/ley-de-medicamentos_html/Venezuela_Ley_de_medicamentos.pdf#page=6"
+        }
+      ]
+    }
+  ]
+}

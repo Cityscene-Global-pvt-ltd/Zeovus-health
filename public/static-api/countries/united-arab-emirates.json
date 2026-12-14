@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "data": {
+    "id": 16,
+    "slug": "united-arab-emirates",
+    "name": "United Arab Emirates",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 7,
+    "flagImage": "/assets/flags/united-arab-emirates.png",
+    "eyebrow": "COUNTRY PAGE  /  UNITED ARAB EMIRATES",
+    "h1": "Finished pharmaceutical supply in the UAE",
+    "intro": "Zeovus Health exports finished pharmaceutical formulations from India to the United Arab Emirates. For UAE buyers, we supply distributor orders and quote institutional requirements by medicine, strength and pack. Our export range covers oral, topical and sterile dosage forms.",
+    "supplyHeading": "A quotation built around the order",
+    "supplyBody": "For a hospital requirement, the unit of purchase may be a vial, an ampoule or a carton. We specify the presentation and units per carton, making the quoted quantity and delivery schedule clear.",
+    "regulatoryHeading": "UAE market requirements",
+    "regulatoryBody": "Medicines for sale in the UAE follow the applicable Emirates Drug Establishment (EDE) marketing authorisation. Product specifications and the commercial presentation must match that authorisation.",
+    "ctaText": "Request a UAE supply quotation",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Emirates Drug Establishment marketing authorisation\",\"url\":\"https://www.ede.gov.ae/en/web/ede/w/issuance-of-marketing-authorization-for-a-drug-or-biopharmaceutical-product\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/united-arab-emirates/",
+    "metaTitle": "Pharmaceutical Supplier for the UAE | Zeovus Health",
+    "metaDescription": "Zeovus Health exports finished medicines from India to the UAE for pharmaceutical distribution and institutional supply. Request a product or tender quotation.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.332Z",
+    "updatedAt": "2026-12-14T13:51:32.332Z",
+    "references": [
+      {
+        "label": "Emirates Drug Establishment marketing authorisation",
+        "url": "https://www.ede.gov.ae/en/web/ede/w/issuance-of-marketing-authorization-for-a-drug-or-biopharmaceutical-product"
+      }
+    ]
+  }
+}

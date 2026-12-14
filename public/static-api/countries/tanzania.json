@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 6,
+    "slug": "tanzania",
+    "name": "Tanzania",
+    "region": "Africa",
+    "regionOrder": 1,
+    "sortOrder": 6,
+    "flagImage": "/assets/flags/tanzania.png",
+    "eyebrow": "COUNTRY PAGE  /  TANZANIA",
+    "h1": "Pharmaceutical exports to mainland Tanzania",
+    "intro": "Zeovus Health supplies finished medicines from India to pharmaceutical buyers in mainland Tanzania. For oral medicines, our range includes tablets, capsules, syrups and powders. We agree the commercial pack and remaining shelf life before scheduling the shipment.",
+    "supplyHeading": "A pack suited to the medicine",
+    "supplyBody": "For tablets in a blister and syrup in a bottle, the packaging is part of what the buyer purchases. Our offer identifies the pack, the number of units and the quantity available for delivery.",
+    "regulatoryHeading": "Mainland Tanzanian market requirements",
+    "regulatoryBody": "Supply follows the applicable Tanzania Medicines and Medical Devices Authority (TMDA) authorisation. Stability data for the intended container and closure support the labelled storage conditions and shelf life.",
+    "ctaText": "Discuss supply to mainland Tanzania",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"TMDA marketing authorisation procedures\",\"url\":\"https://tmda.go.tz/pages/procedures-for-market-authorization\"},{\"label\":\"TMDA stability testing guidance\",\"url\":\"https://www.tmda.go.tz/uploads/publications/en1547290783-guidelines%20on%20stability%20testing%20requirements%20for%20apis%20and%20fpps.pdf\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/tanzania/",
+    "metaTitle": "Pharmaceutical Supplier for Tanzania | Zeovus Health",
+    "metaDescription": "Zeovus Health supplies finished oral medicines from India to mainland Tanzania. Discuss commercial packs, delivery quantities and remaining shelf life.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.323Z",
+    "updatedAt": "2026-12-14T13:51:32.323Z",
+    "references": [
+      {
+        "label": "TMDA marketing authorisation procedures",
+        "url": "https://tmda.go.tz/pages/procedures-for-market-authorization"
+      },
+      {
+        "label": "TMDA stability testing guidance",
+        "url": "https://www.tmda.go.tz/uploads/publications/en1547290783-guidelines%20on%20stability%20testing%20requirements%20for%20apis%20and%20fpps.pdf"
+      }
+    ]
+  }
+}

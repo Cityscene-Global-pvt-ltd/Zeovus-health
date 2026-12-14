@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 2,
+    "slug": "ethiopia",
+    "name": "Ethiopia",
+    "region": "Africa",
+    "regionOrder": 1,
+    "sortOrder": 2,
+    "flagImage": "/assets/flags/ethiopia.png",
+    "eyebrow": "COUNTRY PAGE  /  ETHIOPIA",
+    "h1": "Finished pharmaceutical exports to Ethiopia",
+    "intro": "Zeovus Health supplies finished medicines to Ethiopia for pharmaceutical distribution and institutional orders. We handle tenders quoted by tablet, vial or pack and schedule deliveries against the buyer’s required quantities.",
+    "supplyHeading": "From tender quantity to shipment",
+    "supplyBody": "A tender may quote individual units while the shipment travels in cartons. We set out the units per pack, packs per carton and number of cartons offered. Where deliveries are phased, the same breakdown applies to each instalment.",
+    "regulatoryHeading": "Ethiopian market requirements",
+    "regulatoryBody": "The finished medicine follows Ethiopian Food and Drug Authority (EFDA) registration. For commercial consignments, the registered product and quantities are matched to the applicable import permit in iImport.",
+    "ctaText": "Request an Ethiopian tender quotation",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"EFDA medicine registration guideline\",\"url\":\"https://www.efda.gov.et/wp-content/uploads/2024/06/2024.03.01-Guideline-for-Registration-of-Medicine.pdf\"},{\"label\":\"EFDA electronic regulatory information system\",\"url\":\"https://www.eris.efda.gov.et/\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/ethiopia/",
+    "metaTitle": "Pharmaceutical Supplier for Ethiopia | Zeovus Health",
+    "metaDescription": "Zeovus Health supplies finished pharmaceuticals from India to Ethiopia. Discuss distributor orders, tender packs, delivery quantities and staged shipments.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.319Z",
+    "updatedAt": "2026-12-14T13:51:32.319Z",
+    "references": [
+      {
+        "label": "EFDA medicine registration guideline",
+        "url": "https://www.efda.gov.et/wp-content/uploads/2024/06/2024.03.01-Guideline-for-Registration-of-Medicine.pdf"
+      },
+      {
+        "label": "EFDA electronic regulatory information system",
+        "url": "https://www.eris.efda.gov.et/"
+      }
+    ]
+  }
+}

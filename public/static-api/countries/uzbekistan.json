@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 9,
+    "slug": "uzbekistan",
+    "name": "Uzbekistan",
+    "region": "CIS",
+    "regionOrder": 2,
+    "sortOrder": 3,
+    "flagImage": "/assets/flags/uzbekistan.png",
+    "eyebrow": "COUNTRY PAGE  /  UZBEKISTAN",
+    "h1": "Pharmaceutical formulations for Uzbekistan",
+    "intro": "A blister of ten tablets and a carton of thirty are very different purchasing units. Zeovus Health quotes finished medicines from India for buyers in Uzbekistan with the unit price, pack count and order quantity shown together.",
+    "supplyHeading": "Comparing packs for a repeat order",
+    "supplyBody": "For tablets and capsules, our offer specifies the number of units per blister and blisters per carton. A buyer comparing prices can see exactly how many saleable packs each offer covers.",
+    "regulatoryHeading": "Checking the registered presentation",
+    "regulatoryBody": "Uzbekistan’s Center for Pharmaceutical Products Safety publishes the State Register of Medicines and a separate resource for commercial packs and instructions for use. We check the proposed formulation and pack against the relevant product record before confirming a commercial order.",
+    "ctaText": "Request prices for Uzbekistan",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Uzbekistan State Register of Medicines\",\"url\":\"https://old.uzpharm-control.uz/en/pages/state-register-of-medicines-and-medical-products\"},{\"label\":\"Commercial packs and instructions for use\",\"url\":\"https://old.uzpharm-control.uz/en/registries/api-mpip\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/uzbekistan/",
+    "metaTitle": "Finished Pharmaceutical Products for Uzbekistan | Zeovus Health",
+    "metaDescription": "Compare finished medicine prices by blister, carton and order quantity for Uzbekistan. Explore Zeovus Health’s oral formulations and product registration resources.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.325Z",
+    "updatedAt": "2026-12-14T13:51:32.325Z",
+    "references": [
+      {
+        "label": "Uzbekistan State Register of Medicines",
+        "url": "https://old.uzpharm-control.uz/en/pages/state-register-of-medicines-and-medical-products"
+      },
+      {
+        "label": "Commercial packs and instructions for use",
+        "url": "https://old.uzpharm-control.uz/en/registries/api-mpip"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 19,
+    "slug": "mexico",
+    "name": "Mexico",
+    "region": "Latin America",
+    "regionOrder": 4,
+    "sortOrder": 2,
+    "flagImage": "/assets/flags/mexico.png",
+    "eyebrow": "COUNTRY PAGE  /  MEXICO",
+    "h1": "Finished pharmaceutical formulations for Mexico",
+    "intro": "Zeovus Health offers commercial packs of finished medicines from India for Mexican importers and distributors. For an oral solid, the price covers a defined presentation, from the blister configuration to the number of tablets or capsules in the carton.",
+    "supplyHeading": "Agreeing the carton before placing an order",
+    "supplyBody": "For a medicine sold in more than one pack size, we identify the exact pack on each quotation line. Before artwork is released, we check the Spanish-language carton and primary label against the presentation agreed with the buyer.",
+    "regulatoryHeading": "COFEPRIS registration and Mexican labelling",
+    "regulatoryBody": "COFEPRIS provides a registration route for foreign-manufactured generic medicines. For the chosen product, we align the supporting quality documents with the applicable filing and check the labelling against the authorised particulars and Mexico’s NOM-072 standard.",
+    "ctaText": "Request a Mexico pack quotation",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"COFEPRIS registration of foreign generics\",\"url\":\"https://www.gob.mx/tramites/ficha/registro-sanitario-de-medicamentos-alopaticos-vacunas-y-hemoderivados-de-fabricacion-extranjera-generico/COFEPRIS399\"},{\"label\":\"Mexican official labelling standard NOM-072\",\"url\":\"https://sidof.segob.gob.mx/notas/docFuente/5278341\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/mexico/",
+    "metaTitle": "Finished Medicines for Mexico | Zeovus Health",
+    "metaDescription": "Discuss finished medicines from India for Mexico, including blister configurations, Spanish-language labels and COFEPRIS requirements for imported generics.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.335Z",
+    "updatedAt": "2026-12-14T13:51:32.335Z",
+    "references": [
+      {
+        "label": "COFEPRIS registration of foreign generics",
+        "url": "https://www.gob.mx/tramites/ficha/registro-sanitario-de-medicamentos-alopaticos-vacunas-y-hemoderivados-de-fabricacion-extranjera-generico/COFEPRIS399"
+      },
+      {
+        "label": "Mexican official labelling standard NOM-072",
+        "url": "https://sidof.segob.gob.mx/notas/docFuente/5278341"
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "slug": "democratic-republic-of-the-congo",
+    "name": "DR Congo",
+    "region": "Africa",
+    "regionOrder": 1,
+    "sortOrder": 1,
+    "flagImage": "/assets/flags/democratic-republic-of-the-congo.png",
+    "eyebrow": "COUNTRY PAGE  /  DEMOCRATIC REPUBLIC OF THE CONGO",
+    "h1": "Finished medicines for the Democratic Republic of the Congo",
+    "intro": "Zeovus Health exports finished medicines from India. For procurement teams in the Democratic Republic of the Congo (DRC), our range includes oral formulations for pharmacies and liquid and dry injectables for hospitals.",
+    "supplyHeading": "Quoting a hospital order by the vial",
+    "supplyBody": "A hospital buyer may request a price per vial while its warehouse receives full cartons. Our offer shows both quantities. For a dry injectable, it also identifies the vial strength and whether the proposed pack includes a diluent.",
+    "regulatoryHeading": "Product and import authorisations in the DRC",
+    "regulatoryBody": "ACOREP publishes the DRC’s register of authorised medicines. The national trade portal distinguishes the product’s marketing authorisation (AMM) from the authorisation to import a consignment. We match the product and shipment details to the relevant approvals.",
+    "ctaText": "Enquire about a DRC hospital or distributor order",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"ACOREP register of authorised medicines\",\"url\":\"https://acorep.gouv.cd/repertoire-des-medicaments-autorises/\"},{\"label\":\"DRC government medicines import procedure\",\"url\":\"https://portal.commerce.gouv.cd/procedure/212?l=fr\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/democratic-republic-of-the-congo/",
+    "metaTitle": "Finished Medicines for DR Congo | Zeovus Health",
+    "metaDescription": "Explore finished medicines from India for DRC pharmaceutical procurement, including hospital injectables, vial and carton quotations, and ACOREP requirements.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.317Z",
+    "updatedAt": "2026-12-14T13:51:32.317Z",
+    "references": [
+      {
+        "label": "ACOREP register of authorised medicines",
+        "url": "https://acorep.gouv.cd/repertoire-des-medicaments-autorises/"
+      },
+      {
+        "label": "DRC government medicines import procedure",
+        "url": "https://portal.commerce.gouv.cd/procedure/212?l=fr"
+      }
+    ]
+  }
+}

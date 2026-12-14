@@ -1,0 +1,439 @@
+import React, { useState, useRef } from 'react';
+import { Link } from 'react-router-dom';
+import { ChevronLeft, ChevronRight, Play, Pause, Globe2, PackageCheck, ShieldCheck } from 'lucide-react';
+import { useApiResource } from '../hooks/useApi';
+import { useDocumentMeta } from '../hooks/useDocumentMeta';
+import LoadingState from '../components/LoadingState';
+import ErrorState from '../components/ErrorState';
+import EditorialBanner from '../components/EditorialBanner';
+import { assetUrl } from '../utils/url';
+
+export default function Home({ bootstrap }) {
+  const { data: page, loading: pageLoading, error: pageError, reload: reloadPage } = useApiResource('/api/public/pages/home');
+  const { data: catalog, loading: catalogLoading } = useApiResource('/api/public/products');
+  const { data: newsList, loading: newsLoading } = useApiResource('/api/public/news?limit=6');
+
+  const [slideIdx, setSlideIdx] = useState(0);
+  const [videoPlaying, setVideoPlaying] = useState(true);
+  const videoRef = useRef(null);
+
+  useDocumentMeta({
+    title: page?.metaTitle,
+    description: page?.metaDescription,
+    canonical: page?.canonicalUrl,
+  });
+
+  if (pageLoading || catalogLoading || newsLoading) {
+    return <LoadingState label="Loading Zeovus Health..." />;
+  }
+
+  if (pageError || !page) {
+    return <ErrorState message={pageError || 'Home page content is unavailable.'} onRetry={reloadPage} />;
+  }
+
+  const getSection = (key) => page.sections?.find((s) => s.sectionKey === key) || null;
+  const heroSec = getSection('hero_actions');
+  const areasSec = getSection('therapeutic_areas');
+  const supplySec = getSection('supply_flexibility');
+  const qualitySec = getSection('quality_standards');
+  const newsSec = getSection('news_heading');
+
+  const statsItems = Array.isArray(heroSec?.items) ? heroSec.items : [];
+  const therapeuticAreas = catalog?.therapeuticAreas || [];
+  const authorities = bootstrap?.qualityAuthorities || [];
+  const articles = Array.isArray(newsList) ? newsList : [];
+
+  const totalSlides = Math.max(articles.length, 1);
+  const currentArticle = articles[slideIdx % totalSlides] || null;
+  const featuredArticle = articles[(slideIdx + 1) % totalSlides] || currentArticle;
+
+  const prevSlide = () => setSlideIdx((prev) => (prev - 1 + totalSlides) % totalSlides);
+  const nextSlide = () => setSlideIdx((prev) => (prev + 1) % totalSlides);
+
+  const toggleVideo = () => {
+    const el = videoRef.current;
+    if (!el) return;
+    if (el.paused) {
+      el.play().catch(() => {});
+      setVideoPlaying(true);
+    } else {
+      el.pause();
+      setVideoPlaying(false);
+    }
+  };
+
+  const formatDate = (d) =>
+    d
+      ? new Date(d)
+          .toLocaleDateString('en-US', {
+            month: 'long',
+            day: 'numeric',
+            year: 'numeric',
+          })
+          .toUpperCase()
+      : '';
+
+  const experienceStat = statsItems[0] || { stat: '20+', label: 'Years of global pharmaceutical leadership experience' };
+  const portfolioStat = statsItems[1] || { stat: '60+', label: 'Finished formulations across core therapeutic areas' };
+
+  return (
+    <div className="bg-white">
+      {/* 1. AbbVie-style Hero: clean H1 + CTAs only on the image (no eyebrow, no wall of body text on photo) */}
+      <EditorialBanner
+        isHero
+        title={page.h1}
+        imageUrl={heroSec?.imageUrl}
+        imageAlt="Zeovus Health pharmaceutical export operations in India"
+        ctaText={heroSec?.ctaText}
+        ctaUrl={heroSec?.ctaUrl}
+        secondaryCtaText={heroSec?.secondaryCtaText}
+        secondaryCtaUrl={heroSec?.secondaryCtaUrl}
+        bottomPaddingClass={articles.length > 0 ? 'pt-20 pb-36 sm:pt-28 sm:pb-48' : 'py-20 sm:py-28'}
+      />
+
+      {/* 2. AbbVie Overlapping White Card (News + Featured + < • • • > Blue Dots) */}
+      {articles.length > 0 && (
+        <section aria-label={newsSec?.heading || 'News and Featured Updates'} className="px-4 sm:px-6 lg:px-8">
+          <div className="max-w-5xl mx-auto -mt-20 sm:-mt-28 relative z-20">
+            <div className="bg-white rounded-tl-[24px] shadow-[0_14px_40px_rgba(7,29,73,0.08)] border border-zeovus-border px-6 py-8 sm:px-10 sm:py-10">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+                <div className="lg:col-span-5">
+                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-zeovus-navy pb-3 border-b border-zeovus-border">
+                    {newsSec?.heading || 'News'}
+                  </p>
+                  {currentArticle && (
+                    <div className="pt-5 space-y-2.5">
+                      {currentArticle.publishedAt && (
+                        <p className="text-[11px] font-bold tracking-[0.08em] text-zeovus-muted">
+                          {formatDate(currentArticle.publishedAt)}
+                        </p>
+                      )}
+                      <h2 className="text-lg sm:text-xl font-medium text-zeovus-navy leading-snug">
+                        <Link to={`/news/${currentArticle.slug}/`} className="hover:text-zeovus-blue transition-colors">
+                          {currentArticle.title}
+                        </Link>
+                      </h2>
+                    </div>
+                  )}
+                </div>
+
+                <div className="lg:col-span-7">
+                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-zeovus-navy pb-3 border-b border-zeovus-border">
+                    Featured
+                  </p>
+                  {featuredArticle && (
+                    <div className="pt-5 flex flex-col sm:flex-row gap-5 items-start">
+                      {featuredArticle.imageUrl && (
+                        <Link to={`/news/${featuredArticle.slug}/`} className="w-full sm:w-48 shrink-0 overflow-hidden bg-zeovus-surface">
+                          <img
+                            src={assetUrl(featuredArticle.imageUrl)}
+                            alt={featuredArticle.title}
+                            className="w-full aspect-[16/10] object-cover"
+                          />
+                        </Link>
+                      )}
+                      <div className="space-y-2 min-w-0">
+                        <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-zeovus-muted">
+                          {featuredArticle.publishedAt ? `${formatDate(featuredArticle.publishedAt)} · ` : ''}
+                          <span className="text-zeovus-navy">{featuredArticle.category}</span>
+                        </p>
+                        <h3 className="text-base sm:text-lg font-medium text-zeovus-navy leading-snug">
+                          <Link to={`/news/${featuredArticle.slug}/`} className="hover:text-zeovus-blue transition-colors">
+                            {featuredArticle.title}
+                          </Link>
+                        </h3>
+                        <Link
+                          to={`/news/${featuredArticle.slug}/`}
+                          className="inline-flex items-center gap-1 pt-1 text-[11px] font-bold uppercase tracking-[0.12em] text-zeovus-blue-mid hover:text-zeovus-blue-dark"
+                        >
+                          <span>Read article</span>
+                          <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
+                        </Link>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+
+            {/* AbbVie < • • • > Blue Dots Control */}
+            <div className="pt-6 pb-2 flex items-center gap-3">
+              <button
+                type="button"
+                onClick={prevSlide}
+                aria-label="Previous update"
+                className="p-1.5 text-zeovus-navy hover:text-zeovus-blue transition-colors"
+              >
+                <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+              </button>
+              <div className="flex items-center gap-2.5" role="tablist" aria-label="News slides">
+                {articles.map((art, i) => (
+                  <button
+                    key={art.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={i === slideIdx}
+                    aria-label={`View update ${i + 1}: ${art.title}`}
+                    onClick={() => setSlideIdx(i)}
+                    className={`w-2.5 h-2.5 rounded-full transition-colors ${
+                      i === slideIdx ? 'bg-zeovus-navy' : 'bg-[#B9C8DC] hover:bg-zeovus-blue-mid'
+                    }`}
+                  />
+                ))}
+              </div>
+              <button
+                type="button"
+                onClick={nextSlide}
+                aria-label="Next update"
+                className="p-1.5 text-zeovus-navy hover:text-zeovus-blue transition-colors"
+              >
+                <ChevronRight className="w-5 h-5" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 3. AbbVie Editorial Split: Verbatim Lead Paragraph + Experience/Portfolio Focus */}
+      <section className="pt-14 pb-10 sm:pt-20 sm:pb-12 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            <div className="lg:col-span-6">
+              <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-[-0.025em] leading-[1.12] text-zeovus-navy">
+                Finished medicines built for{' '}
+                <span className="text-zeovus-blue-mid">global distribution.</span>
+              </h2>
+            </div>
+            <div className="lg:col-span-6 space-y-4">
+              <p className="text-base sm:text-lg text-zeovus-slate leading-relaxed">
+                {page.lead}
+              </p>
+              <Link
+                to="/about/"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.12em] text-zeovus-blue-mid hover:text-zeovus-blue-dark transition-colors"
+              >
+                <span>About Zeovus Health</span>
+                <ChevronRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. AbbVie Full-Width Video Section (Manufacturing & Supply Reel + Stepped Blue Grading) */}
+      {supplySec && (
+        <div className="px-3 sm:px-6 lg:px-8 py-8">
+          <section className="max-w-7xl mx-auto relative overflow-hidden rounded-tl-[32px] sm:rounded-tl-[44px] bg-zeovus-navy text-white min-h-[460px] flex items-center">
+            <video
+              ref={videoRef}
+              autoPlay
+              muted
+              loop
+              playsInline
+              poster={assetUrl(supplySec.imageUrl || '/assets/editorial/facility-manufacturing.jpg')}
+              aria-hidden="true"
+              className="absolute inset-0 w-full h-full object-cover object-center"
+            >
+              <source src={assetUrl('/assets/editorial/zeovus-manufacturing.mp4')} type="video/mp4" />
+            </video>
+
+            <div className="absolute inset-0 banner-stepped-scrim pointer-events-none" aria-hidden="true" />
+            <div className="absolute inset-0 banner-stepped-bars pointer-events-none" aria-hidden="true" />
+
+            <div className="relative z-10 w-full px-6 sm:px-14 lg:px-20 py-16 sm:py-24 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+              <div className="max-w-2xl space-y-5">
+                <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-[-0.025em] leading-[1.12] text-white">
+                  {supplySec.heading}
+                </h2>
+                <p className="text-base sm:text-lg text-slate-100 leading-relaxed">
+                  {supplySec.body}
+                </p>
+                {supplySec.ctaText && supplySec.ctaUrl && (
+                  <div className="pt-2">
+                    <Link
+                      to={supplySec.ctaUrl}
+                      className="inline-flex items-center gap-2 px-6 py-3 border border-white/75 text-white hover:bg-white hover:text-zeovus-navy text-xs font-bold uppercase tracking-[0.12em] transition-colors"
+                    >
+                      <span>{supplySec.ctaText}</span>
+                      <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                    </Link>
+                  </div>
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={toggleVideo}
+                aria-label={videoPlaying ? 'Pause manufacturing background video' : 'Play manufacturing background video'}
+                className="self-start lg:self-end inline-flex items-center gap-2 px-4 py-2.5 bg-zeovus-navy/80 hover:bg-zeovus-navy border border-white/40 text-white text-xs font-bold uppercase tracking-[0.1em] transition-colors"
+              >
+                {videoPlaying ? <Pause className="w-3.5 h-3.5" aria-hidden="true" /> : <Play className="w-3.5 h-3.5" aria-hidden="true" />}
+                <span>{videoPlaying ? 'Pause video' : 'Play video'}</span>
+              </button>
+            </div>
+          </section>
+        </div>
+      )}
+
+      {/* 5. AbbVie 3-Column Feature + Fact Dashboard (6-3-3 layout) */}
+      <section aria-label="Global reach and portfolio scale" className="py-8 sm:py-12 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <Link
+              to="/about/#global-outlook"
+              className="lg:col-span-6 relative overflow-hidden rounded-tl-[28px] bg-zeovus-navy text-white p-8 sm:p-10 flex flex-col justify-end min-h-[260px] group"
+            >
+              <img
+                src={assetUrl('/assets/editorial/commercial-packaging.jpg')}
+                alt="Global pharmaceutical markets served by Zeovus Health"
+                loading="lazy"
+                className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-500"
+              />
+              <div className="absolute inset-0 banner-stepped-scrim pointer-events-none" aria-hidden="true" />
+              <div className="relative z-10 space-y-2.5">
+                <h2 className="text-2xl sm:text-3xl font-bold tracking-[-0.02em] leading-snug text-white">
+                  20 country supply &amp; registration guides across Africa, CIS, Asia, and Latin America
+                </h2>
+                <span className="inline-flex items-center gap-1 pt-1 text-xs font-bold uppercase tracking-[0.12em] text-sky-300 group-hover:text-white">
+                  <span>Explore Our Global Outlook</span>
+                  <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                </span>
+              </div>
+            </Link>
+
+            <div className="lg:col-span-3 bg-zeovus-blue-light rounded-tl-[24px] p-8 flex flex-col justify-between min-h-[220px]">
+              <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-zeovus-blue">
+                Leadership Heritage
+              </p>
+              <div className="space-y-2 pt-6">
+                <p className="text-5xl font-bold tracking-tight text-zeovus-navy">
+                  {experienceStat.stat}
+                </p>
+                <p className="text-sm text-zeovus-slate leading-relaxed">
+                  {experienceStat.label}
+                </p>
+              </div>
+            </div>
+
+            <div className="lg:col-span-3 bg-zeovus-navy text-white rounded-tl-[24px] p-8 flex flex-col justify-between min-h-[220px]">
+              <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-sky-300">
+                Export Portfolio
+              </p>
+              <div className="space-y-2 pt-6">
+                <p className="text-5xl font-bold tracking-tight text-white">
+                  {portfolioStat.stat}
+                </p>
+                <p className="text-sm text-slate-200 leading-relaxed">
+                  {portfolioStat.label}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Therapeutic Areas (Clean two-column borderless index — ZERO boxes) */}
+      {areasSec && (
+        <section className="py-16 sm:py-20 bg-white border-t border-zeovus-border">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start mb-10">
+              <div className="lg:col-span-6">
+                <h2 className="text-3xl sm:text-4xl font-bold tracking-[-0.025em] leading-[1.12] text-zeovus-navy">
+                  Medicines across{' '}
+                  <span className="text-zeovus-blue-mid">therapeutic areas.</span>
+                </h2>
+              </div>
+              <div className="lg:col-span-6 space-y-4">
+                <p className="text-base sm:text-lg text-zeovus-slate leading-relaxed">
+                  {areasSec.body}
+                </p>
+                {areasSec.ctaText && areasSec.ctaUrl && (
+                  <Link
+                    to={areasSec.ctaUrl}
+                    className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.12em] text-zeovus-blue-mid hover:text-zeovus-blue-dark transition-colors"
+                  >
+                    <span>{areasSec.ctaText}</span>
+                    <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
+                )}
+              </div>
+            </div>
+
+            {therapeuticAreas.length > 0 && (
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-14 border-t border-zeovus-border">
+                {therapeuticAreas.map((area) => (
+                  <li key={area.id} className="border-b border-zeovus-border">
+                    <Link
+                      to={`/products/?area=${area.slug}`}
+                      className="group py-4 flex items-center justify-between gap-4 hover:pl-1.5 transition-all"
+                    >
+                      <div className="min-w-0">
+                        <span className="block text-base font-semibold text-zeovus-navy group-hover:text-zeovus-blue transition-colors">
+                          {area.name}
+                        </span>
+                        <span className="block text-sm text-zeovus-slate truncate">
+                          {area.medicineClasses}
+                        </span>
+                      </div>
+                      <ChevronRight
+                        className="w-4 h-4 text-zeovus-blue-mid shrink-0 group-hover:translate-x-0.5 transition-transform"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      )}
+
+      {/* 7. Quality Standards & Regulatory Authorities (Clean box-free list on ice background) */}
+      {qualitySec && (
+        <section className="py-16 sm:py-20 bg-zeovus-surface border-t border-zeovus-border">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+              <div className="lg:col-span-5 space-y-4">
+                <h2 className="text-3xl sm:text-4xl font-bold tracking-[-0.025em] leading-[1.15] text-zeovus-navy">
+                  Quality standards and{' '}
+                  <span className="text-zeovus-blue-mid">regulatory authorities.</span>
+                </h2>
+                {qualitySec.body && (
+                  <p className="text-base text-zeovus-slate leading-relaxed">
+                    {qualitySec.body}
+                  </p>
+                )}
+                <div className="pt-2 flex flex-wrap gap-6 text-xs font-bold uppercase tracking-[0.12em] text-zeovus-blue-mid">
+                  <Link to="/capabilities/" className="inline-flex items-center gap-1.5 hover:text-zeovus-blue-dark">
+                    <PackageCheck className="w-4 h-4" aria-hidden="true" />
+                    <span>Quality documents</span>
+                  </Link>
+                  <Link to="/about/#global-outlook" className="inline-flex items-center gap-1.5 hover:text-zeovus-blue-dark">
+                    <Globe2 className="w-4 h-4" aria-hidden="true" />
+                    <span>Global directory</span>
+                  </Link>
+                </div>
+              </div>
+
+              <div className="lg:col-span-7 border-t border-zeovus-border">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 divide-y divide-zeovus-border sm:gap-x-10">
+                  {authorities.map((auth) => (
+                    <li key={auth.id} className="py-4 border-b border-zeovus-border flex items-start gap-3">
+                      <ShieldCheck className="w-4 h-4 text-zeovus-blue shrink-0 mt-1" aria-hidden="true" />
+                      <div>
+                        <span className="block text-base font-bold text-zeovus-navy">{auth.name}</span>
+                        {auth.fullTitle && (
+                          <span className="block text-xs text-zeovus-slate mt-0.5">{auth.fullTitle}</span>
+                        )}
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}

@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "data": {
+    "id": 4,
+    "slug": "products",
+    "path": "/products/",
+    "navLabel": "Products",
+    "navOrder": 4,
+    "eyebrow": "MAIN NAVIGATION / PRODUCTS",
+    "h1": "Pharmaceutical products by therapeutic area",
+    "lead": "Explore our finished pharmaceutical formulations by the condition they address or the class they belong to. Each enquiry can be quoted for the strength, dosage form and pack required in your market.",
+    "metaTitle": "Pharmaceutical Products by Therapeutic Area | Zeovus Health",
+    "metaDescription": "Browse antihistamines, antidiabetics and other finished medicines by therapeutic area. Explore tablets, capsules, softgels, injectables, dry injectables and respules.",
+    "canonicalUrl": "https://zeovushealth.com/products/",
+    "schemaType": "CollectionPage",
+    "isActive": true,
+    "updatedAt": "2026-12-14T13:51:32.279Z",
+    "sections": [
+      {
+        "id": 13,
+        "pageId": 4,
+        "sectionKey": "therapeutic_areas_intro",
+        "sortOrder": 1,
+        "eyebrow": "60+ Finished Formulations",
+        "heading": "Explore therapeutic areas",
+        "subheading": null,
+        "body": "Select a therapeutic area below to inspect medicine classes and representative finished formulations available for export quotations.",
+        "ctaText": null,
+        "ctaUrl": null,
+        "secondaryCtaText": null,
+        "secondaryCtaUrl": null,
+        "imageUrl": "/assets/editorial/clinical-specialists.jpg",
+        "itemsJson": null,
+        "isActive": true,
+        "updatedAt": "2026-12-14T13:51:32.280Z",
+        "items": []
+      },
+      {
+        "id": 14,
+        "pageId": 4,
+        "sectionKey": "dosage_forms_intro",
+        "sortOrder": 2,
+        "eyebrow": "Commercial Presentations",
+        "heading": "Browse available dosage forms",
+        "subheading": null,
+        "body": "Every product enquiry can be specified by dosage form, strength, release profile, and commercial carton configuration.",
+        "ctaText": "Request product availability and pricing",
+        "ctaUrl": "/contact/",
+        "secondaryCtaText": null,
+        "secondaryCtaUrl": null,
+        "imageUrl": null,
+        "itemsJson": null,
+        "isActive": true,
+        "updatedAt": "2026-12-14T13:51:32.281Z",
+        "items": []
+      }
+    ]
+  }
+}

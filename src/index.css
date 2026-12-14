@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    color: #071D49;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    text-wrap: balance;
+  }
+
+  p, li, dd {
+    text-wrap: pretty;
+  }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid #004C97;
+    outline-offset: 2px;
+  }
+}
+
+/* Stepped TATA-blue directional gradient scrim over photography */
+.banner-stepped-scrim {
+  background: linear-gradient(
+    90deg,
+    rgba(7, 29, 73, 0.96) 0%,
+    rgba(7, 29, 73, 0.92) 24%,
+    rgba(0, 53, 107, 0.84) 40%,
+    rgba(0, 76, 151, 0.62) 56%,
+    rgba(0, 76, 151, 0.28) 74%,
+    rgba(0, 76, 151, 0.08) 90%,
+    rgba(0, 76, 151, 0) 100%
+  );
+}
+
+.banner-stepped-bars {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 44px,
+    rgba(7, 29, 73, 0.08) 44px,
+    rgba(7, 29, 73, 0.08) 88px
+  );
+}
+
+/* Accessible skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #004C97;
+  color: #FFFFFF;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+@media (max-width: 768px) {
+  .banner-stepped-scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 29, 73, 0.80) 0%,
+      rgba(7, 29, 73, 0.92) 55%,
+      rgba(7, 29, 73, 0.97) 100%
+    );
+  }
+}

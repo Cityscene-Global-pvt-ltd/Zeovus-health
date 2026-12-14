@@ -1,0 +1,233 @@
+{
+  "success": true,
+  "data": {
+    "settings": {
+      "company_name": "Zeovus Health",
+      "parent_organization_name": "Zeovus Group",
+      "parent_organization_url": "https://www.zeovus.com/businesses",
+      "contact_email": "info@zeovushealth.com",
+      "logo_url": "/assets/zeovus-health-logo.png",
+      "experience_years": "20+",
+      "product_count_display": "60+",
+      "markets_count_display": "20",
+      "origin_country": "India",
+      "footer_tagline": "Finished pharmaceutical formulations exported from India for distributors, healthcare institutions and public-sector tenders worldwide."
+    },
+    "navigation": [
+      {
+        "slug": "home",
+        "path": "/",
+        "navLabel": "Home",
+        "navOrder": 1,
+        "eyebrow": "MAIN NAVIGATION / HOME",
+        "h1": "Zeovus Health is a leading exporter of finished pharmaceutical formulations from India",
+        "lead": "We supply finished medicines to pharmaceutical distributors, healthcare institutions and public-sector buyers worldwide. Our portfolio ranges from tablets, capsules and softgels to sterile injectables, dry injectables and respules. Zeovus Health is part of the Zeovus Group, with a leadership team that brings 20+ years of experience across global markets.",
+        "sections": [
+          {
+            "sectionKey": "hero_actions",
+            "heading": "Zeovus Health is a leading exporter of finished pharmaceutical formulations from India"
+          },
+          {
+            "sectionKey": "therapeutic_areas",
+            "heading": "Medicines across therapeutic areas"
+          },
+          {
+            "sectionKey": "supply_flexibility",
+            "heading": "Small orders, repeat supply and large tenders"
+          },
+          {
+            "sectionKey": "quality_standards",
+            "heading": "Quality standards and regulatory authorities"
+          },
+          {
+            "sectionKey": "news_heading",
+            "heading": "News"
+          }
+        ]
+      },
+      {
+        "slug": "about",
+        "path": "/about/",
+        "navLabel": "About Us",
+        "navOrder": 2,
+        "eyebrow": "MAIN NAVIGATION / ABOUT US",
+        "h1": "Pharmaceutical exports are our business",
+        "lead": "Zeovus Health is the finished pharmaceuticals export business of the Zeovus Group. Based in India, we supply medicines to international distributors, pharmaceutical companies and institutional buyers. Our leadership brings 20+ years of experience across global markets.",
+        "sections": [
+          {
+            "sectionKey": "portfolio_focus",
+            "heading": "A portfolio for pharmacies and hospitals"
+          },
+          {
+            "sectionKey": "supply_fit",
+            "heading": "Supply that fits the order"
+          },
+          {
+            "sectionKey": "zeovus_group",
+            "heading": "Part of the Zeovus Group"
+          },
+          {
+            "sectionKey": "global_outlook",
+            "heading": "Our Global Outlook"
+          }
+        ]
+      },
+      {
+        "slug": "capabilities",
+        "path": "/capabilities/",
+        "navLabel": "Capabilities",
+        "navOrder": 3,
+        "eyebrow": "MAIN NAVIGATION / CAPABILITIES",
+        "h1": "Finished formulation exports",
+        "lead": "Zeovus Health supplies finished medicines by strength, dosage form and commercial pack.",
+        "sections": [
+          {
+            "sectionKey": "dosage_forms",
+            "heading": "Dosage forms we export"
+          },
+          {
+            "sectionKey": "moq_to_tenders",
+            "heading": "From a small MOQ to scheduled deliveries"
+          },
+          {
+            "sectionKey": "quality_documents",
+            "heading": "Quality assurance and documents supplied with an order"
+          }
+        ]
+      },
+      {
+        "slug": "products",
+        "path": "/products/",
+        "navLabel": "Products",
+        "navOrder": 4,
+        "eyebrow": "MAIN NAVIGATION / PRODUCTS",
+        "h1": "Pharmaceutical products by therapeutic area",
+        "lead": "Explore our finished pharmaceutical formulations by the condition they address or the class they belong to. Each enquiry can be quoted for the strength, dosage form and pack required in your market.",
+        "sections": [
+          {
+            "sectionKey": "therapeutic_areas_intro",
+            "heading": "Explore therapeutic areas"
+          },
+          {
+            "sectionKey": "dosage_forms_intro",
+            "heading": "Browse available dosage forms"
+          }
+        ]
+      },
+      {
+        "slug": "contact",
+        "path": "/contact/",
+        "navLabel": "Contact Us",
+        "navOrder": 5,
+        "eyebrow": "MAIN NAVIGATION / CONTACT US",
+        "h1": "Contact our pharmaceutical export team",
+        "lead": "For finished medicine prices, product availability or a tender quotation, contact Zeovus Health. A product list or tender schedule is welcome.",
+        "sections": [
+          {
+            "sectionKey": "enquiry_form_intro",
+            "heading": "Send an export enquiry"
+          },
+          {
+            "sectionKey": "faq_heading",
+            "heading": "Frequently asked questions"
+          }
+        ]
+      }
+    ],
+    "qualityAuthorities": [
+      {
+        "id": 1,
+        "name": "WHO-GMP",
+        "fullTitle": "World Health Organization Good Manufacturing Practice",
+        "description": "Facility and batch compliance aligned to WHO international pharmaceutical quality guidelines.",
+        "sortOrder": 1,
+        "isActive": true
+      },
+      {
+        "id": 2,
+        "name": "EU-GMP",
+        "fullTitle": "European Union Good Manufacturing Practice",
+        "description": "Quality management systems supporting regulated market dossier and inspection expectations.",
+        "sortOrder": 2,
+        "isActive": true
+      },
+      {
+        "id": 3,
+        "name": "U.S. FDA",
+        "fullTitle": "U.S. Food and Drug Administration Standards",
+        "description": "Analytical and documentation discipline aligned with stringent regulatory benchmarks.",
+        "sortOrder": 3,
+        "isActive": true
+      },
+      {
+        "id": 4,
+        "name": "UK MHRA",
+        "fullTitle": "Medicines and Healthcare products Regulatory Agency",
+        "description": "Finished formulation controls aligned with UK quality release standards.",
+        "sortOrder": 4,
+        "isActive": true
+      },
+      {
+        "id": 5,
+        "name": "Australia TGA",
+        "fullTitle": "Therapeutic Goods Administration",
+        "description": "GMP and stability discipline compatible with PIC/S and TGA frameworks.",
+        "sortOrder": 5,
+        "isActive": true
+      },
+      {
+        "id": 6,
+        "name": "India CDSCO",
+        "fullTitle": "Central Drugs Standard Control Organisation",
+        "description": "Licensed manufacturing, Certificate of Pharmaceutical Product (CoPP), and export compliance from India.",
+        "sortOrder": 6,
+        "isActive": true
+      },
+      {
+        "id": 7,
+        "name": "GDP",
+        "fullTitle": "Good Distribution Practice",
+        "description": "Temperature, shelf-life, and transit integrity across international pharmaceutical consignments.",
+        "sortOrder": 7,
+        "isActive": true
+      },
+      {
+        "id": 8,
+        "name": "ISO 9001",
+        "fullTitle": "ISO 9001 Quality Management System",
+        "description": "Audited quality management processes covering batch documentation, release, and export dispatch.",
+        "sortOrder": 8,
+        "isActive": true
+      }
+    ],
+    "featuredAreas": [
+      {
+        "slug": "allergy-and-antihistamines",
+        "name": "Allergy and antihistamines"
+      },
+      {
+        "slug": "diabetes-and-metabolic-health",
+        "name": "Diabetes and metabolic health"
+      },
+      {
+        "slug": "cardiovascular-care",
+        "name": "Cardiovascular care"
+      },
+      {
+        "slug": "anti-infectives",
+        "name": "Anti-infectives"
+      },
+      {
+        "slug": "respiratory-care",
+        "name": "Respiratory care"
+      },
+      {
+        "slug": "gastroenterology",
+        "name": "Gastroenterology"
+      }
+    ],
+    "stats": {
+      "activeProductCount": 21
+    }
+  }
+}

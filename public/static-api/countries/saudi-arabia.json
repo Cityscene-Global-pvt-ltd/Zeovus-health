@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 13,
+    "slug": "saudi-arabia",
+    "name": "Saudi Arabia",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 4,
+    "flagImage": "/assets/flags/saudi-arabia.png",
+    "eyebrow": "COUNTRY PAGE  /  SAUDI ARABIA",
+    "h1": "Finished pharmaceutical supply in Saudi Arabia",
+    "intro": "Zeovus Health supplies finished formulations from India to the Saudi pharmaceutical market. We work with buyers introducing a medicine, replenishing distributor stock or purchasing several lines for a tender. Commercial offers can cover individual products or a wider therapeutic range.",
+    "supplyHeading": "Planning a portfolio order",
+    "supplyBody": "Different medicines in the same portfolio can have different pack sizes and opening quantities. We quote each line on its own terms and agree shipment dates for the volumes the buyer needs.",
+    "regulatoryHeading": "Saudi market requirements",
+    "regulatoryBody": "Supply follows the applicable Saudi Food and Drug Authority (SFDA) marketing authorisation, approved artwork and product information. A CoPP, site GMP evidence and stability data are available in support of the applicable registration file.",
+    "ctaText": "Discuss Saudi pharmaceutical supply",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"SFDA data requirements for human drugs\",\"url\":\"https://www.sfda.gov.sa/sites/default/files/2025-08/Data-Human-Drugs-SubV4.pdf\"},{\"label\":\"Pharmexcil Saudi buyer enquiry, 11 November 2026\",\"url\":\"https://pharmexcil.com/circulars/business-opportunity-%E2%80%93-saudi-arabian-pharmaceutical-company-seeking-indian-manufacturers-for-product-registration-and-commercialisation/16176/9c92f10d21754cdbc2c8327770e6b549.html\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/saudi-arabia/",
+    "metaTitle": "Pharmaceutical Supplier for Saudi Arabia | Zeovus Health",
+    "metaDescription": "Indian finished pharmaceutical exporter supplying Saudi buyers. Discuss launch quantities, distributor replenishment and pharmaceutical tender orders.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.329Z",
+    "updatedAt": "2026-12-14T13:51:32.329Z",
+    "references": [
+      {
+        "label": "SFDA data requirements for human drugs",
+        "url": "https://www.sfda.gov.sa/sites/default/files/2025-08/Data-Human-Drugs-SubV4.pdf"
+      },
+      {
+        "label": "Pharmexcil Saudi buyer enquiry, 11 November 2026",
+        "url": "https://pharmexcil.com/circulars/business-opportunity-%E2%80%93-saudi-arabian-pharmaceutical-company-seeking-indian-manufacturers-for-product-registration-and-commercialisation/16176/9c92f10d21754cdbc2c8327770e6b549.html"
+      }
+    ]
+  }
+}

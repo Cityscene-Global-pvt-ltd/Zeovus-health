@@ -1,0 +1,245 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  SUPER_ADMIN
+  ADMIN
+  EDITOR
+}
+
+enum EnquiryStatus {
+  NEW
+  IN_REVIEW
+  QUOTED
+  ARCHIVED
+}
+
+model User {
+  id           Int      @id @default(autoincrement())
+  name         String
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  role         UserRole @default(ADMIN)
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  @@map("users")
+}
+
+model SiteSetting {
+  id        Int      @id @default(autoincrement())
+  key       String   @unique
+  value     String   @db.Text
+  group     String   @default("general")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("site_settings")
+}
+
+model Page {
+  id              Int           @id @default(autoincrement())
+  slug            String        @unique
+  path            String        @unique
+  navLabel        String?       @map("nav_label")
+  navOrder        Int           @default(0) @map("nav_order")
+  eyebrow         String?
+  h1              String
+  lead            String        @db.Text
+  metaTitle       String        @map("meta_title")
+  metaDescription String        @db.Text @map("meta_description")
+  canonicalUrl    String        @map("canonical_url")
+  schemaType      String        @default("WebPage") @map("schema_type")
+  isActive        Boolean       @default(true) @map("is_active")
+  updatedAt       DateTime      @updatedAt @map("updated_at")
+  sections        PageSection[]
+
+  @@map("pages")
+}
+
+model PageSection {
+  id               Int      @id @default(autoincrement())
+  pageId           Int      @map("page_id")
+  sectionKey       String   @map("section_key")
+  sortOrder        Int      @default(0) @map("sort_order")
+  eyebrow          String?
+  heading          String
+  subheading       String?  @db.Text
+  body             String?  @db.Text
+  ctaText          String?  @map("cta_text")
+  ctaUrl           String?  @map("cta_url")
+  secondaryCtaText String?  @map("secondary_cta_text")
+  secondaryCtaUrl  String?  @map("secondary_cta_url")
+  imageUrl         String?  @map("image_url")
+  itemsJson        String?  @db.LongText @map("items_json")
+  isActive         Boolean  @default(true) @map("is_active")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+  page             Page     @relation(fields: [pageId], references: [id], onDelete: Cascade)
+
+  @@unique([pageId, sectionKey])
+  @@map("page_sections")
+}
+
+model TherapeuticArea {
+  id              Int       @id @default(autoincrement())
+  slug            String    @unique
+  name            String
+  medicineClasses String    @db.Text @map("medicine_classes")
+  description     String?   @db.Text
+  sortOrder       Int       @default(0) @map("sort_order")
+  isActive        Boolean   @default(true) @map("is_active")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+  products        Product[]
+
+  @@map("therapeutic_areas")
+}
+
+model DosageForm {
+  id        Int      @id @default(autoincrement())
+  category  String
+  name      String
+  notes     String?
+  sortOrder Int      @default(0) @map("sort_order")
+  isActive  Boolean  @default(true) @map("is_active")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("dosage_forms")
+}
+
+model Product {
+  id                Int             @id @default(autoincrement())
+  slug              String          @unique
+  genericName       String          @map("generic_name")
+  strength          String
+  dosageForm        String          @map("dosage_form")
+  packSize          String          @map("pack_size")
+  releaseType       String?         @map("release_type")
+  therapeuticAreaId Int             @map("therapeutic_area_id")
+  registrationNotes String?         @db.Text @map("registration_notes")
+  isFeatured        Boolean         @default(false) @map("is_featured")
+  isActive          Boolean         @default(true) @map("is_active")
+  sortOrder         Int             @default(0) @map("sort_order")
+  createdAt         DateTime        @default(now()) @map("created_at")
+  updatedAt         DateTime        @updatedAt @map("updated_at")
+  therapeuticArea   TherapeuticArea @relation(fields: [therapeuticAreaId], references: [id], onDelete: Restrict)
+
+  @@index([therapeuticAreaId])
+  @@map("products")
+}
+
+model CountryGuide {
+  id                Int      @id @default(autoincrement())
+  slug              String   @unique
+  name              String
+  region            String
+  regionOrder       Int      @default(0) @map("region_order")
+  sortOrder         Int      @default(0) @map("sort_order")
+  flagImage         String   @map("flag_image")
+  eyebrow           String
+  h1                String
+  intro             String   @db.Text
+  supplyHeading     String   @map("supply_heading")
+  supplyBody        String   @db.Text @map("supply_body")
+  regulatoryHeading String   @map("regulatory_heading")
+  regulatoryBody    String   @db.Text @map("regulatory_body")
+  ctaText           String   @map("cta_text")
+  ctaUrl            String   @default("/contact/") @map("cta_url")
+  referencesJson    String   @db.Text @map("references_json")
+  canonicalUrl      String   @map("canonical_url")
+  metaTitle         String   @map("meta_title")
+  metaDescription   String   @db.Text @map("meta_description")
+  isActive          Boolean  @default(true) @map("is_active")
+  createdAt         DateTime @default(now()) @map("created_at")
+  updatedAt         DateTime @updatedAt @map("updated_at")
+
+  @@index([region, sortOrder])
+  @@map("country_guides")
+}
+
+model QualityAuthority {
+  id          Int     @id @default(autoincrement())
+  name        String  @unique
+  fullTitle   String? @map("full_title")
+  description String? @db.Text
+  sortOrder   Int     @default(0) @map("sort_order")
+  isActive    Boolean @default(true) @map("is_active")
+
+  @@map("quality_authorities")
+}
+
+model NewsArticle {
+  id              Int       @id @default(autoincrement())
+  slug            String    @unique
+  title           String
+  category        String    @default("Company Update")
+  excerpt         String    @db.Text
+  body            String    @db.LongText
+  imageUrl        String?   @map("image_url")
+  publishedAt     DateTime? @map("published_at")
+  isPublished     Boolean   @default(true) @map("is_published")
+  metaTitle       String?   @map("meta_title")
+  metaDescription String?   @db.Text @map("meta_description")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+
+  @@index([isPublished, publishedAt])
+  @@map("news_articles")
+}
+
+model FaqItem {
+  id        Int      @id @default(autoincrement())
+  question  String
+  answer    String   @db.Text
+  sortOrder Int      @default(0) @map("sort_order")
+  isActive  Boolean  @default(true) @map("is_active")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("faq_items")
+}
+
+model Enquiry {
+  id                 Int           @id @default(autoincrement())
+  name               String
+  company            String
+  workEmail          String        @map("work_email")
+  destinationCountry String        @map("destination_country")
+  enquiryType        String        @default("Export Quotation") @map("enquiry_type")
+  message            String        @db.Text
+  landingPage        String        @map("landing_page")
+  sourcePage         String?       @map("source_page")
+  attachmentName     String?       @map("attachment_name")
+  attachmentPath     String?       @map("attachment_path")
+  attachmentMime     String?       @map("attachment_mime")
+  attachmentSize     Int?          @map("attachment_size")
+  status             EnquiryStatus @default(NEW)
+  internalNotes      String?       @db.Text @map("internal_notes")
+  createdAt          DateTime      @default(now()) @map("created_at")
+  updatedAt          DateTime      @updatedAt @map("updated_at")
+
+  @@index([destinationCountry])
+  @@index([landingPage])
+  @@index([status, createdAt])
+  @@map("enquiries")
+}
+
+model MediaAsset {
+  id        Int      @id @default(autoincrement())
+  title     String
+  altText   String?  @map("alt_text")
+  filePath  String   @unique @map("file_path")
+  mimeType  String?  @map("mime_type")
+  fileSize  Int?     @map("file_size")
+  category  String   @default("general")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("media_assets")
+}

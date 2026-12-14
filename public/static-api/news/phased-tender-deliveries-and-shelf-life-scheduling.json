@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "data": {
+    "id": 2,
+    "slug": "phased-tender-deliveries-and-shelf-life-scheduling",
+    "title": "Structured delivery scheduling for multi-instalment hospital tenders",
+    "category": "Supply Operations",
+    "excerpt": "How Zeovus Health aligns vial and carton conversions, batch remaining shelf life, and staged shipment windows for institutional buyers.",
+    "body": "Institutional pharmaceutical tenders frequently quote unit demand across twelve months while warehouse intake happens in scheduled consignments. Our export operations team structures line-by-line quotations that state units per blister or vial, packs per carton, and guaranteed remaining shelf life at dispatch.",
+    "imageUrl": "/assets/editorial/commercial-packaging.jpg",
+    "publishedAt": "2026-11-12T09:00:00.000Z",
+    "isPublished": true,
+    "metaTitle": "Structured delivery scheduling for multi-instalment hospital tenders | Zeovus Health",
+    "metaDescription": "How Zeovus Health aligns vial and carton conversions, batch remaining shelf life, and staged shipment windows for institutional buyers.",
+    "createdAt": "2026-12-14T13:51:32.340Z",
+    "updatedAt": "2026-12-14T13:51:32.340Z"
+  }
+}

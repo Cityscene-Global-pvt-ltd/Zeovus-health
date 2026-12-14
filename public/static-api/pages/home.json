@@ -1,0 +1,129 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "slug": "home",
+    "path": "/",
+    "navLabel": "Home",
+    "navOrder": 1,
+    "eyebrow": "MAIN NAVIGATION / HOME",
+    "h1": "Zeovus Health is a leading exporter of finished pharmaceutical formulations from India",
+    "lead": "We supply finished medicines to pharmaceutical distributors, healthcare institutions and public-sector buyers worldwide. Our portfolio ranges from tablets, capsules and softgels to sterile injectables, dry injectables and respules. Zeovus Health is part of the Zeovus Group, with a leadership team that brings 20+ years of experience across global markets.",
+    "metaTitle": "Leading Pharmaceutical Exporter in India | Zeovus Health",
+    "metaDescription": "Zeovus Health exports finished medicines from India, including tablets, capsules, softgels, injectables and respules, for distributors and institutional tenders.",
+    "canonicalUrl": "https://zeovushealth.com/",
+    "schemaType": "WebPage",
+    "isActive": true,
+    "updatedAt": "2026-12-14T13:51:32.262Z",
+    "sections": [
+      {
+        "id": 1,
+        "pageId": 1,
+        "sectionKey": "hero_actions",
+        "sortOrder": 1,
+        "eyebrow": "Finished Formulations Export",
+        "heading": "Zeovus Health is a leading exporter of finished pharmaceutical formulations from India",
+        "subheading": null,
+        "body": "We supply finished medicines to pharmaceutical distributors, healthcare institutions and public-sector buyers worldwide. Our portfolio ranges from tablets, capsules and softgels to sterile injectables, dry injectables and respules. Zeovus Health is part of the Zeovus Group, with a leadership team that brings 20+ years of experience across global markets.",
+        "ctaText": "Explore our medicines",
+        "ctaUrl": "/products/",
+        "secondaryCtaText": "Request an export quotation",
+        "secondaryCtaUrl": "/contact/",
+        "imageUrl": "/assets/editorial/hero-export-operations.jpg",
+        "itemsJson": "[{\"stat\":\"20+\",\"label\":\"Years of global pharmaceutical leadership experience\"},{\"stat\":\"60+\",\"label\":\"Finished formulations across core therapeutic areas\"},{\"stat\":\"20\",\"label\":\"Dedicated country supply & regulatory market guides\"}]",
+        "isActive": true,
+        "updatedAt": "2026-12-14T13:51:32.264Z",
+        "items": [
+          {
+            "stat": "20+",
+            "label": "Years of global pharmaceutical leadership experience"
+          },
+          {
+            "stat": "60+",
+            "label": "Finished formulations across core therapeutic areas"
+          },
+          {
+            "stat": "20",
+            "label": "Dedicated country supply & regulatory market guides"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "pageId": 1,
+        "sectionKey": "therapeutic_areas",
+        "sortOrder": 2,
+        "eyebrow": "Portfolio Scope",
+        "heading": "Medicines across therapeutic areas",
+        "subheading": null,
+        "body": "Our range includes antihistamines, antidiabetics, cardiovascular medicines, anti-infectives and respiratory treatments. Explore the portfolio by therapeutic area to find the class of medicine you need.",
+        "ctaText": "Browse therapeutic areas",
+        "ctaUrl": "/products/",
+        "secondaryCtaText": null,
+        "secondaryCtaUrl": null,
+        "imageUrl": "/assets/editorial/lab-assurance.jpg",
+        "itemsJson": null,
+        "isActive": true,
+        "updatedAt": "2026-12-14T13:51:32.265Z",
+        "items": []
+      },
+      {
+        "id": 3,
+        "pageId": 1,
+        "sectionKey": "supply_flexibility",
+        "sortOrder": 3,
+        "eyebrow": "Order & Tender Execution",
+        "heading": "Small orders, repeat supply and large tenders",
+        "subheading": null,
+        "body": "A distributor launching a new strength may need a modest first order. A hospital tender may need several deliveries of the same medicine over the year. We agree the pack, quantity and delivery schedule for each order.",
+        "ctaText": "Explore our supply capabilities",
+        "ctaUrl": "/capabilities/",
+        "secondaryCtaText": null,
+        "secondaryCtaUrl": null,
+        "imageUrl": "/assets/editorial/export-logistics.jpg",
+        "itemsJson": null,
+        "isActive": true,
+        "updatedAt": "2026-12-14T13:51:32.266Z",
+        "items": []
+      },
+      {
+        "id": 4,
+        "pageId": 1,
+        "sectionKey": "quality_standards",
+        "sortOrder": 4,
+        "eyebrow": "Compliance & Documentation",
+        "heading": "Quality standards and regulatory authorities",
+        "subheading": null,
+        "body": "Every finished formulation consignment is backed by batch-level quality documentation and regulatory filings matched to the destination market.",
+        "ctaText": null,
+        "ctaUrl": null,
+        "secondaryCtaText": null,
+        "secondaryCtaUrl": null,
+        "imageUrl": "/assets/editorial/quality-control.jpg",
+        "itemsJson": null,
+        "isActive": true,
+        "updatedAt": "2026-12-14T13:51:32.267Z",
+        "items": []
+      },
+      {
+        "id": 5,
+        "pageId": 1,
+        "sectionKey": "news_heading",
+        "sortOrder": 5,
+        "eyebrow": "Updates",
+        "heading": "News",
+        "subheading": null,
+        "body": "Recent regulatory dossier updates, market supply milestones, and export announcements from Zeovus Health.",
+        "ctaText": "View all updates",
+        "ctaUrl": "/news/",
+        "secondaryCtaText": null,
+        "secondaryCtaUrl": null,
+        "imageUrl": null,
+        "itemsJson": null,
+        "isActive": true,
+        "updatedAt": "2026-12-14T13:51:32.268Z",
+        "items": []
+      }
+    ]
+  }
+}

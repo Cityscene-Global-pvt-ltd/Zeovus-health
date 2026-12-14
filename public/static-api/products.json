@@ -1,0 +1,682 @@
+{
+  "success": true,
+  "data": {
+    "therapeuticAreas": [
+      {
+        "id": 1,
+        "slug": "allergy-and-antihistamines",
+        "name": "Allergy and antihistamines",
+        "medicineClasses": "Antihistamines and other anti-allergic medicines",
+        "description": null,
+        "sortOrder": 1,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.285Z",
+        "updatedAt": "2026-12-14T13:51:32.285Z"
+      },
+      {
+        "id": 2,
+        "slug": "diabetes-and-metabolic-health",
+        "name": "Diabetes and metabolic health",
+        "medicineClasses": "Antidiabetics, including oral glucose-lowering medicines",
+        "description": null,
+        "sortOrder": 2,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.287Z",
+        "updatedAt": "2026-12-14T13:51:32.287Z"
+      },
+      {
+        "id": 3,
+        "slug": "cardiovascular-care",
+        "name": "Cardiovascular care",
+        "medicineClasses": "Antihypertensives and lipid-lowering medicines",
+        "description": null,
+        "sortOrder": 3,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.288Z",
+        "updatedAt": "2026-12-14T13:51:32.288Z"
+      },
+      {
+        "id": 4,
+        "slug": "anti-infectives",
+        "name": "Anti-infectives",
+        "medicineClasses": "Antibacterials, antifungals and antivirals",
+        "description": null,
+        "sortOrder": 4,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.289Z",
+        "updatedAt": "2026-12-14T13:51:32.289Z"
+      },
+      {
+        "id": 5,
+        "slug": "respiratory-care",
+        "name": "Respiratory care",
+        "medicineClasses": "Bronchodilators, mucolytics and respiratory anti-inflammatory medicines",
+        "description": null,
+        "sortOrder": 5,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.289Z",
+        "updatedAt": "2026-12-14T13:51:32.289Z"
+      },
+      {
+        "id": 6,
+        "slug": "gastroenterology",
+        "name": "Gastroenterology",
+        "medicineClasses": "Acid-suppressing medicines, antiemetics and antispasmodics",
+        "description": null,
+        "sortOrder": 6,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.290Z",
+        "updatedAt": "2026-12-14T13:51:32.290Z"
+      },
+      {
+        "id": 7,
+        "slug": "pain-and-inflammation",
+        "name": "Pain and inflammation",
+        "medicineClasses": "Analgesics and non-steroidal anti-inflammatory drugs (NSAIDs)",
+        "description": null,
+        "sortOrder": 7,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.291Z",
+        "updatedAt": "2026-12-14T13:51:32.291Z"
+      },
+      {
+        "id": 8,
+        "slug": "dermatology",
+        "name": "Dermatology",
+        "medicineClasses": "Topical anti-inflammatory medicines and other skin treatments",
+        "description": null,
+        "sortOrder": 8,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.292Z",
+        "updatedAt": "2026-12-14T13:51:32.292Z"
+      },
+      {
+        "id": 9,
+        "slug": "womens-health",
+        "name": "Women’s health",
+        "medicineClasses": "Gynaecological and hormonal medicines",
+        "description": null,
+        "sortOrder": 9,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.293Z",
+        "updatedAt": "2026-12-14T13:51:32.293Z"
+      },
+      {
+        "id": 10,
+        "slug": "eye-care",
+        "name": "Eye care",
+        "medicineClasses": "Ophthalmic lubricants and other eye medicines",
+        "description": null,
+        "sortOrder": 10,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.294Z",
+        "updatedAt": "2026-12-14T13:51:32.294Z"
+      }
+    ],
+    "dosageForms": [
+      {
+        "id": 1,
+        "category": "Oral dosage forms",
+        "name": "Tablets",
+        "notes": null,
+        "sortOrder": 1,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 2,
+        "category": "Oral dosage forms",
+        "name": "Capsules",
+        "notes": null,
+        "sortOrder": 2,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 3,
+        "category": "Oral dosage forms",
+        "name": "Softgels",
+        "notes": null,
+        "sortOrder": 3,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 4,
+        "category": "Oral dosage forms",
+        "name": "Syrups",
+        "notes": null,
+        "sortOrder": 4,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 5,
+        "category": "Oral dosage forms",
+        "name": "Powders",
+        "notes": null,
+        "sortOrder": 5,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 6,
+        "category": "Oral dosage forms",
+        "name": "Sachets",
+        "notes": null,
+        "sortOrder": 6,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 7,
+        "category": "Topical and respiratory",
+        "name": "Ointments",
+        "notes": null,
+        "sortOrder": 7,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 8,
+        "category": "Topical and respiratory",
+        "name": "Eye drops",
+        "notes": null,
+        "sortOrder": 8,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 9,
+        "category": "Topical and respiratory",
+        "name": "Nasal drops",
+        "notes": null,
+        "sortOrder": 9,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 10,
+        "category": "Topical and respiratory",
+        "name": "Respules (unit-dose nebuliser formulations)",
+        "notes": null,
+        "sortOrder": 10,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 11,
+        "category": "Parenterals",
+        "name": "Injectables (liquid)",
+        "notes": null,
+        "sortOrder": 11,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      },
+      {
+        "id": 12,
+        "category": "Parenterals",
+        "name": "Dry injectables (powders for injection)",
+        "notes": null,
+        "sortOrder": 12,
+        "isActive": true,
+        "createdAt": "2026-12-14T13:51:32.296Z",
+        "updatedAt": "2026-12-14T13:51:32.296Z"
+      }
+    ],
+    "products": [
+      {
+        "id": 1,
+        "slug": "cetirizine-10mg-tablets",
+        "genericName": "Cetirizine Hydrochloride",
+        "strength": "10 mg",
+        "dosageForm": "Tablets",
+        "packSize": "10 x 10 Blister Carton",
+        "releaseType": "Immediate-release",
+        "therapeuticAreaId": 1,
+        "registrationNotes": "CTD dossier & CoPP available",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 1,
+        "createdAt": "2026-12-14T13:51:32.298Z",
+        "updatedAt": "2026-12-14T13:51:32.298Z",
+        "therapeuticArea": {
+          "id": 1,
+          "slug": "allergy-and-antihistamines",
+          "name": "Allergy and antihistamines"
+        }
+      },
+      {
+        "id": 2,
+        "slug": "fexofenadine-120mg-tablets",
+        "genericName": "Fexofenadine Hydrochloride",
+        "strength": "120 mg",
+        "dosageForm": "Tablets",
+        "packSize": "3 x 10 Blister Carton",
+        "releaseType": "Film-coated",
+        "therapeuticAreaId": 1,
+        "registrationNotes": "CTD dossier & stability data",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 2,
+        "createdAt": "2026-12-14T13:51:32.300Z",
+        "updatedAt": "2026-12-14T13:51:32.300Z",
+        "therapeuticArea": {
+          "id": 1,
+          "slug": "allergy-and-antihistamines",
+          "name": "Allergy and antihistamines"
+        }
+      },
+      {
+        "id": 3,
+        "slug": "levocetirizine-5mg-5ml-syrup",
+        "genericName": "Levocetirizine Dihydrochloride",
+        "strength": "2.5 mg / 5 mL",
+        "dosageForm": "Syrups",
+        "packSize": "60 mL Bottle in Mono-carton",
+        "releaseType": "Oral solution",
+        "therapeuticAreaId": 1,
+        "registrationNotes": "Measuring cup included",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 3,
+        "createdAt": "2026-12-14T13:51:32.301Z",
+        "updatedAt": "2026-12-14T13:51:32.301Z",
+        "therapeuticArea": {
+          "id": 1,
+          "slug": "allergy-and-antihistamines",
+          "name": "Allergy and antihistamines"
+        }
+      },
+      {
+        "id": 4,
+        "slug": "metformin-500mg-sr-tablets",
+        "genericName": "Metformin Hydrochloride",
+        "strength": "500 mg",
+        "dosageForm": "Tablets",
+        "packSize": "10 x 10 Alu-PVC Blister",
+        "releaseType": "Prolonged-release",
+        "therapeuticAreaId": 2,
+        "registrationNotes": "Release-specific bioequivalence data available",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 4,
+        "createdAt": "2026-12-14T13:51:32.302Z",
+        "updatedAt": "2026-12-14T13:51:32.302Z",
+        "therapeuticArea": {
+          "id": 2,
+          "slug": "diabetes-and-metabolic-health",
+          "name": "Diabetes and metabolic health"
+        }
+      },
+      {
+        "id": 5,
+        "slug": "metformin-1000mg-ir-tablets",
+        "genericName": "Metformin Hydrochloride",
+        "strength": "1000 mg",
+        "dosageForm": "Tablets",
+        "packSize": "3 x 10 Blister Carton",
+        "releaseType": "Immediate-release",
+        "therapeuticAreaId": 2,
+        "registrationNotes": "Quoted separately by strength",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 5,
+        "createdAt": "2026-12-14T13:51:32.303Z",
+        "updatedAt": "2026-12-14T13:51:32.303Z",
+        "therapeuticArea": {
+          "id": 2,
+          "slug": "diabetes-and-metabolic-health",
+          "name": "Diabetes and metabolic health"
+        }
+      },
+      {
+        "id": 6,
+        "slug": "glimepiride-2mg-tablets",
+        "genericName": "Glimepiride",
+        "strength": "2 mg",
+        "dosageForm": "Tablets",
+        "packSize": "3 x 10 Blister Carton",
+        "releaseType": "Immediate-release",
+        "therapeuticAreaId": 2,
+        "registrationNotes": "Stability Zone IVb",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 6,
+        "createdAt": "2026-12-14T13:51:32.304Z",
+        "updatedAt": "2026-12-14T13:51:32.304Z",
+        "therapeuticArea": {
+          "id": 2,
+          "slug": "diabetes-and-metabolic-health",
+          "name": "Diabetes and metabolic health"
+        }
+      },
+      {
+        "id": 7,
+        "slug": "amlodipine-5mg-tablets",
+        "genericName": "Amlodipine Besilate",
+        "strength": "5 mg",
+        "dosageForm": "Tablets",
+        "packSize": "10 x 10 Blister / 100s Tender Pack",
+        "releaseType": "Immediate-release",
+        "therapeuticAreaId": 3,
+        "registrationNotes": "Suitable for retail & tender lines",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 7,
+        "createdAt": "2026-12-14T13:51:32.305Z",
+        "updatedAt": "2026-12-14T13:51:32.305Z",
+        "therapeuticArea": {
+          "id": 3,
+          "slug": "cardiovascular-care",
+          "name": "Cardiovascular care"
+        }
+      },
+      {
+        "id": 8,
+        "slug": "losartan-50mg-tablets",
+        "genericName": "Losartan Potassium",
+        "strength": "50 mg",
+        "dosageForm": "Tablets",
+        "packSize": "3 x 10 Alu-Alu Blister",
+        "releaseType": "Film-coated",
+        "therapeuticAreaId": 3,
+        "registrationNotes": "CoA & CoPP ready",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 8,
+        "createdAt": "2026-12-14T13:51:32.306Z",
+        "updatedAt": "2026-12-14T13:51:32.306Z",
+        "therapeuticArea": {
+          "id": 3,
+          "slug": "cardiovascular-care",
+          "name": "Cardiovascular care"
+        }
+      },
+      {
+        "id": 9,
+        "slug": "atorvastatin-20mg-tablets",
+        "genericName": "Atorvastatin Calcium",
+        "strength": "20 mg",
+        "dosageForm": "Tablets",
+        "packSize": "3 x 10 Alu-Alu Blister",
+        "releaseType": "Film-coated",
+        "therapeuticAreaId": 3,
+        "registrationNotes": "Zone IVb stability available",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 9,
+        "createdAt": "2026-12-14T13:51:32.307Z",
+        "updatedAt": "2026-12-14T13:51:32.307Z",
+        "therapeuticArea": {
+          "id": 3,
+          "slug": "cardiovascular-care",
+          "name": "Cardiovascular care"
+        }
+      },
+      {
+        "id": 10,
+        "slug": "ceftriaxone-1g-dry-injectable",
+        "genericName": "Ceftriaxone Sodium",
+        "strength": "1 g / vial",
+        "dosageForm": "Dry injectables (powders for injection)",
+        "packSize": "1 Vial + 10 mL WFI / 10 Vials Carton",
+        "releaseType": "Sterile powder for injection",
+        "therapeuticAreaId": 4,
+        "registrationNotes": "Quoted with or without diluent",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 10,
+        "createdAt": "2026-12-14T13:51:32.307Z",
+        "updatedAt": "2026-12-14T13:51:32.307Z",
+        "therapeuticArea": {
+          "id": 4,
+          "slug": "anti-infectives",
+          "name": "Anti-infectives"
+        }
+      },
+      {
+        "id": 11,
+        "slug": "amoxicillin-clavulanate-625mg-tablets",
+        "genericName": "Amoxicillin + Clavulanic Acid",
+        "strength": "500 mg + 125 mg",
+        "dosageForm": "Tablets",
+        "packSize": "2 x 7 Alu-Alu Strip",
+        "releaseType": "Film-coated",
+        "therapeuticAreaId": 4,
+        "registrationNotes": "Moisture-barrier alu-alu pack",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 11,
+        "createdAt": "2026-12-14T13:51:32.308Z",
+        "updatedAt": "2026-12-14T13:51:32.308Z",
+        "therapeuticArea": {
+          "id": 4,
+          "slug": "anti-infectives",
+          "name": "Anti-infectives"
+        }
+      },
+      {
+        "id": 12,
+        "slug": "azithromycin-500mg-tablets",
+        "genericName": "Azithromycin",
+        "strength": "500 mg",
+        "dosageForm": "Tablets",
+        "packSize": "1 x 3 / 10 x 3 Blister Carton",
+        "releaseType": "Film-coated",
+        "therapeuticAreaId": 4,
+        "registrationNotes": "CTD dossier available",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 12,
+        "createdAt": "2026-12-14T13:51:32.309Z",
+        "updatedAt": "2026-12-14T13:51:32.309Z",
+        "therapeuticArea": {
+          "id": 4,
+          "slug": "anti-infectives",
+          "name": "Anti-infectives"
+        }
+      },
+      {
+        "id": 13,
+        "slug": "budesonide-0-5mg-respules",
+        "genericName": "Budesonide Nebuliser Suspension",
+        "strength": "0.5 mg / 2 mL",
+        "dosageForm": "Respules (unit-dose nebuliser formulations)",
+        "packSize": "4 x 5 LDPE Respules in Foil Pouch",
+        "releaseType": "Unit-dose nebuliser suspension",
+        "therapeuticAreaId": 5,
+        "registrationNotes": "Sterile BFS unit-dose pack",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 13,
+        "createdAt": "2026-12-14T13:51:32.310Z",
+        "updatedAt": "2026-12-14T13:51:32.310Z",
+        "therapeuticArea": {
+          "id": 5,
+          "slug": "respiratory-care",
+          "name": "Respiratory care"
+        }
+      },
+      {
+        "id": 14,
+        "slug": "salbutamol-2-5mg-respules",
+        "genericName": "Salbutamol Sulphate",
+        "strength": "2.5 mg / 2.5 mL",
+        "dosageForm": "Respules (unit-dose nebuliser formulations)",
+        "packSize": "4 x 5 Unit-Dose Respules",
+        "releaseType": "Nebuliser solution",
+        "therapeuticAreaId": 5,
+        "registrationNotes": "Hospital & distributor pack",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 14,
+        "createdAt": "2026-12-14T13:51:32.311Z",
+        "updatedAt": "2026-12-14T13:51:32.311Z",
+        "therapeuticArea": {
+          "id": 5,
+          "slug": "respiratory-care",
+          "name": "Respiratory care"
+        }
+      },
+      {
+        "id": 15,
+        "slug": "omeprazole-20mg-capsules",
+        "genericName": "Omeprazole",
+        "strength": "20 mg",
+        "dosageForm": "Capsules",
+        "packSize": "10 x 10 Alu-Alu Strip",
+        "releaseType": "Gastro-resistant",
+        "therapeuticAreaId": 6,
+        "registrationNotes": "Enteric-coated pellets",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 15,
+        "createdAt": "2026-12-14T13:51:32.311Z",
+        "updatedAt": "2026-12-14T13:51:32.311Z",
+        "therapeuticArea": {
+          "id": 6,
+          "slug": "gastroenterology",
+          "name": "Gastroenterology"
+        }
+      },
+      {
+        "id": 16,
+        "slug": "ondansetron-4mg-2ml-injectable",
+        "genericName": "Ondansetron Hydrochloride",
+        "strength": "4 mg / 2 mL",
+        "dosageForm": "Injectables (liquid)",
+        "packSize": "5 x 2 mL Glass Ampoules",
+        "releaseType": "Sterile solution for injection",
+        "therapeuticAreaId": 6,
+        "registrationNotes": "Hospital parenteral presentation",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 16,
+        "createdAt": "2026-12-14T13:51:32.312Z",
+        "updatedAt": "2026-12-14T13:51:32.312Z",
+        "therapeuticArea": {
+          "id": 6,
+          "slug": "gastroenterology",
+          "name": "Gastroenterology"
+        }
+      },
+      {
+        "id": 17,
+        "slug": "diclofenac-75mg-3ml-injectable",
+        "genericName": "Diclofenac Sodium",
+        "strength": "75 mg / 3 mL",
+        "dosageForm": "Injectables (liquid)",
+        "packSize": "5 x 3 mL Ampoules",
+        "releaseType": "Sterile IM/IV solution",
+        "therapeuticAreaId": 7,
+        "registrationNotes": "Tender & hospital pack",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 17,
+        "createdAt": "2026-12-14T13:51:32.313Z",
+        "updatedAt": "2026-12-14T13:51:32.313Z",
+        "therapeuticArea": {
+          "id": 7,
+          "slug": "pain-and-inflammation",
+          "name": "Pain and inflammation"
+        }
+      },
+      {
+        "id": 18,
+        "slug": "ibuprofen-400mg-softgels",
+        "genericName": "Ibuprofen",
+        "strength": "400 mg",
+        "dosageForm": "Softgels",
+        "packSize": "3 x 10 Blister Carton",
+        "releaseType": "Liquid-filled softgel",
+        "therapeuticAreaId": 7,
+        "registrationNotes": "Commercial pharmacy presentation",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 18,
+        "createdAt": "2026-12-14T13:51:32.314Z",
+        "updatedAt": "2026-12-14T13:51:32.314Z",
+        "therapeuticArea": {
+          "id": 7,
+          "slug": "pain-and-inflammation",
+          "name": "Pain and inflammation"
+        }
+      },
+      {
+        "id": 19,
+        "slug": "mometasone-0-1-ointment",
+        "genericName": "Mometasone Furoate",
+        "strength": "0.1% w/w",
+        "dosageForm": "Ointments",
+        "packSize": "15 g Laminated Tube in Carton",
+        "releaseType": "Topical ointment",
+        "therapeuticAreaId": 8,
+        "registrationNotes": "Container-closure stability available",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 19,
+        "createdAt": "2026-12-14T13:51:32.315Z",
+        "updatedAt": "2026-12-14T13:51:32.315Z",
+        "therapeuticArea": {
+          "id": 8,
+          "slug": "dermatology",
+          "name": "Dermatology"
+        }
+      },
+      {
+        "id": 20,
+        "slug": "progesterone-200mg-softgels",
+        "genericName": "Micronised Progesterone",
+        "strength": "200 mg",
+        "dosageForm": "Softgels",
+        "packSize": "1 x 10 / 3 x 10 Blister Carton",
+        "releaseType": "Oral/vaginal soft capsule",
+        "therapeuticAreaId": 9,
+        "registrationNotes": "Custom Spanish/French/English artwork",
+        "isFeatured": false,
+        "isActive": true,
+        "sortOrder": 20,
+        "createdAt": "2026-12-14T13:51:32.315Z",
+        "updatedAt": "2026-12-14T13:51:32.315Z",
+        "therapeuticArea": {
+          "id": 9,
+          "slug": "womens-health",
+          "name": "Women’s health"
+        }
+      },
+      {
+        "id": 21,
+        "slug": "carboxymethylcellulose-0-5-eyedrops",
+        "genericName": "Carboxymethylcellulose Sodium",
+        "strength": "0.5% w/v",
+        "dosageForm": "Eye drops",
+        "packSize": "10 mL Sterile Dropper Bottle",
+        "releaseType": "Ophthalmic lubricant",
+        "therapeuticAreaId": 10,
+        "registrationNotes": "Sterile ophthalmic fill",
+        "isFeatured": true,
+        "isActive": true,
+        "sortOrder": 21,
+        "createdAt": "2026-12-14T13:51:32.316Z",
+        "updatedAt": "2026-12-14T13:51:32.316Z",
+        "therapeuticArea": {
+          "id": 10,
+          "slug": "eye-care",
+          "name": "Eye care"
+        }
+      }
+    ]
+  }
+}

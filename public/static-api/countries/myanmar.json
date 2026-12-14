@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 10,
+    "slug": "myanmar",
+    "name": "Myanmar",
+    "region": "Asia",
+    "regionOrder": 3,
+    "sortOrder": 1,
+    "flagImage": "/assets/flags/myanmar.png",
+    "eyebrow": "COUNTRY PAGE  /  MYANMAR",
+    "h1": "Finished medicines for Myanmar",
+    "intro": "Zeovus Health offers finished pharmaceutical formulations from India for distributors in Myanmar. A registration sample and a first commercial order serve different purposes. We quote the sale pack separately so buyers can plan a launch around a realistic opening quantity.",
+    "supplyHeading": "From sample presentation to sale pack",
+    "supplyBody": "For an oral liquid, the bottle volume, concentration and carton identify the presentation. We set these out in the commercial offer so the importer can compare it with the medicine submitted for registration.",
+    "regulatoryHeading": "Myanmar FDA registration and import approval",
+    "regulatoryBody": "Myanmar FDA has a product registration process and a separate Drug Importation Approval Certificate for the importer. We provide the product specifications and pack details for the applicable process and confirm the commercial presentation before shipment.",
+    "ctaText": "Discuss a Myanmar launch order",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Myanmar FDA registration guidelines\",\"url\":\"https://www.myanmartradeportal.gov.mm/uploads/legals/2018/5/Guideline%20on%20Drug%20Registration%20Application%202014.pdf\"},{\"label\":\"Myanmar FDA import approval guide\",\"url\":\"https://esubmission.fda.gov.mm/user-guides/drug/ug-diac.pdf\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/myanmar/",
+    "metaTitle": "Finished Medicines for Myanmar | Zeovus Health",
+    "metaDescription": "Explore finished formulations from India for Myanmar, with opening quantities, commercial packs and Myanmar FDA registration and import considerations.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.326Z",
+    "updatedAt": "2026-12-14T13:51:32.326Z",
+    "references": [
+      {
+        "label": "Myanmar FDA registration guidelines",
+        "url": "https://www.myanmartradeportal.gov.mm/uploads/legals/2018/5/Guideline%20on%20Drug%20Registration%20Application%202014.pdf"
+      },
+      {
+        "label": "Myanmar FDA import approval guide",
+        "url": "https://esubmission.fda.gov.mm/user-guides/drug/ug-diac.pdf"
+      }
+    ]
+  }
+}

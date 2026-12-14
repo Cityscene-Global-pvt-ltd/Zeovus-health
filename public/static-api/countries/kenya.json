@@ -1,0 +1,38 @@
+{
+  "success": true,
+  "data": {
+    "id": 4,
+    "slug": "kenya",
+    "name": "Kenya",
+    "region": "Africa",
+    "regionOrder": 1,
+    "sortOrder": 4,
+    "flagImage": "/assets/flags/kenya.png",
+    "eyebrow": "COUNTRY PAGE  /  KENYA",
+    "h1": "Finished pharmaceutical supply in Kenya",
+    "intro": "Zeovus Health supplies finished medicines to Kenya for distributor orders and institutional procurement. We can handle a small opening quantity for a new line or a pharmaceutical tender covering several medicines and delivery dates.",
+    "supplyHeading": "Tender volumes in the right units",
+    "supplyBody": "A tender for 100,000 tablets in packs of 100 calls for 1,000 packs. We make that conversion explicit in the offer, then agree delivery quantities and remaining shelf life for each line.",
+    "regulatoryHeading": "Kenyan market requirements",
+    "regulatoryBody": "Commercial supply follows the Pharmacy and Poisons Board (PPB) marketing authorisation. The registration file includes the CTD dossier, CoPP, labelling and samples applicable to the medicine.",
+    "ctaText": "Request a Kenyan supply or tender quotation",
+    "ctaUrl": "/contact/",
+    "referencesJson": "[{\"label\":\"Kenya Pharmacy and Poisons Board registration FAQ\",\"url\":\"https://web.pharmacyboardkenya.org/faq-marketing-authorization/\"},{\"label\":\"KEMSA procurement services\",\"url\":\"https://kemsa.go.ke/content/132/supply-chain-services/procurement-services\"}]",
+    "canonicalUrl": "https://zeovushealth.com/pharmaceutical-supply/kenya/",
+    "metaTitle": "Pharmaceutical Supplier for Kenya | Zeovus Health",
+    "metaDescription": "Indian pharmaceutical exporter supplying finished medicines for Kenyan distributors and institutional tenders, from small opening orders to larger volumes.",
+    "isActive": true,
+    "createdAt": "2026-12-14T13:51:32.321Z",
+    "updatedAt": "2026-12-14T13:51:32.321Z",
+    "references": [
+      {
+        "label": "Kenya Pharmacy and Poisons Board registration FAQ",
+        "url": "https://web.pharmacyboardkenya.org/faq-marketing-authorization/"
+      },
+      {
+        "label": "KEMSA procurement services",
+        "url": "https://kemsa.go.ke/content/132/supply-chain-services/procurement-services"
+      }
+    ]
+  }
+}
