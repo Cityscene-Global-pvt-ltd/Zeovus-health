@@ -101,6 +101,10 @@ async function main() {
     qualityAuthorities: authorities,
     featuredAreas,
     stats: { activeProductCount: productCount },
+    security: {
+      captchaMode: 'static-challenge',
+      turnstileSiteKey: process.env.VITE_TURNSTILE_SITE_KEY || null,
+    },
   });
 
   for (const p of pages) {

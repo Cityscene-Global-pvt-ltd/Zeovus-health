@@ -43,9 +43,37 @@ export default function Home({ bootstrap }) {
   const authorities = bootstrap?.qualityAuthorities || [];
   const articles = Array.isArray(newsList) ? newsList : [];
 
-  const totalSlides = Math.max(articles.length, 1);
-  const currentArticle = articles[slideIdx % totalSlides] || null;
-  const featuredArticle = articles[(slideIdx + 1) % totalSlides] || currentArticle;
+  // Hero slides synced with the < • • • > blue dot carousel:
+  // Videos intentionally placed on 2 hero slides + 1 supply showcase banner (not every slide),
+  // with crisp photography on the alternating slides.
+  const heroSlides = [
+    {
+      type: 'video',
+      src: '/assets/editorial/zeovus-manufacturing.mp4',
+      poster: heroSec?.imageUrl || '/assets/editorial/hero-export-operations.jpg',
+      alt: 'Zeovus Health pharmaceutical manufacturing and export operations in India',
+    },
+    {
+      type: 'image',
+      src: '/assets/editorial/quality-control.jpg',
+      alt: 'Quality control and analytical pharmaceutical testing at Zeovus Health',
+    },
+    {
+      type: 'video',
+      src: '/assets/editorial/zeovus-manufacturing.mp4#t=10',
+      poster: '/assets/editorial/facility-manufacturing.jpg',
+      alt: 'WHO-GMP aligned pharmaceutical production line and packaging operations',
+    },
+    {
+      type: 'image',
+      src: heroSec?.imageUrl || '/assets/editorial/hero-export-operations.jpg',
+      alt: 'Zeovus Health leadership and finished formulation export operations',
+    },
+  ];
+
+  const totalSlides = Math.max(articles.length, heroSlides.length, 1);
+  const currentArticle = articles.length > 0 ? articles[slideIdx % articles.length] : null;
+  const featuredArticle = articles.length > 0 ? articles[(slideIdx + 1) % articles.length] || currentArticle : null;
 
   const prevSlide = () => setSlideIdx((prev) => (prev - 1 + totalSlides) % totalSlides);
   const nextSlide = () => setSlideIdx((prev) => (prev + 1) % totalSlides);
@@ -76,26 +104,72 @@ export default function Home({ bootstrap }) {
   const experienceStat = statsItems[0] || { stat: '20+', label: 'Years of global pharmaceutical leadership experience' };
   const portfolioStat = statsItems[1] || { stat: '60+', label: 'Finished formulations across core therapeutic areas' };
 
+  const renderCarouselDots = (labelPrefix = 'Slide') => (
+    <div className="flex items-center gap-3">
+      <button
+        type="button"
+        onClick={prevSlide}
+        aria-label="Previous slide"
+        className="p-1.5 text-zeovus-navy hover:text-zeovus-blue transition-colors"
+      >
+        <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+      </button>
+      <div className="flex items-center gap-2.5" role="tablist" aria-label="Hero and news slides">
+        {Array.from({ length: totalSlides }).map((_, i) => (
+          <button
+            key={`slide-dot-${i}`}
+            type="button"
+            role="tab"
+            aria-selected={i === slideIdx % totalSlides}
+            aria-label={`${labelPrefix} ${i + 1}`}
+            onClick={() => setSlideIdx(i)}
+            className={`w-2.5 h-2.5 rounded-full transition-colors ${
+              i === slideIdx % totalSlides ? 'bg-zeovus-navy scale-110' : 'bg-[#B9C8DC] hover:bg-zeovus-blue-mid'
+            }`}
+          />
+        ))}
+      </div>
+      <button
+        type="button"
+        onClick={nextSlide}
+        aria-label="Next slide"
+        className="p-1.5 text-zeovus-navy hover:text-zeovus-blue transition-colors"
+      >
+        <ChevronRight className="w-5 h-5" aria-hidden="true" />
+      </button>
+    </div>
+  );
+
   return (
     <div className="bg-white">
-      {/* 1. AbbVie-style Hero: clean H1 + CTAs only on the image (no eyebrow, no wall of body text on photo) */}
+      {/* 1. AbbVie-style Multi-Slide Hero Carousel (synced with < • • • > blue dots) */}
       <EditorialBanner
         isHero
         title={page.h1}
+        slides={heroSlides}
+        activeSlideIndex={slideIdx}
         imageUrl={heroSec?.imageUrl}
         imageAlt="Zeovus Health pharmaceutical export operations in India"
         ctaText={heroSec?.ctaText}
         ctaUrl={heroSec?.ctaUrl}
         secondaryCtaText={heroSec?.secondaryCtaText}
         secondaryCtaUrl={heroSec?.secondaryCtaUrl}
-        bottomPaddingClass={articles.length > 0 ? 'pt-20 pb-36 sm:pt-28 sm:pb-48' : 'py-20 sm:py-28'}
+        bottomPaddingClass={articles.length > 0 ? 'pt-36 pb-20 sm:pt-28 sm:pb-48' : 'pt-32 pb-20 sm:py-28'}
       />
 
-      {/* 2. AbbVie Overlapping White Card (News + Featured + < • • • > Blue Dots) */}
+      {/* 2. AbbVie Overlapping White Card (News + Featured + < • • • > Blue Dots visible on Mobile & Desktop) */}
       {articles.length > 0 && (
         <section aria-label={newsSec?.heading || 'News and Featured Updates'} className="px-4 sm:px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto -mt-20 sm:-mt-28 relative z-20">
-            <div className="bg-white rounded-tl-[24px] shadow-[0_14px_40px_rgba(7,29,73,0.08)] border border-zeovus-border px-6 py-8 sm:px-10 sm:py-10">
+          <div className="max-w-5xl mx-auto -mt-12 sm:-mt-28 relative z-20">
+            <div className="bg-white rounded-tl-[24px] shadow-[0_14px_40px_rgba(7,29,73,0.08)] border border-zeovus-border px-6 py-7 sm:px-10 sm:py-10">
+              {/* Mobile-visible < • • • > dots right at the top of the card */}
+              <div className="flex lg:hidden items-center justify-between pb-4 mb-5 border-b border-zeovus-border">
+                <span className="font-ui text-[11px] font-bold uppercase tracking-[0.14em] text-zeovus-muted">
+                  Slide {(slideIdx % totalSlides) + 1} of {totalSlides}
+                </span>
+                {renderCarouselDots('Mobile slide')}
+              </div>
+
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
                 <div className="lg:col-span-5">
                   <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-zeovus-navy pb-3 border-b border-zeovus-border">
@@ -156,39 +230,12 @@ export default function Home({ bootstrap }) {
               </div>
             </div>
 
-            {/* AbbVie < • • • > Blue Dots Control */}
-            <div className="pt-6 pb-2 flex items-center gap-3">
-              <button
-                type="button"
-                onClick={prevSlide}
-                aria-label="Previous update"
-                className="p-1.5 text-zeovus-navy hover:text-zeovus-blue transition-colors"
-              >
-                <ChevronLeft className="w-5 h-5" aria-hidden="true" />
-              </button>
-              <div className="flex items-center gap-2.5" role="tablist" aria-label="News slides">
-                {articles.map((art, i) => (
-                  <button
-                    key={art.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={i === slideIdx}
-                    aria-label={`View update ${i + 1}: ${art.title}`}
-                    onClick={() => setSlideIdx(i)}
-                    className={`w-2.5 h-2.5 rounded-full transition-colors ${
-                      i === slideIdx ? 'bg-zeovus-navy' : 'bg-[#B9C8DC] hover:bg-zeovus-blue-mid'
-                    }`}
-                  />
-                ))}
-              </div>
-              <button
-                type="button"
-                onClick={nextSlide}
-                aria-label="Next update"
-                className="p-1.5 text-zeovus-navy hover:text-zeovus-blue transition-colors"
-              >
-                <ChevronRight className="w-5 h-5" aria-hidden="true" />
-              </button>
+            {/* AbbVie < • • • > Blue Dots Control (desktop & bottom of card) */}
+            <div className="hidden lg:flex pt-6 pb-2 items-center justify-between gap-4">
+              {renderCarouselDots('View slide')}
+              <span className="font-ui text-xs text-zeovus-muted">
+                Slide {(slideIdx % totalSlides) + 1} of {totalSlides}
+              </span>
             </div>
           </div>
         </section>

@@ -2,12 +2,22 @@ import path from 'path';
 import fs from 'fs';
 import { prisma } from '../config/prisma.js';
 import { config } from '../config/env.js';
+import { verifyCaptchaSubmission } from '../services/captchaService.js';
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export async function submitEnquiry(req, res, next) {
   try {
     const body = req.body || {};
+
+    // Anti-spam CAPTCHA + honeypot check
+    const captchaResult = await verifyCaptchaSubmission(body, req.ip);
+    if (!captchaResult.ok) {
+      if (req.file && fs.existsSync(req.file.path)) {
+        fs.unlinkSync(req.file.path);
+      }
+      return res.status(400).json({ success: false, message: captchaResult.reason });
+    }
     const name = String(body.name || '').trim();
     const company = String(body.company || '').trim();
     const workEmail = String(body.workEmail || body.email || '').trim().toLowerCase();

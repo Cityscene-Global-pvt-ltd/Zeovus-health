@@ -90,7 +90,11 @@ export default function Navbar({ bootstrap }) {
         <div className="h-20 flex items-center justify-between gap-8">
           {/* Left: Logo + 5 Main Nav Items (AbbVie brief-first dropdown behavior) */}
           <div className="flex items-center gap-10 lg:gap-12">
-            <Link to="/" className="flex items-center shrink-0 py-2" aria-label={`${companyName} Home`}>
+            <Link
+              to="/"
+              className="flex items-center shrink-0 py-1 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-zeovus-blue/35 focus-visible:ring-offset-4"
+              aria-label={`${companyName} Home`}
+            >
               <img
                 src={logoUrl}
                 alt={companyName}

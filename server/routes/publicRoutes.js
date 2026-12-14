@@ -8,11 +8,13 @@ import {
   getNewsList,
   getNewsBySlug,
   getFaqs,
+  getCaptchaChallenge,
 } from '../controllers/publicController.js';
 
 const router = Router();
 
 router.get('/bootstrap', getBootstrap);
+router.get('/captcha', getCaptchaChallenge);
 router.get('/pages/:slug', getPageBySlug);
 router.get('/countries', getCountries);
 router.get('/countries/:slug', getCountryBySlug);

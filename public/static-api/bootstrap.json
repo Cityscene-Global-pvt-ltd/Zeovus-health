@@ -228,6 +228,10 @@
     ],
     "stats": {
       "activeProductCount": 21
+    },
+    "security": {
+      "captchaMode": "static-challenge",
+      "turnstileSiteKey": null
     }
   }
 }

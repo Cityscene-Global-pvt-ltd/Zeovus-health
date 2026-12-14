@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Mail, Paperclip, CheckCircle2, AlertCircle, ChevronDown } from 'lucide-react';
+import { Mail, Paperclip, CheckCircle2, AlertCircle, ChevronDown, RefreshCw, ShieldCheck } from 'lucide-react';
 import { useApiResource } from '../hooks/useApi';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { getAttributionContext } from '../utils/attribution';
@@ -15,6 +15,22 @@ const ENQUIRY_TYPES = [
   'Registration Dossier / CoPP Request',
   'General Product Enquiry',
 ];
+
+function createStaticChallenge() {
+  const isAdd = Math.random() < 0.6;
+  const a = isAdd ? Math.floor(Math.random() * 14) + 4 : Math.floor(Math.random() * 12) + 11;
+  const b = isAdd ? Math.floor(Math.random() * 11) + 2 : Math.floor(Math.random() * 8) + 2;
+  const expected = isAdd ? a + b : a - b;
+  const expr = isAdd ? `${a} + ${b} = ?` : `${a} - ${b} = ?`;
+  const promptLabel = isAdd ? `What is ${a} plus ${b}?` : `What is ${a} minus ${b}?`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="210" height="48" viewBox="0 0 210 48" role="img" aria-label="Security math challenge"><rect width="210" height="48" rx="4" fill="#F4F7FB" stroke="#E1E7EF" stroke-width="1"/><path d="M10 15 Q 105 34, 200 18" fill="none" stroke="#004C97" stroke-opacity="0.22" stroke-width="1.5"/><text x="24" y="32" fill="#071D49" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">${expr}</text></svg>`;
+  return {
+    token: 'static',
+    expected: String(expected),
+    svgDataUri: `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`,
+    promptLabel,
+  };
+}
 
 export default function Contact({ bootstrap }) {
   const [searchParams] = useSearchParams();
@@ -39,10 +55,103 @@ export default function Contact({ bootstrap }) {
       : '',
   });
   const [attachment, setAttachment] = useState(null);
+  const [companyWebsite, setCompanyWebsite] = useState('');
+  const [captchaChallenge, setCaptchaChallenge] = useState(null);
+  const [captchaAnswer, setCaptchaAnswer] = useState('');
+  const [captchaLoading, setCaptchaLoading] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState('');
+  const turnstileContainerRef = useRef(null);
+  const turnstileWidgetIdRef = useRef(null);
+
   const [submitting, setSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState('');
   const [submitError, setSubmitError] = useState('');
   const [fieldErrors, setFieldErrors] = useState({});
+
+  const isStaticPreview = import.meta.env.VITE_STATIC_MODE === 'true';
+  const turnstileSiteKey =
+    bootstrap?.security?.turnstileSiteKey || import.meta.env.VITE_TURNSTILE_SITE_KEY || '';
+  const useTurnstile = Boolean(
+    turnstileSiteKey && (isStaticPreview || bootstrap?.security?.captchaMode === 'turnstile')
+  );
+
+  const loadCaptcha = useCallback(async () => {
+    setCaptchaAnswer('');
+    if (useTurnstile) {
+      setTurnstileToken('');
+      if (window.turnstile && turnstileWidgetIdRef.current !== null) {
+        try {
+          window.turnstile.reset(turnstileWidgetIdRef.current);
+        } catch {
+          // ignore reset race
+        }
+      }
+      return;
+    }
+
+    if (isStaticPreview) {
+      setCaptchaChallenge(createStaticChallenge());
+      return;
+    }
+
+    setCaptchaLoading(true);
+    try {
+      const res = await fetch('/api/public/captcha', { cache: 'no-store' });
+      const json = await res.json();
+      if (res.ok && json.success && json.data) {
+        setCaptchaChallenge(json.data);
+      }
+    } catch {
+      // ignore transient error; user can click Refresh
+    } finally {
+      setCaptchaLoading(false);
+    }
+  }, [isStaticPreview, useTurnstile]);
+
+  useEffect(() => {
+    loadCaptcha();
+  }, [loadCaptcha]);
+
+  useEffect(() => {
+    if (!useTurnstile || !turnstileSiteKey) return undefined;
+
+    const renderWidget = () => {
+      if (!window.turnstile || !turnstileContainerRef.current) return;
+      if (turnstileWidgetIdRef.current !== null) return;
+      turnstileWidgetIdRef.current = window.turnstile.render(turnstileContainerRef.current, {
+        sitekey: turnstileSiteKey,
+        theme: 'light',
+        callback: (token) => {
+          setTurnstileToken(token);
+          setFieldErrors((prev) => ({ ...prev, captcha: undefined }));
+        },
+        'expired-callback': () => setTurnstileToken(''),
+        'error-callback': () => setTurnstileToken(''),
+      });
+    };
+
+    if (window.turnstile) {
+      renderWidget();
+      return undefined;
+    }
+
+    let script = document.querySelector('script[data-cf-turnstile]');
+    if (!script) {
+      script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      script.async = true;
+      script.defer = true;
+      script.setAttribute('data-cf-turnstile', 'true');
+      script.addEventListener('load', renderWidget);
+      document.head.appendChild(script);
+    } else {
+      script.addEventListener('load', renderWidget);
+    }
+
+    return () => {
+      script.removeEventListener('load', renderWidget);
+    };
+  }, [useTurnstile, turnstileSiteKey, pageLoading, faqsLoading, countriesLoading]);
 
   useEffect(() => {
     const countryParam = searchParams.get('country');
@@ -84,11 +193,20 @@ export default function Contact({ bootstrap }) {
     if (formData.message.trim().length < 5) {
       errs.message = 'Provide brief details of the products, strength, or tender schedule.';
     }
+    if (companyWebsite.trim()) {
+      errs.captcha = 'Automated submission rejected.';
+    } else if (useTurnstile) {
+      if (!turnstileToken) {
+        errs.captcha = 'Complete the human verification check before submitting.';
+      }
+    } else if (!captchaAnswer.trim()) {
+      errs.captcha = 'Solve the verification challenge before submitting.';
+    } else if (isStaticPreview && captchaAnswer.trim() !== captchaChallenge?.expected) {
+      errs.captcha = 'Incorrect verification answer. Please try again.';
+    }
     setFieldErrors(errs);
     return Object.keys(errs).length === 0;
   };
-
-  const isStaticPreview = import.meta.env.VITE_STATIC_MODE === 'true';
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -104,9 +222,10 @@ export default function Contact({ bootstrap }) {
       const body = encodeURIComponent(
         `Name: ${formData.name}\nCompany: ${formData.company}\nWork Email: ${formData.workEmail}\nDestination Country: ${formData.destinationCountry}\nEnquiry Type: ${formData.enquiryType}\n\n${formData.message}`
       );
+      loadCaptcha();
       window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
       setSubmitError(
-        `Static GitHub Pages preview mode cannot store database submissions or file attachments directly. Your email client has been opened to send this enquiry to ${contactEmail}.`
+        `Static GitHub Pages preview mode cannot store database submissions or file attachments directly. CAPTCHA passed — your email client has been opened to send this enquiry to ${contactEmail}.`
       );
       return;
     }
@@ -123,6 +242,13 @@ export default function Contact({ bootstrap }) {
       payload.append('message', formData.message.trim());
       payload.append('landingPage', attribution.landingPage);
       payload.append('sourcePage', attribution.sourcePage);
+      payload.append('companyWebsite', companyWebsite);
+      if (useTurnstile) {
+        payload.append('turnstileToken', turnstileToken);
+      } else {
+        payload.append('captchaToken', captchaChallenge?.token || '');
+        payload.append('captchaAnswer', captchaAnswer.trim());
+      }
       if (attachment) {
         payload.append('attachment', attachment);
       }
@@ -133,6 +259,7 @@ export default function Contact({ bootstrap }) {
       });
       const json = await res.json();
       if (!res.ok || !json.success) {
+        await loadCaptcha();
         throw new Error(json.message || 'Unable to submit enquiry.');
       }
 
@@ -147,6 +274,7 @@ export default function Contact({ bootstrap }) {
       });
       setAttachment(null);
       setFieldErrors({});
+      await loadCaptcha();
     } catch (err) {
       setSubmitError(err.message || 'Submission failed. Please try again.');
     } finally {
@@ -382,6 +510,85 @@ export default function Contact({ bootstrap }) {
                         className="text-xs text-zeovus-slate file:mr-3 file:py-2 file:px-3 file:border file:border-zeovus-border file:bg-zeovus-stone file:text-xs file:font-ui file:font-semibold file:text-zeovus-ink hover:file:bg-zeovus-blue-light"
                       />
                     </div>
+                  </div>
+
+                  {/* Honeypot anti-spam trap (hidden from visual users and screen readers) */}
+                  <div className="sr-only" aria-hidden="true">
+                    <label htmlFor="enquiry-company-website">Leave this field empty</label>
+                    <input
+                      id="enquiry-company-website"
+                      name="companyWebsite"
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={companyWebsite}
+                      onChange={(e) => setCompanyWebsite(e.target.value)}
+                    />
+                  </div>
+
+                  {/* Human verification CAPTCHA gate */}
+                  <div className="bg-white border border-zeovus-border p-4 sm:p-5 space-y-3">
+                    <div className="flex items-center justify-between gap-3">
+                      <label
+                        htmlFor={useTurnstile ? undefined : 'enquiry-captcha'}
+                        className="flex items-center gap-2 font-ui text-sm font-semibold text-zeovus-ink"
+                      >
+                        <ShieldCheck className="w-4 h-4 text-zeovus-blue shrink-0" aria-hidden="true" />
+                        <span>
+                          Spam Verification <span aria-hidden="true" className="text-red-700">*</span>
+                        </span>
+                      </label>
+                      {!useTurnstile && (
+                        <button
+                          type="button"
+                          onClick={loadCaptcha}
+                          disabled={captchaLoading}
+                          className="inline-flex items-center gap-1.5 text-xs font-ui font-semibold text-zeovus-blue hover:underline disabled:opacity-60"
+                        >
+                          <RefreshCw className={`w-3.5 h-3.5 ${captchaLoading ? 'animate-spin' : ''}`} aria-hidden="true" />
+                          <span>New challenge</span>
+                        </button>
+                      )}
+                    </div>
+
+                    {useTurnstile ? (
+                      <div ref={turnstileContainerRef} className="min-h-[65px]" />
+                    ) : (
+                      <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+                        {captchaChallenge?.svgDataUri && (
+                          <img
+                            src={captchaChallenge.svgDataUri}
+                            alt={captchaChallenge.promptLabel || 'Security math challenge'}
+                            width="210"
+                            height="48"
+                            className="h-12 w-[210px] shrink-0 border border-zeovus-border bg-zeovus-surface"
+                          />
+                        )}
+                        <div className="flex-1 min-w-0">
+                          <input
+                            id="enquiry-captcha"
+                            name="captchaAnswer"
+                            type="text"
+                            inputMode="numeric"
+                            autoComplete="off"
+                            required
+                            placeholder="Enter result (e.g. 15)"
+                            aria-invalid={Boolean(fieldErrors.captcha)}
+                            aria-describedby={fieldErrors.captcha ? 'err-captcha captcha-hint' : 'captcha-hint'}
+                            value={captchaAnswer}
+                            onChange={(e) => setCaptchaAnswer(e.target.value)}
+                            className="w-full sm:max-w-[200px] px-3.5 py-2.5 min-h-[46px] bg-white border border-zeovus-border text-zeovus-ink"
+                          />
+                          <span id="captcha-hint" className="block mt-1 text-xs text-zeovus-muted">
+                            {captchaChallenge?.promptLabel || 'Solve the calculation shown to submit.'}
+                          </span>
+                        </div>
+                      </div>
+                    )}
+
+                    {fieldErrors.captcha && (
+                      <p id="err-captcha" className="text-xs font-medium text-red-700">{fieldErrors.captcha}</p>
+                    )}
                   </div>
 
                   <div className="pt-2">

@@ -1,4 +1,6 @@
 import { prisma } from '../config/prisma.js';
+import { config } from '../config/env.js';
+import { createCaptchaChallenge } from '../services/captchaService.js';
 
 function safeParseJson(str, fallback = []) {
   if (!str) return fallback;
@@ -80,6 +82,10 @@ export async function getBootstrap(_req, res, next) {
         featuredAreas: areas,
         stats: {
           activeProductCount: productCount,
+        },
+        security: {
+          captchaMode: config.turnstileSiteKey && config.turnstileSecretKey ? 'turnstile' : 'challenge',
+          turnstileSiteKey: config.turnstileSiteKey || null,
         },
       },
     });
@@ -239,4 +245,10 @@ export async function getFaqs(_req, res, next) {
   } catch (err) {
     return next(err);
   }
+}
+
+export async function getCaptchaChallenge(_req, res) {
+  const challenge = createCaptchaChallenge();
+  res.set('Cache-Control', 'no-store');
+  return res.status(200).json({ success: true, data: challenge });
 }

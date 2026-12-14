@@ -17,4 +17,6 @@ export const config = {
   jwtSecret: process.env.JWT_SECRET || 'dev_only_fallback_change_before_production',
   jwtExpiresIn: process.env.JWT_EXPIRES_IN || '7d',
   uploadsDir: path.resolve(rootDir, 'uploads'),
+  turnstileSiteKey: process.env.TURNSTILE_SITE_KEY || '',
+  turnstileSecretKey: process.env.TURNSTILE_SECRET_KEY || '',
 };
