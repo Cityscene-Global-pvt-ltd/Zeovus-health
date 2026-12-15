@@ -54,17 +54,45 @@ async function main() {
     });
   }
 
-  // 3. Quality Authorities
+  // 3. Quality Authorities (4 retained authorities + bespoke logoUrl assets)
   const authorities = [
-    { name: 'WHO-GMP', fullTitle: 'World Health Organization Good Manufacturing Practice', description: 'Facility and batch compliance aligned to WHO international pharmaceutical quality guidelines.', sortOrder: 1 },
-    { name: 'EU-GMP', fullTitle: 'European Union Good Manufacturing Practice', description: 'Quality management systems supporting regulated market dossier and inspection expectations.', sortOrder: 2 },
-    { name: 'U.S. FDA', fullTitle: 'U.S. Food and Drug Administration Standards', description: 'Analytical and documentation discipline aligned with stringent regulatory benchmarks.', sortOrder: 3 },
-    { name: 'UK MHRA', fullTitle: 'Medicines and Healthcare products Regulatory Agency', description: 'Finished formulation controls aligned with UK quality release standards.', sortOrder: 4 },
-    { name: 'Australia TGA', fullTitle: 'Therapeutic Goods Administration', description: 'GMP and stability discipline compatible with PIC/S and TGA frameworks.', sortOrder: 5 },
-    { name: 'India CDSCO', fullTitle: 'Central Drugs Standard Control Organisation', description: 'Licensed manufacturing, Certificate of Pharmaceutical Product (CoPP), and export compliance from India.', sortOrder: 6 },
-    { name: 'GDP', fullTitle: 'Good Distribution Practice', description: 'Temperature, shelf-life, and transit integrity across international pharmaceutical consignments.', sortOrder: 7 },
-    { name: 'ISO 9001', fullTitle: 'ISO 9001 Quality Management System', description: 'Audited quality management processes covering batch documentation, release, and export dispatch.', sortOrder: 8 },
+    {
+      name: 'WHO-GMP',
+      fullTitle: 'World Health Organization Good Manufacturing Practice',
+      description: 'Facility and batch compliance aligned to WHO international pharmaceutical quality guidelines.',
+      logoUrl: '/assets/authorities/who-gmp.svg',
+      sortOrder: 1,
+    },
+    {
+      name: 'EU-GMP',
+      fullTitle: 'European Union Good Manufacturing Practice',
+      description: 'Quality management systems supporting regulated market dossier and inspection expectations.',
+      logoUrl: '/assets/authorities/eu-gmp.svg',
+      sortOrder: 2,
+    },
+    {
+      name: 'India CDSCO',
+      fullTitle: 'Central Drugs Standard Control Organisation',
+      description: 'Licensed manufacturing, Certificate of Pharmaceutical Product (CoPP), and export compliance from India.',
+      logoUrl: '/assets/authorities/india-cdsco.svg',
+      sortOrder: 3,
+    },
+    {
+      name: 'ISO 9001',
+      fullTitle: 'ISO 9001 Quality Management System',
+      description: 'Audited quality management processes covering batch documentation, release, and export dispatch.',
+      logoUrl: '/assets/authorities/iso-9001.svg',
+      sortOrder: 4,
+    },
   ];
+
+  await prisma.qualityAuthority.deleteMany({
+    where: {
+      name: {
+        in: ['U.S. FDA', 'UK MHRA', 'Australia TGA', 'GDP'],
+      },
+    },
+  });
 
   for (const auth of authorities) {
     await prisma.qualityAuthority.upsert({
@@ -386,7 +414,7 @@ async function main() {
     }
   }
 
-  // 5. Therapeutic Areas (10 exact areas from manuscript)
+  // 5. Therapeutic Areas (10 core areas + 8 additional client-requested specialty categories)
   const areasSeed = [
     { slug: 'allergy-and-antihistamines', name: 'Allergy and antihistamines', medicineClasses: 'Antihistamines and other anti-allergic medicines', sortOrder: 1 },
     { slug: 'diabetes-and-metabolic-health', name: 'Diabetes and metabolic health', medicineClasses: 'Antidiabetics, including oral glucose-lowering medicines', sortOrder: 2 },
@@ -398,6 +426,14 @@ async function main() {
     { slug: 'dermatology', name: 'Dermatology', medicineClasses: 'Topical anti-inflammatory medicines and other skin treatments', sortOrder: 8 },
     { slug: 'womens-health', name: 'Women’s health', medicineClasses: 'Gynaecological and hormonal medicines', sortOrder: 9 },
     { slug: 'eye-care', name: 'Eye care', medicineClasses: 'Ophthalmic lubricants and other eye medicines', sortOrder: 10 },
+    { slug: 'nutrition-and-antioxidants', name: 'Nutrition and antioxidants', medicineClasses: 'Multivitamins, mineral supplements and antioxidant formulations', sortOrder: 11 },
+    { slug: 'haematology', name: 'Haematology', medicineClasses: 'Anti-anaemic, haematinic and coagulation support formulations', sortOrder: 12 },
+    { slug: 'neurology', name: 'Neurology', medicineClasses: 'Antiepileptics, neuroprotective and central nervous system medicines', sortOrder: 13 },
+    { slug: 'oncology', name: 'Oncology', medicineClasses: 'Supportive cancer care and targeted hospital formulations', sortOrder: 14 },
+    { slug: 'immunology-and-transplantation', name: 'Immunology and transplantation', medicineClasses: 'Immunosuppressive and immunomodulatory medicines', sortOrder: 15 },
+    { slug: 'nephrology', name: 'Nephrology', medicineClasses: 'Renal care, phosphate binders and electrolyte formulations', sortOrder: 16 },
+    { slug: 'anaesthesia-and-critical-care', name: 'Anaesthesia and critical care', medicineClasses: 'Surgical anaesthetics, vasopressors and ICU sterile injectables', sortOrder: 17 },
+    { slug: 'endocrinology', name: 'Endocrinology', medicineClasses: 'Thyroid, corticosteroid and hormonal regulation medicines', sortOrder: 18 },
   ];
 
   const areaBySlug = {};
@@ -410,25 +446,33 @@ async function main() {
     areaBySlug[a.slug] = rec.id;
   }
 
-  // 6. Dosage Forms (12 exact forms across 3 categories)
-  const existingFormsCount = await prisma.dosageForm.count();
-  if (existingFormsCount === 0) {
-    await prisma.dosageForm.createMany({
-      data: [
-        { category: 'Oral dosage forms', name: 'Tablets', sortOrder: 1 },
-        { category: 'Oral dosage forms', name: 'Capsules', sortOrder: 2 },
-        { category: 'Oral dosage forms', name: 'Softgels', sortOrder: 3 },
-        { category: 'Oral dosage forms', name: 'Syrups', sortOrder: 4 },
-        { category: 'Oral dosage forms', name: 'Powders', sortOrder: 5 },
-        { category: 'Oral dosage forms', name: 'Sachets', sortOrder: 6 },
-        { category: 'Topical and respiratory', name: 'Ointments', sortOrder: 7 },
-        { category: 'Topical and respiratory', name: 'Eye drops', sortOrder: 8 },
-        { category: 'Topical and respiratory', name: 'Nasal drops', sortOrder: 9 },
-        { category: 'Topical and respiratory', name: 'Respules (unit-dose nebuliser formulations)', sortOrder: 10 },
-        { category: 'Parenterals', name: 'Injectables (liquid)', sortOrder: 11 },
-        { category: 'Parenterals', name: 'Dry injectables (powders for injection)', sortOrder: 12 },
-      ],
-    });
+  // 6. Dosage Forms (13 forms across 3 categories, including Nasal spray)
+  const dosageFormsSeed = [
+    { category: 'Oral dosage forms', name: 'Tablets', sortOrder: 1 },
+    { category: 'Oral dosage forms', name: 'Capsules', sortOrder: 2 },
+    { category: 'Oral dosage forms', name: 'Softgels', sortOrder: 3 },
+    { category: 'Oral dosage forms', name: 'Syrups', sortOrder: 4 },
+    { category: 'Oral dosage forms', name: 'Powders', sortOrder: 5 },
+    { category: 'Oral dosage forms', name: 'Sachets', sortOrder: 6 },
+    { category: 'Topical and respiratory', name: 'Ointments', sortOrder: 7 },
+    { category: 'Topical and respiratory', name: 'Eye drops', sortOrder: 8 },
+    { category: 'Topical and respiratory', name: 'Nasal drops', sortOrder: 9 },
+    { category: 'Topical and respiratory', name: 'Nasal spray', sortOrder: 10 },
+    { category: 'Topical and respiratory', name: 'Respules (unit-dose nebuliser formulations)', sortOrder: 11 },
+    { category: 'Parenterals', name: 'Injectables (liquid)', sortOrder: 12 },
+    { category: 'Parenterals', name: 'Dry injectables (powders for injection)', sortOrder: 13 },
+  ];
+
+  for (const df of dosageFormsSeed) {
+    const existingDf = await prisma.dosageForm.findFirst({ where: { name: df.name } });
+    if (existingDf) {
+      await prisma.dosageForm.update({
+        where: { id: existingDf.id },
+        data: { category: df.category, sortOrder: df.sortOrder, isActive: true },
+      });
+    } else {
+      await prisma.dosageForm.create({ data: { ...df, isActive: true } });
+    }
   }
 
   // 7. Representative Products (Editable in Admin Panel; represents the 60+ formulations portfolio)

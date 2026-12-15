@@ -14,7 +14,7 @@
     "canonicalUrl": "https://zeovushealth.com/capabilities/",
     "schemaType": "WebPage",
     "isActive": true,
-    "updatedAt": "2026-12-14T13:51:32.275Z",
+    "updatedAt": "2026-12-15T16:31:54.611Z",
     "sections": [
       {
         "id": 10,
@@ -32,7 +32,7 @@
         "imageUrl": "/assets/editorial/facility-manufacturing.jpg",
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.276Z",
+        "updatedAt": "2026-12-15T16:31:54.613Z",
         "items": []
       },
       {
@@ -51,7 +51,7 @@
         "imageUrl": "/assets/editorial/export-logistics.jpg",
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.277Z",
+        "updatedAt": "2026-12-15T16:31:54.615Z",
         "items": []
       },
       {
@@ -70,7 +70,7 @@
         "imageUrl": "/assets/editorial/quality-control.jpg",
         "itemsJson": "[\"Batch Certificate of Analysis (CoA)\",\"Finished-product specifications and test methods\",\"GMP records, manufacturing licences and product permissions\",\"Certificate of a Pharmaceutical Product (CPP or CoPP)\",\"Product dossier in CTD, eCTD or the national format\",\"Stability and shelf-life data for the commercial pack\",\"Manufacturing and quality records, including applicable validation evidence\",\"Country-specific registration documents and approved labelling\"]",
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.278Z",
+        "updatedAt": "2026-12-15T16:31:54.616Z",
         "items": [
           "Batch Certificate of Analysis (CoA)",
           "Finished-product specifications and test methods",

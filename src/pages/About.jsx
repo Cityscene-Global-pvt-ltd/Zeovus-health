@@ -123,7 +123,14 @@ export default function About() {
       {groupSec && (
         <section className="py-14 bg-zeovus-surface border-b border-zeovus-border">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-8">
-            <div className="max-w-2xl space-y-3">
+            <div className="max-w-2xl space-y-4">
+              <img
+                src={assetUrl('/assets/zeovus-group-logo.png')}
+                alt="Zeovus Group"
+                width="160"
+                height="41"
+                className="h-9 sm:h-10 w-auto object-contain notranslate"
+              />
               <h2 className="text-3xl font-bold tracking-[-0.025em] leading-[1.15] text-zeovus-navy">
                 {groupSec.heading}
               </h2>

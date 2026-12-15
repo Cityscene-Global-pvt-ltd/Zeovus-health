@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowRight, ExternalLink, ChevronRight, FileText } from 'lucide-react';
+import { ArrowRight, ChevronRight } from 'lucide-react';
 import { useApiResource } from '../hooks/useApi';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import LoadingState from '../components/LoadingState';
@@ -31,8 +31,6 @@ export default function CountryGuide() {
   if (error || !country) {
     return <ErrorState message={error || 'Country guide is unavailable.'} onRetry={reload} />;
   }
-
-  const references = Array.isArray(country.references) ? country.references : [];
 
   return (
     <div className="bg-white">
@@ -98,7 +96,7 @@ export default function CountryGuide() {
           </p>
         </section>
 
-        {/* Local Regulatory Section + Official Source Links */}
+        {/* Local Regulatory Section */}
         <section className="bg-zeovus-surface rounded-tl-2xl border border-zeovus-border p-6 sm:p-8 space-y-4">
           <h2 className="text-2xl sm:text-3xl font-bold tracking-[-0.02em] text-zeovus-navy">
             {country.regulatoryHeading}
@@ -106,30 +104,6 @@ export default function CountryGuide() {
           <p className="text-base sm:text-lg text-zeovus-slate leading-relaxed">
             {country.regulatoryBody}
           </p>
-
-          {references.length > 0 && (
-            <div className="pt-4 border-t border-zeovus-border">
-              <p className="font-ui text-xs font-bold uppercase tracking-widest text-zeovus-brown mb-2.5 flex items-center gap-1.5">
-                <FileText className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Market references</span>
-              </p>
-              <ul className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
-                {references.map((ref, idx) => (
-                  <li key={idx}>
-                    <a
-                      href={ref.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 font-ui font-semibold text-zeovus-blue hover:underline"
-                    >
-                      <span>{ref.label}</span>
-                      <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
         </section>
 
         {/* Market CTA */}

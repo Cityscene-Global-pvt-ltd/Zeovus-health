@@ -45,9 +45,16 @@ export default function Capabilities() {
     <div className="bg-white">
       <EditorialBanner
         isHero
-        eyebrow="Capabilities"
         title={page.h1}
         body={page.lead}
+        slides={[
+          {
+            type: 'video',
+            src: '/assets/editorial/zeovus-manufacturing.mp4',
+            poster: formsSec?.imageUrl || '/assets/editorial/facility-manufacturing.jpg',
+            alt: 'Pharmaceutical finished formulation manufacturing facility',
+          },
+        ]}
         imageUrl={formsSec?.imageUrl || '/assets/editorial/facility-manufacturing.jpg'}
         imageAlt="Pharmaceutical finished formulation manufacturing facility"
       />

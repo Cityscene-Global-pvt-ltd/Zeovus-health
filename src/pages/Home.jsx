@@ -1,6 +1,6 @@
-import React, { useState, useRef } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronLeft, ChevronRight, Play, Pause, Globe2, PackageCheck, ShieldCheck } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Globe2, PackageCheck } from 'lucide-react';
 import { useApiResource } from '../hooks/useApi';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import LoadingState from '../components/LoadingState';
@@ -14,8 +14,6 @@ export default function Home({ bootstrap }) {
   const { data: newsList, loading: newsLoading } = useApiResource('/api/public/news?limit=6');
 
   const [slideIdx, setSlideIdx] = useState(0);
-  const [videoPlaying, setVideoPlaying] = useState(true);
-  const videoRef = useRef(null);
 
   useDocumentMeta({
     title: page?.metaTitle,
@@ -77,18 +75,6 @@ export default function Home({ bootstrap }) {
 
   const prevSlide = () => setSlideIdx((prev) => (prev - 1 + totalSlides) % totalSlides);
   const nextSlide = () => setSlideIdx((prev) => (prev + 1) % totalSlides);
-
-  const toggleVideo = () => {
-    const el = videoRef.current;
-    if (!el) return;
-    if (el.paused) {
-      el.play().catch(() => {});
-      setVideoPlaying(true);
-    } else {
-      el.pause();
-      setVideoPlaying(false);
-    }
-  };
 
   const formatDate = (d) =>
     d
@@ -267,27 +253,21 @@ export default function Home({ bootstrap }) {
         </div>
       </section>
 
-      {/* 4. AbbVie Full-Width Video Section (Manufacturing & Supply Reel + Stepped Blue Grading) */}
+      {/* 4. AbbVie Full-Width Supply Showcase (Static editorial photography + Stepped Blue Grading) */}
       {supplySec && (
         <div className="px-3 sm:px-6 lg:px-8 py-8">
-          <section className="max-w-7xl mx-auto relative overflow-hidden rounded-tl-[32px] sm:rounded-tl-[44px] bg-zeovus-navy text-white min-h-[460px] flex items-center">
-            <video
-              ref={videoRef}
-              autoPlay
-              muted
-              loop
-              playsInline
-              poster={assetUrl(supplySec.imageUrl || '/assets/editorial/facility-manufacturing.jpg')}
-              aria-hidden="true"
+          <section className="max-w-7xl mx-auto relative overflow-hidden rounded-tl-[32px] sm:rounded-tl-[44px] bg-zeovus-navy text-white min-h-[440px] flex items-center">
+            <img
+              src={assetUrl(supplySec.imageUrl || '/assets/editorial/export-logistics.jpg')}
+              alt="Pharmaceutical order fulfilment and international logistics"
+              loading="lazy"
               className="absolute inset-0 w-full h-full object-cover object-center"
-            >
-              <source src={assetUrl('/assets/editorial/zeovus-manufacturing.mp4')} type="video/mp4" />
-            </video>
+            />
 
             <div className="absolute inset-0 banner-stepped-scrim pointer-events-none" aria-hidden="true" />
             <div className="absolute inset-0 banner-stepped-bars pointer-events-none" aria-hidden="true" />
 
-            <div className="relative z-10 w-full px-6 sm:px-14 lg:px-20 py-16 sm:py-24 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+            <div className="relative z-10 w-full px-6 sm:px-14 lg:px-20 py-16 sm:py-24">
               <div className="max-w-2xl space-y-5">
                 <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-[-0.025em] leading-[1.12] text-white">
                   {supplySec.heading}
@@ -307,16 +287,6 @@ export default function Home({ bootstrap }) {
                   </div>
                 )}
               </div>
-
-              <button
-                type="button"
-                onClick={toggleVideo}
-                aria-label={videoPlaying ? 'Pause manufacturing background video' : 'Play manufacturing background video'}
-                className="self-start lg:self-end inline-flex items-center gap-2 px-4 py-2.5 bg-zeovus-navy/80 hover:bg-zeovus-navy border border-white/40 text-white text-xs font-bold uppercase tracking-[0.1em] transition-colors"
-              >
-                {videoPlaying ? <Pause className="w-3.5 h-3.5" aria-hidden="true" /> : <Play className="w-3.5 h-3.5" aria-hidden="true" />}
-                <span>{videoPlaying ? 'Pause video' : 'Play video'}</span>
-              </button>
             </div>
           </section>
         </div>
@@ -464,17 +434,27 @@ export default function Home({ bootstrap }) {
 
               <div className="lg:col-span-7 border-t border-zeovus-border">
                 <ul className="grid grid-cols-1 sm:grid-cols-2 divide-y divide-zeovus-border sm:gap-x-10">
-                  {authorities.map((auth) => (
-                    <li key={auth.id} className="py-4 border-b border-zeovus-border flex items-start gap-3">
-                      <ShieldCheck className="w-4 h-4 text-zeovus-blue shrink-0 mt-1" aria-hidden="true" />
-                      <div>
-                        <span className="block text-base font-bold text-zeovus-navy">{auth.name}</span>
-                        {auth.fullTitle && (
-                          <span className="block text-xs text-zeovus-slate mt-0.5">{auth.fullTitle}</span>
-                        )}
-                      </div>
-                    </li>
-                  ))}
+                  {authorities.map((auth) => {
+                    const fallbackSlug = auth.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+                    const logoSrc = assetUrl(auth.logoUrl || `/assets/authorities/${fallbackSlug}.svg`);
+                    return (
+                      <li key={auth.id} className="py-4 border-b border-zeovus-border flex items-center gap-4">
+                        <img
+                          src={logoSrc}
+                          alt={`${auth.name} emblem`}
+                          width="52"
+                          height="52"
+                          className="w-12 h-12 shrink-0 object-contain"
+                        />
+                        <div>
+                          <span className="block text-base font-bold text-zeovus-navy">{auth.name}</span>
+                          {auth.fullTitle && (
+                            <span className="block text-xs text-zeovus-slate mt-0.5">{auth.fullTitle}</span>
+                          )}
+                        </div>
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             </div>

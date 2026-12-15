@@ -7,6 +7,7 @@ import { getAttributionContext } from '../utils/attribution';
 import LoadingState from '../components/LoadingState';
 import ErrorState from '../components/ErrorState';
 import EditorialBanner from '../components/EditorialBanner';
+import GlobalOfficesMap from '../components/GlobalOfficesMap';
 
 const ENQUIRY_TYPES = [
   'Export Quotation',
@@ -606,6 +607,9 @@ export default function Contact({ bootstrap }) {
           </div>
         </div>
       </section>
+
+      {/* Interactive Global Offices Map (India | USA | Qatar) */}
+      <GlobalOfficesMap />
 
       {/* Frequently Asked Questions */}
       <section id="faq-section" className="py-16 sm:py-20 bg-zeovus-stone">

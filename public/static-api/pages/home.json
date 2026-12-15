@@ -14,7 +14,7 @@
     "canonicalUrl": "https://zeovushealth.com/",
     "schemaType": "WebPage",
     "isActive": true,
-    "updatedAt": "2026-12-14T13:51:32.262Z",
+    "updatedAt": "2026-12-15T16:31:54.593Z",
     "sections": [
       {
         "id": 1,
@@ -32,7 +32,7 @@
         "imageUrl": "/assets/editorial/hero-export-operations.jpg",
         "itemsJson": "[{\"stat\":\"20+\",\"label\":\"Years of global pharmaceutical leadership experience\"},{\"stat\":\"60+\",\"label\":\"Finished formulations across core therapeutic areas\"},{\"stat\":\"20\",\"label\":\"Dedicated country supply & regulatory market guides\"}]",
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.264Z",
+        "updatedAt": "2026-12-15T16:31:54.595Z",
         "items": [
           {
             "stat": "20+",
@@ -64,7 +64,7 @@
         "imageUrl": "/assets/editorial/lab-assurance.jpg",
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.265Z",
+        "updatedAt": "2026-12-15T16:31:54.598Z",
         "items": []
       },
       {
@@ -83,7 +83,7 @@
         "imageUrl": "/assets/editorial/export-logistics.jpg",
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.266Z",
+        "updatedAt": "2026-12-15T16:31:54.599Z",
         "items": []
       },
       {
@@ -102,7 +102,7 @@
         "imageUrl": "/assets/editorial/quality-control.jpg",
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.267Z",
+        "updatedAt": "2026-12-15T16:31:54.601Z",
         "items": []
       },
       {
@@ -121,7 +121,7 @@
         "imageUrl": null,
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.268Z",
+        "updatedAt": "2026-12-15T16:31:54.603Z",
         "items": []
       }
     ]

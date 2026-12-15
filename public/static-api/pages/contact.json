@@ -14,7 +14,7 @@
     "canonicalUrl": "https://zeovushealth.com/contact/",
     "schemaType": "ContactPage",
     "isActive": true,
-    "updatedAt": "2026-12-14T13:51:32.282Z",
+    "updatedAt": "2026-12-15T16:31:54.622Z",
     "sections": [
       {
         "id": 15,
@@ -32,7 +32,7 @@
         "imageUrl": "/assets/editorial/distributor-partnership.jpg",
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.283Z",
+        "updatedAt": "2026-12-15T16:31:54.623Z",
         "items": []
       },
       {
@@ -51,7 +51,7 @@
         "imageUrl": null,
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.284Z",
+        "updatedAt": "2026-12-15T16:31:54.624Z",
         "items": []
       }
     ]

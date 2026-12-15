@@ -14,7 +14,7 @@
     "canonicalUrl": "https://zeovushealth.com/products/",
     "schemaType": "CollectionPage",
     "isActive": true,
-    "updatedAt": "2026-12-14T13:51:32.279Z",
+    "updatedAt": "2026-12-15T16:31:54.618Z",
     "sections": [
       {
         "id": 13,
@@ -32,7 +32,7 @@
         "imageUrl": "/assets/editorial/clinical-specialists.jpg",
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.280Z",
+        "updatedAt": "2026-12-15T16:31:54.619Z",
         "items": []
       },
       {
@@ -51,7 +51,7 @@
         "imageUrl": null,
         "itemsJson": null,
         "isActive": true,
-        "updatedAt": "2026-12-14T13:51:32.281Z",
+        "updatedAt": "2026-12-15T16:31:54.620Z",
         "items": []
       }
     ]

@@ -24,7 +24,7 @@
       "metaDescription": "Explore finished medicines from India for DRC pharmaceutical procurement, including hospital injectables, vial and carton quotations, and ACOREP requirements.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.317Z",
-      "updatedAt": "2026-12-14T13:51:32.317Z",
+      "updatedAt": "2026-12-15T16:31:54.683Z",
       "references": [
         {
           "label": "ACOREP register of authorised medicines",
@@ -59,7 +59,7 @@
       "metaDescription": "Zeovus Health supplies finished pharmaceuticals from India to Ethiopia. Discuss distributor orders, tender packs, delivery quantities and staged shipments.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.319Z",
-      "updatedAt": "2026-12-14T13:51:32.319Z",
+      "updatedAt": "2026-12-15T16:31:54.686Z",
       "references": [
         {
           "label": "EFDA medicine registration guideline",
@@ -94,7 +94,7 @@
       "metaDescription": "Source finished medicines from India for Ghana. Discuss pack sizes, shelf life on arrival and distributor quantities with the Zeovus Health export team.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.320Z",
-      "updatedAt": "2026-12-14T13:51:32.320Z",
+      "updatedAt": "2026-12-15T16:31:54.687Z",
       "references": [
         {
           "label": "FDA Ghana import and clearance guideline",
@@ -129,7 +129,7 @@
       "metaDescription": "Indian pharmaceutical exporter supplying finished medicines for Kenyan distributors and institutional tenders, from small opening orders to larger volumes.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.321Z",
-      "updatedAt": "2026-12-14T13:51:32.321Z",
+      "updatedAt": "2026-12-15T16:31:54.688Z",
       "references": [
         {
           "label": "Kenya Pharmacy and Poisons Board registration FAQ",
@@ -164,7 +164,7 @@
       "metaDescription": "Pharmaceutical exporter supplying finished medicines from India to Nigeria. Discuss eligible formulations, opening quantities and distributor reorders.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.322Z",
-      "updatedAt": "2026-12-14T13:51:32.322Z",
+      "updatedAt": "2026-12-15T16:31:54.689Z",
       "references": [
         {
           "label": "NAFDAC ceiling list",
@@ -199,7 +199,7 @@
       "metaDescription": "Zeovus Health supplies finished oral medicines from India to mainland Tanzania. Discuss commercial packs, delivery quantities and remaining shelf life.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.323Z",
-      "updatedAt": "2026-12-14T13:51:32.323Z",
+      "updatedAt": "2026-12-15T16:31:54.690Z",
       "references": [
         {
           "label": "TMDA marketing authorisation procedures",
@@ -234,7 +234,7 @@
       "metaDescription": "Explore finished formulations from India for Kazakhstan, with quotations by strength and pack and attention to approved Kazakh and Russian artwork.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.323Z",
-      "updatedAt": "2026-12-14T13:51:32.323Z",
+      "updatedAt": "2026-12-15T16:31:54.691Z",
       "references": [
         {
           "label": "Kazakhstan Ministry of Healthcare registration service",
@@ -265,7 +265,7 @@
       "metaDescription": "Zeovus Health exports finished medicines from India to Russia. Discuss pharmaceutical pack sizes, multiple strengths and scheduled commercial supply.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.324Z",
-      "updatedAt": "2026-12-14T13:51:32.324Z",
+      "updatedAt": "2026-12-15T16:31:54.692Z",
       "references": [
         {
           "label": "Eurasian Economic Commission market guide",
@@ -300,7 +300,7 @@
       "metaDescription": "Compare finished medicine prices by blister, carton and order quantity for Uzbekistan. Explore Zeovus Health’s oral formulations and product registration resources.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.325Z",
-      "updatedAt": "2026-12-14T13:51:32.325Z",
+      "updatedAt": "2026-12-15T16:31:54.694Z",
       "references": [
         {
           "label": "Uzbekistan State Register of Medicines",
@@ -335,7 +335,7 @@
       "metaDescription": "Explore finished formulations from India for Myanmar, with opening quantities, commercial packs and Myanmar FDA registration and import considerations.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.326Z",
-      "updatedAt": "2026-12-14T13:51:32.326Z",
+      "updatedAt": "2026-12-15T16:31:54.695Z",
       "references": [
         {
           "label": "Myanmar FDA registration guidelines",
@@ -370,7 +370,7 @@
       "metaDescription": "Finished pharmaceutical exports to Nepal from India. Zeovus Health supplies distributors with commercial packs, opening quantities and repeat orders.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.327Z",
-      "updatedAt": "2026-12-14T13:51:32.327Z",
+      "updatedAt": "2026-12-15T16:31:54.696Z",
       "references": [
         {
           "label": "Nepal DDA medicine registration guidance",
@@ -401,7 +401,7 @@
       "metaDescription": "Zeovus Health supplies Philippine pharmaceutical distributors with finished formulations from India. Request prices for individual medicines or a product range.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.328Z",
-      "updatedAt": "2026-12-14T13:51:32.328Z",
+      "updatedAt": "2026-12-15T16:31:54.697Z",
       "references": [
         {
           "label": "Philippines FDA drug registration guidance",
@@ -436,7 +436,7 @@
       "metaDescription": "Indian finished pharmaceutical exporter supplying Saudi buyers. Discuss launch quantities, distributor replenishment and pharmaceutical tender orders.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.329Z",
-      "updatedAt": "2026-12-14T13:51:32.329Z",
+      "updatedAt": "2026-12-15T16:31:54.698Z",
       "references": [
         {
           "label": "SFDA data requirements for human drugs",
@@ -471,7 +471,7 @@
       "metaDescription": "Zeovus Health exports finished medicines from India to Sri Lanka for distributors and institutional buyers, including tenders with phased deliveries.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.330Z",
-      "updatedAt": "2026-12-14T13:51:32.330Z",
+      "updatedAt": "2026-12-15T16:31:54.700Z",
       "references": [
         {
           "label": "Sri Lanka NMRA overseas manufacturing sites",
@@ -506,7 +506,7 @@
       "metaDescription": "Explore oral medicines from India for Thailand. Compare syrup concentrations, bottle sizes and pack quantities, with Thai FDA requirements for commercial supply.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.331Z",
-      "updatedAt": "2026-12-14T13:51:32.331Z",
+      "updatedAt": "2026-12-15T16:31:54.701Z",
       "references": [
         {
           "label": "Thai FDA drug approval and facility licensing",
@@ -537,7 +537,7 @@
       "metaDescription": "Zeovus Health exports finished medicines from India to the UAE for pharmaceutical distribution and institutional supply. Request a product or tender quotation.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.332Z",
-      "updatedAt": "2026-12-14T13:51:32.332Z",
+      "updatedAt": "2026-12-15T16:31:54.702Z",
       "references": [
         {
           "label": "Emirates Drug Establishment marketing authorisation",
@@ -568,7 +568,7 @@
       "metaDescription": "Explore Indian finished formulations for Vietnam, with commercial quotations that identify release form, strength and sale pack for each product line.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.333Z",
-      "updatedAt": "2026-12-14T13:51:32.333Z",
+      "updatedAt": "2026-12-15T16:31:54.703Z",
       "references": [
         {
           "label": "Drug Administration of Vietnam marketing authorisation database",
@@ -603,7 +603,7 @@
       "metaDescription": "Explore finished generics from India for Chile. Review release form, pack size, ISP registration and applicable therapeutic equivalence evidence with Zeovus Health.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.334Z",
-      "updatedAt": "2026-12-14T13:51:32.334Z",
+      "updatedAt": "2026-12-15T16:31:54.704Z",
       "references": [
         {
           "label": "ISP Chile pharmaceutical registration",
@@ -638,7 +638,7 @@
       "metaDescription": "Discuss finished medicines from India for Mexico, including blister configurations, Spanish-language labels and COFEPRIS requirements for imported generics.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.335Z",
-      "updatedAt": "2026-12-14T13:51:32.335Z",
+      "updatedAt": "2026-12-15T16:31:54.705Z",
       "references": [
         {
           "label": "COFEPRIS registration of foreign generics",
@@ -673,7 +673,7 @@
       "metaDescription": "Explore oral medicines and hospital injectables from India for Venezuela. Discuss vial strengths, cartons and Spanish-language product information with Zeovus Health.",
       "isActive": true,
       "createdAt": "2026-12-14T13:51:32.336Z",
-      "updatedAt": "2026-12-14T13:51:32.336Z",
+      "updatedAt": "2026-12-15T16:31:54.707Z",
       "references": [
         {
           "label": "Venezuelan medicines law, articles 18–22",

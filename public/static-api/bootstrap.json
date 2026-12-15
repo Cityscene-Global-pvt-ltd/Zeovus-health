@@ -140,6 +140,7 @@
         "name": "WHO-GMP",
         "fullTitle": "World Health Organization Good Manufacturing Practice",
         "description": "Facility and batch compliance aligned to WHO international pharmaceutical quality guidelines.",
+        "logoUrl": "/assets/authorities/who-gmp.svg",
         "sortOrder": 1,
         "isActive": true
       },
@@ -148,31 +149,8 @@
         "name": "EU-GMP",
         "fullTitle": "European Union Good Manufacturing Practice",
         "description": "Quality management systems supporting regulated market dossier and inspection expectations.",
+        "logoUrl": "/assets/authorities/eu-gmp.svg",
         "sortOrder": 2,
-        "isActive": true
-      },
-      {
-        "id": 3,
-        "name": "U.S. FDA",
-        "fullTitle": "U.S. Food and Drug Administration Standards",
-        "description": "Analytical and documentation discipline aligned with stringent regulatory benchmarks.",
-        "sortOrder": 3,
-        "isActive": true
-      },
-      {
-        "id": 4,
-        "name": "UK MHRA",
-        "fullTitle": "Medicines and Healthcare products Regulatory Agency",
-        "description": "Finished formulation controls aligned with UK quality release standards.",
-        "sortOrder": 4,
-        "isActive": true
-      },
-      {
-        "id": 5,
-        "name": "Australia TGA",
-        "fullTitle": "Therapeutic Goods Administration",
-        "description": "GMP and stability discipline compatible with PIC/S and TGA frameworks.",
-        "sortOrder": 5,
         "isActive": true
       },
       {
@@ -180,15 +158,8 @@
         "name": "India CDSCO",
         "fullTitle": "Central Drugs Standard Control Organisation",
         "description": "Licensed manufacturing, Certificate of Pharmaceutical Product (CoPP), and export compliance from India.",
-        "sortOrder": 6,
-        "isActive": true
-      },
-      {
-        "id": 7,
-        "name": "GDP",
-        "fullTitle": "Good Distribution Practice",
-        "description": "Temperature, shelf-life, and transit integrity across international pharmaceutical consignments.",
-        "sortOrder": 7,
+        "logoUrl": "/assets/authorities/india-cdsco.svg",
+        "sortOrder": 3,
         "isActive": true
       },
       {
@@ -196,7 +167,8 @@
         "name": "ISO 9001",
         "fullTitle": "ISO 9001 Quality Management System",
         "description": "Audited quality management processes covering batch documentation, release, and export dispatch.",
-        "sortOrder": 8,
+        "logoUrl": "/assets/authorities/iso-9001.svg",
+        "sortOrder": 4,
         "isActive": true
       }
     ],

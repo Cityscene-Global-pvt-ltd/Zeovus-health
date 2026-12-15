@@ -11,7 +11,7 @@
         "sortOrder": 1,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.285Z",
-        "updatedAt": "2026-12-14T13:51:32.285Z"
+        "updatedAt": "2026-12-15T16:31:54.626Z"
       },
       {
         "id": 2,
@@ -22,7 +22,7 @@
         "sortOrder": 2,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.287Z",
-        "updatedAt": "2026-12-14T13:51:32.287Z"
+        "updatedAt": "2026-12-15T16:31:54.628Z"
       },
       {
         "id": 3,
@@ -33,7 +33,7 @@
         "sortOrder": 3,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.288Z",
-        "updatedAt": "2026-12-14T13:51:32.288Z"
+        "updatedAt": "2026-12-15T16:31:54.629Z"
       },
       {
         "id": 4,
@@ -44,7 +44,7 @@
         "sortOrder": 4,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.289Z",
-        "updatedAt": "2026-12-14T13:51:32.289Z"
+        "updatedAt": "2026-12-15T16:31:54.630Z"
       },
       {
         "id": 5,
@@ -55,7 +55,7 @@
         "sortOrder": 5,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.289Z",
-        "updatedAt": "2026-12-14T13:51:32.289Z"
+        "updatedAt": "2026-12-15T16:31:54.631Z"
       },
       {
         "id": 6,
@@ -66,7 +66,7 @@
         "sortOrder": 6,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.290Z",
-        "updatedAt": "2026-12-14T13:51:32.290Z"
+        "updatedAt": "2026-12-15T16:31:54.633Z"
       },
       {
         "id": 7,
@@ -77,7 +77,7 @@
         "sortOrder": 7,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.291Z",
-        "updatedAt": "2026-12-14T13:51:32.291Z"
+        "updatedAt": "2026-12-15T16:31:54.634Z"
       },
       {
         "id": 8,
@@ -88,7 +88,7 @@
         "sortOrder": 8,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.292Z",
-        "updatedAt": "2026-12-14T13:51:32.292Z"
+        "updatedAt": "2026-12-15T16:31:54.635Z"
       },
       {
         "id": 9,
@@ -99,7 +99,7 @@
         "sortOrder": 9,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.293Z",
-        "updatedAt": "2026-12-14T13:51:32.293Z"
+        "updatedAt": "2026-12-15T16:31:54.636Z"
       },
       {
         "id": 10,
@@ -110,7 +110,95 @@
         "sortOrder": 10,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.294Z",
-        "updatedAt": "2026-12-14T13:51:32.294Z"
+        "updatedAt": "2026-12-15T16:31:54.638Z"
+      },
+      {
+        "id": 11,
+        "slug": "nutrition-and-antioxidants",
+        "name": "Nutrition and antioxidants",
+        "medicineClasses": "Multivitamins, mineral supplements and antioxidant formulations",
+        "description": null,
+        "sortOrder": 11,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.639Z",
+        "updatedAt": "2026-12-15T16:31:54.639Z"
+      },
+      {
+        "id": 12,
+        "slug": "haematology",
+        "name": "Haematology",
+        "medicineClasses": "Anti-anaemic, haematinic and coagulation support formulations",
+        "description": null,
+        "sortOrder": 12,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.641Z",
+        "updatedAt": "2026-12-15T16:31:54.641Z"
+      },
+      {
+        "id": 13,
+        "slug": "neurology",
+        "name": "Neurology",
+        "medicineClasses": "Antiepileptics, neuroprotective and central nervous system medicines",
+        "description": null,
+        "sortOrder": 13,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.642Z",
+        "updatedAt": "2026-12-15T16:31:54.642Z"
+      },
+      {
+        "id": 14,
+        "slug": "oncology",
+        "name": "Oncology",
+        "medicineClasses": "Supportive cancer care and targeted hospital formulations",
+        "description": null,
+        "sortOrder": 14,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.643Z",
+        "updatedAt": "2026-12-15T16:31:54.643Z"
+      },
+      {
+        "id": 15,
+        "slug": "immunology-and-transplantation",
+        "name": "Immunology and transplantation",
+        "medicineClasses": "Immunosuppressive and immunomodulatory medicines",
+        "description": null,
+        "sortOrder": 15,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.644Z",
+        "updatedAt": "2026-12-15T16:31:54.644Z"
+      },
+      {
+        "id": 16,
+        "slug": "nephrology",
+        "name": "Nephrology",
+        "medicineClasses": "Renal care, phosphate binders and electrolyte formulations",
+        "description": null,
+        "sortOrder": 16,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.645Z",
+        "updatedAt": "2026-12-15T16:31:54.645Z"
+      },
+      {
+        "id": 17,
+        "slug": "anaesthesia-and-critical-care",
+        "name": "Anaesthesia and critical care",
+        "medicineClasses": "Surgical anaesthetics, vasopressors and ICU sterile injectables",
+        "description": null,
+        "sortOrder": 17,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.646Z",
+        "updatedAt": "2026-12-15T16:31:54.646Z"
+      },
+      {
+        "id": 18,
+        "slug": "endocrinology",
+        "name": "Endocrinology",
+        "medicineClasses": "Thyroid, corticosteroid and hormonal regulation medicines",
+        "description": null,
+        "sortOrder": 18,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.647Z",
+        "updatedAt": "2026-12-15T16:31:54.647Z"
       }
     ],
     "dosageForms": [
@@ -122,7 +210,7 @@
         "sortOrder": 1,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.648Z"
       },
       {
         "id": 2,
@@ -132,7 +220,7 @@
         "sortOrder": 2,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.650Z"
       },
       {
         "id": 3,
@@ -142,7 +230,7 @@
         "sortOrder": 3,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.651Z"
       },
       {
         "id": 4,
@@ -152,7 +240,7 @@
         "sortOrder": 4,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.653Z"
       },
       {
         "id": 5,
@@ -162,7 +250,7 @@
         "sortOrder": 5,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.654Z"
       },
       {
         "id": 6,
@@ -172,7 +260,7 @@
         "sortOrder": 6,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.655Z"
       },
       {
         "id": 7,
@@ -182,7 +270,7 @@
         "sortOrder": 7,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.655Z"
       },
       {
         "id": 8,
@@ -192,7 +280,7 @@
         "sortOrder": 8,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.656Z"
       },
       {
         "id": 9,
@@ -202,37 +290,47 @@
         "sortOrder": 9,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.657Z"
+      },
+      {
+        "id": 13,
+        "category": "Topical and respiratory",
+        "name": "Nasal spray",
+        "notes": null,
+        "sortOrder": 10,
+        "isActive": true,
+        "createdAt": "2026-12-15T16:31:54.658Z",
+        "updatedAt": "2026-12-15T16:31:54.658Z"
       },
       {
         "id": 10,
         "category": "Topical and respiratory",
         "name": "Respules (unit-dose nebuliser formulations)",
         "notes": null,
-        "sortOrder": 10,
+        "sortOrder": 11,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.659Z"
       },
       {
         "id": 11,
         "category": "Parenterals",
         "name": "Injectables (liquid)",
         "notes": null,
-        "sortOrder": 11,
+        "sortOrder": 12,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.660Z"
       },
       {
         "id": 12,
         "category": "Parenterals",
         "name": "Dry injectables (powders for injection)",
         "notes": null,
-        "sortOrder": 12,
+        "sortOrder": 13,
         "isActive": true,
         "createdAt": "2026-12-14T13:51:32.296Z",
-        "updatedAt": "2026-12-14T13:51:32.296Z"
+        "updatedAt": "2026-12-15T16:31:54.661Z"
       }
     ],
     "products": [
@@ -250,7 +348,7 @@
         "isActive": true,
         "sortOrder": 1,
         "createdAt": "2026-12-14T13:51:32.298Z",
-        "updatedAt": "2026-12-14T13:51:32.298Z",
+        "updatedAt": "2026-12-15T16:31:54.662Z",
         "therapeuticArea": {
           "id": 1,
           "slug": "allergy-and-antihistamines",
@@ -271,7 +369,7 @@
         "isActive": true,
         "sortOrder": 2,
         "createdAt": "2026-12-14T13:51:32.300Z",
-        "updatedAt": "2026-12-14T13:51:32.300Z",
+        "updatedAt": "2026-12-15T16:31:54.664Z",
         "therapeuticArea": {
           "id": 1,
           "slug": "allergy-and-antihistamines",
@@ -292,7 +390,7 @@
         "isActive": true,
         "sortOrder": 3,
         "createdAt": "2026-12-14T13:51:32.301Z",
-        "updatedAt": "2026-12-14T13:51:32.301Z",
+        "updatedAt": "2026-12-15T16:31:54.665Z",
         "therapeuticArea": {
           "id": 1,
           "slug": "allergy-and-antihistamines",
@@ -313,7 +411,7 @@
         "isActive": true,
         "sortOrder": 4,
         "createdAt": "2026-12-14T13:51:32.302Z",
-        "updatedAt": "2026-12-14T13:51:32.302Z",
+        "updatedAt": "2026-12-15T16:31:54.665Z",
         "therapeuticArea": {
           "id": 2,
           "slug": "diabetes-and-metabolic-health",
@@ -334,7 +432,7 @@
         "isActive": true,
         "sortOrder": 5,
         "createdAt": "2026-12-14T13:51:32.303Z",
-        "updatedAt": "2026-12-14T13:51:32.303Z",
+        "updatedAt": "2026-12-15T16:31:54.666Z",
         "therapeuticArea": {
           "id": 2,
           "slug": "diabetes-and-metabolic-health",
@@ -355,7 +453,7 @@
         "isActive": true,
         "sortOrder": 6,
         "createdAt": "2026-12-14T13:51:32.304Z",
-        "updatedAt": "2026-12-14T13:51:32.304Z",
+        "updatedAt": "2026-12-15T16:31:54.667Z",
         "therapeuticArea": {
           "id": 2,
           "slug": "diabetes-and-metabolic-health",
@@ -376,7 +474,7 @@
         "isActive": true,
         "sortOrder": 7,
         "createdAt": "2026-12-14T13:51:32.305Z",
-        "updatedAt": "2026-12-14T13:51:32.305Z",
+        "updatedAt": "2026-12-15T16:31:54.668Z",
         "therapeuticArea": {
           "id": 3,
           "slug": "cardiovascular-care",
@@ -397,7 +495,7 @@
         "isActive": true,
         "sortOrder": 8,
         "createdAt": "2026-12-14T13:51:32.306Z",
-        "updatedAt": "2026-12-14T13:51:32.306Z",
+        "updatedAt": "2026-12-15T16:31:54.669Z",
         "therapeuticArea": {
           "id": 3,
           "slug": "cardiovascular-care",
@@ -418,7 +516,7 @@
         "isActive": true,
         "sortOrder": 9,
         "createdAt": "2026-12-14T13:51:32.307Z",
-        "updatedAt": "2026-12-14T13:51:32.307Z",
+        "updatedAt": "2026-12-15T16:31:54.670Z",
         "therapeuticArea": {
           "id": 3,
           "slug": "cardiovascular-care",
@@ -439,7 +537,7 @@
         "isActive": true,
         "sortOrder": 10,
         "createdAt": "2026-12-14T13:51:32.307Z",
-        "updatedAt": "2026-12-14T13:51:32.307Z",
+        "updatedAt": "2026-12-15T16:31:54.671Z",
         "therapeuticArea": {
           "id": 4,
           "slug": "anti-infectives",
@@ -460,7 +558,7 @@
         "isActive": true,
         "sortOrder": 11,
         "createdAt": "2026-12-14T13:51:32.308Z",
-        "updatedAt": "2026-12-14T13:51:32.308Z",
+        "updatedAt": "2026-12-15T16:31:54.672Z",
         "therapeuticArea": {
           "id": 4,
           "slug": "anti-infectives",
@@ -481,7 +579,7 @@
         "isActive": true,
         "sortOrder": 12,
         "createdAt": "2026-12-14T13:51:32.309Z",
-        "updatedAt": "2026-12-14T13:51:32.309Z",
+        "updatedAt": "2026-12-15T16:31:54.673Z",
         "therapeuticArea": {
           "id": 4,
           "slug": "anti-infectives",
@@ -502,7 +600,7 @@
         "isActive": true,
         "sortOrder": 13,
         "createdAt": "2026-12-14T13:51:32.310Z",
-        "updatedAt": "2026-12-14T13:51:32.310Z",
+        "updatedAt": "2026-12-15T16:31:54.674Z",
         "therapeuticArea": {
           "id": 5,
           "slug": "respiratory-care",
@@ -523,7 +621,7 @@
         "isActive": true,
         "sortOrder": 14,
         "createdAt": "2026-12-14T13:51:32.311Z",
-        "updatedAt": "2026-12-14T13:51:32.311Z",
+        "updatedAt": "2026-12-15T16:31:54.675Z",
         "therapeuticArea": {
           "id": 5,
           "slug": "respiratory-care",
@@ -544,7 +642,7 @@
         "isActive": true,
         "sortOrder": 15,
         "createdAt": "2026-12-14T13:51:32.311Z",
-        "updatedAt": "2026-12-14T13:51:32.311Z",
+        "updatedAt": "2026-12-15T16:31:54.676Z",
         "therapeuticArea": {
           "id": 6,
           "slug": "gastroenterology",
@@ -565,7 +663,7 @@
         "isActive": true,
         "sortOrder": 16,
         "createdAt": "2026-12-14T13:51:32.312Z",
-        "updatedAt": "2026-12-14T13:51:32.312Z",
+        "updatedAt": "2026-12-15T16:31:54.677Z",
         "therapeuticArea": {
           "id": 6,
           "slug": "gastroenterology",
@@ -586,7 +684,7 @@
         "isActive": true,
         "sortOrder": 17,
         "createdAt": "2026-12-14T13:51:32.313Z",
-        "updatedAt": "2026-12-14T13:51:32.313Z",
+        "updatedAt": "2026-12-15T16:31:54.678Z",
         "therapeuticArea": {
           "id": 7,
           "slug": "pain-and-inflammation",
@@ -607,7 +705,7 @@
         "isActive": true,
         "sortOrder": 18,
         "createdAt": "2026-12-14T13:51:32.314Z",
-        "updatedAt": "2026-12-14T13:51:32.314Z",
+        "updatedAt": "2026-12-15T16:31:54.679Z",
         "therapeuticArea": {
           "id": 7,
           "slug": "pain-and-inflammation",
@@ -628,7 +726,7 @@
         "isActive": true,
         "sortOrder": 19,
         "createdAt": "2026-12-14T13:51:32.315Z",
-        "updatedAt": "2026-12-14T13:51:32.315Z",
+        "updatedAt": "2026-12-15T16:31:54.680Z",
         "therapeuticArea": {
           "id": 8,
           "slug": "dermatology",
@@ -649,7 +747,7 @@
         "isActive": true,
         "sortOrder": 20,
         "createdAt": "2026-12-14T13:51:32.315Z",
-        "updatedAt": "2026-12-14T13:51:32.315Z",
+        "updatedAt": "2026-12-15T16:31:54.681Z",
         "therapeuticArea": {
           "id": 9,
           "slug": "womens-health",
@@ -670,7 +768,7 @@
         "isActive": true,
         "sortOrder": 21,
         "createdAt": "2026-12-14T13:51:32.316Z",
-        "updatedAt": "2026-12-14T13:51:32.316Z",
+        "updatedAt": "2026-12-15T16:31:54.682Z",
         "therapeuticArea": {
           "id": 10,
           "slug": "eye-care",
