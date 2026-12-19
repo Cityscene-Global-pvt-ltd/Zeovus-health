@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T17",
+    "name": "Drotaverine Hydrochloride 40 mg Tablets",
+    "slug": "drotaverine-hydrochloride-40-mg-tablets-t17",
+    "genericNameAndForm": "Drotaverine hydrochloride tablets.",
+    "strengthAndComposition": "40 mg or 80 mg of drotaverine hydrochloride per tablet.",
+    "therapeuticCategory": "Smooth muscle antispasmodic",
+    "description": "Drotaverine relaxes smooth muscle and is used for spasms affecting the gastrointestinal, biliary or urinary tract in markets where these indications are approved. Its action involves inhibition of phosphodiesterase and changes in intracellular cyclic AMP. The tablets are available in strengths of 40 mg and 80 mg. The hydrochloride salt is supplied in measured tablet strengths for oral use, with injectable preparations available as a separate dosage form. The tablet provides a measured oral unit without the need to prepare a liquid. Each tablet is sealed separately in a 2 × 10 blister pack. The printed carton identifies the strength, batch and expiry date. Zeovus Health welcomes enquiries for branded and generic supply. Please include the required quantity and destination.",
+    "availableVariants": "40 mg or 80 mg (2 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Drotaverine hydrochloride",
+    "strengthAndDosageForm": "40 mg or 80 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "2 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Gastroenterology",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L24",
+    "name": "Adrenaline 1 mg/mL Solution for Injection",
+    "slug": "adrenaline-1-mg-ml-solution-for-injection-l24",
+    "genericNameAndForm": "Adrenaline solution for injection.",
+    "strengthAndComposition": "Adrenaline 1 mg/mL.",
+    "therapeuticCategory": "Adrenergic agonist",
+    "description": "Adrenaline, also called epinephrine, acts on alpha and beta receptors and is a first-line emergency medicine for anaphylaxis. This concentrated presentation must be distinguished from more dilute emergency preparations. Concentration and intended route are critical to safe selection. The solution for injection contains 1 mg/mL of adrenaline. The concentration expressed in milligrams per millilitre helps emergency teams distinguish this strength from other adrenaline products kept in the same facility. The label identifies the intended route of administration. The printed carton contains the 1 × 1 mL presentation and prescribing information. The labelled route and concentration guide selection at the point of care. Contact Zeovus Health for branded or generic supply options. Please specify the destination market and expected order volume.",
+    "availableVariants": "1 mg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Adrenaline (epinephrine)",
+    "strengthAndDosageForm": "1 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "15 months",
+    "storageConditions": "Keep in the outer carton to protect from light.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Check the concentration and intended emergency route before administration.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Anaesthesia and critical care"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "anaesthesia-and-critical-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

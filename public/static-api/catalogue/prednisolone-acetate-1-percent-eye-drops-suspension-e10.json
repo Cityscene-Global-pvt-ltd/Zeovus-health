@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E10",
+    "name": "Prednisolone Acetate 1% Eye Drops, Suspension",
+    "slug": "prednisolone-acetate-1-percent-eye-drops-suspension-e10",
+    "genericNameAndForm": "Prednisolone acetate eye drops, suspension.",
+    "strengthAndComposition": "Prednisolone acetate 1% w/v.",
+    "therapeuticCategory": "Ophthalmic corticosteroid",
+    "description": "Prednisolone acetate reduces inflammation in steroid-responsive conditions of the anterior eye. The active ingredient is dispersed in a suspension. Ophthalmic assessment is important because corticosteroids may raise intraocular pressure, delay healing or mask an underlying infection. Prednisolone acetate is supplied as an eye drop suspension at a strength of 1%. Examination of the eye helps identify corneal changes or signs of infection that could affect the suitability of a steroid. The dropper dispenses the liquid directly onto the surface of the eye. Available dropper bottle sizes include 1 × 5 mL and 1 × 10 mL. The opening date helps users track the permitted period of use. Contact Zeovus Health for branded or generic supply options. Specify the destination market.",
+    "availableVariants": "1% w/v (1 × 5 mL and 1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Prednisolone acetate",
+    "strengthAndDosageForm": "1% w/v eye drops, suspension",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL and 1 × 10 mL dropper bottles",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C. Do not freeze.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Shake the suspension well before use. Keep the dropper tip clean.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

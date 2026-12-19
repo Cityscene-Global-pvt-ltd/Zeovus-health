@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E22",
+    "name": "Moxifloxacin and Dexamethasone Phosphate 0.5% + 0.1% Eye Drops",
+    "slug": "moxifloxacin-and-dexamethasone-phosphate-0-5-percent-plus-0-1-percent-eye-drops-e22",
+    "genericNameAndForm": "Moxifloxacin and dexamethasone phosphate eye drops.",
+    "strengthAndComposition": "Moxifloxacin 0.5% w/v and dexamethasone phosphate 0.1% w/v.",
+    "therapeuticCategory": "Ophthalmic antibiotic and corticosteroid",
+    "description": "Moxifloxacin inhibits bacterial DNA replication, while dexamethasone reduces inflammation. The combination is intended for selected situations where an ophthalmic professional considers both actions necessary. Steroid use requires attention to eye pressure, corneal healing and possible infection. The formulation contains moxifloxacin 0.5% w/v and dexamethasone phosphate 0.1% w/v. Examination of the eye helps identify corneal changes or signs of infection that could affect the suitability of a steroid. The dropper dispenses the liquid directly onto the surface of the eye. The 1 × 5 mL dropper bottle comes with a patient information leaflet. Keeping the tip clear of the eye helps prevent contamination. Importers and distributors can request a quotation from Zeovus Health. Please include your preferred presentation and destination market.",
+    "availableVariants": "0.5% w/v + 0.1% w/v (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Moxifloxacin hydrochloride and dexamethasone sodium phosphate",
+    "strengthAndDosageForm": "0.5% w/v + 0.1% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL dropper bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed in its original carton.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

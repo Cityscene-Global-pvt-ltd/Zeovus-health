@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y05",
+    "name": "Colistimethate Sodium 2 million IU Lyophilised Powder for Injection",
+    "slug": "colistimethate-sodium-2-million-iu-lyophilised-powder-for-injection-y05",
+    "genericNameAndForm": "Colistimethate sodium lyophilised powder for injection.",
+    "strengthAndComposition": "2 million IU of colistimethate sodium per vial.",
+    "therapeuticCategory": "Polymyxin antibiotic",
+    "description": "Colistimethate sodium is converted to active colistin in the body. It is reserved for serious infections caused by certain susceptible Gram-negative organisms when treatment options are limited. International units and milligrams of colistin base activity are distinct expressions of potency. The preparation provides 2 million IU of colistimethate sodium per vial. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The powder is freeze-dried and sealed in a vial. The vial has a rubber closure secured by a crimp seal. The stated strength applies to the contents of the vial before reconstitution. Zeovus Health welcomes enquiries for branded and generic supply. Please include your preferred presentation and destination market.",
+    "availableVariants": "2 million IU (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Colistimethate sodium",
+    "strengthAndDosageForm": "2 million IU lyophilised powder for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic reconstitution by a healthcare professional. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

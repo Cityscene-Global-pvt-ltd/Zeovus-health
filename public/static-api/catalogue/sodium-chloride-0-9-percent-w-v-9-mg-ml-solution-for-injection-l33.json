@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L33",
+    "name": "Sodium Chloride 0.9% w/v (9 mg/mL) Solution for Injection",
+    "slug": "sodium-chloride-0-9-percent-w-v-9-mg-ml-solution-for-injection-l33",
+    "genericNameAndForm": "Sodium chloride solution for injection.",
+    "strengthAndComposition": "Sodium chloride 0.9% w/v (9 mg/mL).",
+    "therapeuticCategory": "Isotonic electrolyte solution",
+    "description": "Sodium chloride at this concentration provides an isotonic solution for use as a diluent or vehicle for compatible injectable medicines. The intended route and suitability depend on the medicine being prepared. The small-volume ampoule is intended for professional use. The solution for injection contains 0.9% w/v (9 mg/mL) of sodium chloride. The amount of medicine in the whole container depends on both the concentration of the liquid and the volume supplied. The liquid is intended for administration by trained healthcare professionals. The outer carton carries the batch number and expiry date. The clinical team checks the label and container integrity before use. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "0.9% w/v (9 mg/mL) (1 × 5 mL, 1 × 10 mL and 1 × 20 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Sodium chloride",
+    "strengthAndDosageForm": "0.9% w/v (9 mg/mL) solution for injection",
+    "routeOfAdministration": "Parenteral",
+    "packSizes": "1 × 5 mL, 1 × 10 mL and 1 × 20 mL ampoules",
+    "shelfLife": "60 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Anaesthesia and critical care"
+    ],
+    "therapeuticAreaSlugs": [
+      "anaesthesia-and-critical-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

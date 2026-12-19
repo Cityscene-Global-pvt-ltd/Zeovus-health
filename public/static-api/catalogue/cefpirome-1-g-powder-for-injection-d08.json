@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D08",
+    "name": "Cefpirome 1 g Powder for Injection",
+    "slug": "cefpirome-1-g-powder-for-injection-d08",
+    "genericNameAndForm": "Cefpirome powder for injection.",
+    "strengthAndComposition": "1 g of cefpirome per vial.",
+    "therapeuticCategory": "Fourth-generation cephalosporin",
+    "description": "Cefpirome is a parenteral cephalosporin that acts on bacterial cell wall synthesis. It has activity against selected Gram-positive and Gram-negative organisms. Hospital use depends on local availability, approved indications and the susceptibility of the organism involved. The preparation provides 1 g of cefpirome per vial. A history of allergy to related antibiotics is an important consideration before the prescriber selects a treatment. The dry presentation is intended for professional preparation before use. The labelled vial is packed in a printed carton with prescribing information. The prepared solution has a separate period of use after reconstitution. Pharmaceutical distributors, hospital procurement teams and importers can contact Zeovus Health for a branded or generic supply quotation. Please include the required quantity and destination.",
+    "availableVariants": "1 g (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Cefpirome sulphate",
+    "strengthAndDosageForm": "1 g powder for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

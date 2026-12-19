@@ -149,6 +149,31 @@ function main() {
     });
   }
 
+  const catalogueItems = readJson('catalogue.json');
+
+  // Product detail routes (252 Draft formulations from Excel catalogue)
+  for (const item of catalogueItems) {
+    const detail = readJson(`catalogue/${item.slug}.json`);
+    const relRoute = `products/${item.slug}`;
+    const canonical = `${siteBaseUrl}/${relRoute}/`;
+    sitemapUrls.push({ loc: canonical, priority: '0.7' });
+    writeRouteHtml(baseTemplate, relRoute, {
+      title: `${detail.name} | Zeovus Health`,
+      description: (detail.description || '').slice(0, 155),
+      canonical,
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: detail.name,
+        sku: detail.productId,
+        category: detail.therapeuticCategory || detail.dosageForm,
+        description: (detail.description || '').slice(0, 200),
+        url: canonical,
+      },
+      semanticHtml: `<main><h1>${escapeHtml(detail.name)}</h1><p>${escapeHtml(detail.genericNameAndForm)}</p><p>${escapeHtml(detail.description)}</p></main>`,
+    });
+  }
+
   // GitHub Pages SPA fallback + .nojekyll + sitemap
   fs.copyFileSync(path.join(distDir, 'index.html'), path.join(distDir, '404.html'));
   fs.writeFileSync(path.join(distDir, '.nojekyll'), '');

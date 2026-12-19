@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D05",
+    "name": "Cefoperazone and Sulbactam 500 mg + 500 mg or 1000 mg + 500 mg Powder for Injection",
+    "slug": "cefoperazone-and-sulbactam-500-mg-plus-500-mg-or-1000-mg-plus-500-mg-powder-for-injection-d05",
+    "genericNameAndForm": "Cefoperazone and sulbactam powder for injection.",
+    "strengthAndComposition": "Cefoperazone and sulbactam 500 mg + 500 mg or 1000 mg + 500 mg per vial.",
+    "therapeuticCategory": "Cephalosporin and beta-lactamase inhibitor",
+    "description": "Cefoperazone inhibits bacterial cell wall construction, while sulbactam limits the activity of some beta-lactamases. The two presentations contain different proportions of the components. Susceptibility data and local treatment recommendations guide selection for serious bacterial infections. The available vial strengths are 500 mg + 500 mg or 1000 mg + 500 mg. A history of allergy to related antibiotics is an important consideration before the prescriber selects a treatment. The dry presentation is intended for professional preparation before use. The labelled vial is packed in a printed carton with prescribing information. The prepared solution has a separate period of use after reconstitution. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination market and expected order volume.",
+    "availableVariants": "500 mg + 500 mg or 1000 mg + 500 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Cefoperazone sodium and sulbactam sodium",
+    "strengthAndDosageForm": "500 mg + 500 mg or 1000 mg + 500 mg powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "V10",
+    "name": "Metronidazole, Miconazole, Neomycin, Polymyxin B and Centella Soft Vaginal Capsules",
+    "slug": "metronidazole-miconazole-neomycin-polymyxin-b-and-centella-soft-vaginal-capsules-v10",
+    "genericNameAndForm": "Metronidazole, miconazole, neomycin, polymyxin B and Centella soft vaginal capsules.",
+    "strengthAndComposition": "Each capsule contains metronidazole 300 mg, miconazole nitrate 100 mg, neomycin 25 mg as sulphate, polymyxin B 26,400 IU as sulphate and Centella asiatica 15 mg.",
+    "therapeuticCategory": "Vaginal anti-infective combination",
+    "description": "Metronidazole, neomycin and polymyxin B provide activity against different susceptible microorganisms. Miconazole is an imidazole antifungal. The formulation also contains Centella asiatica, a botanical ingredient. Clinical evaluation guides the choice of local therapy for vaginal symptoms. The vaginal capsule combines metronidazole, miconazole, neomycin, polymyxin B and Centella in a single formulation. This preparation releases its contents at the vaginal surface, where the active ingredients act locally. The soft gelatin shell encloses the fill for local release after vaginal insertion. Each vaginal capsule is sealed separately in a 10 × 10 blister pack. The route is identified on the pack to distinguish it from oral capsules. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination and quantity required.",
+    "availableVariants": "Soft Vaginal Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Metronidazole, miconazole nitrate, neomycin sulphate, polymyxin B sulphate and Centella asiatica",
+    "strengthAndDosageForm": "Soft vaginal capsules containing Metronidazole 300 mg, miconazole nitrate 100 mg, neomycin 25 mg as sulphate, polymyxin B 26,400 IU as sulphate and Centella asiatica 15 mg",
+    "routeOfAdministration": "Intravaginal",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "For vaginal use only. Do not swallow.",
+    "therapeuticAreas": [
+      "Women’s health",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "womens-health",
+      "anti-infectives"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

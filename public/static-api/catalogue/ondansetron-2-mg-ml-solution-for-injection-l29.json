@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L29",
+    "name": "Ondansetron 2 mg/mL Solution for Injection",
+    "slug": "ondansetron-2-mg-ml-solution-for-injection-l29",
+    "genericNameAndForm": "Ondansetron solution for injection.",
+    "strengthAndComposition": "Ondansetron 2 mg/mL.",
+    "therapeuticCategory": "5-HT3 receptor antagonist",
+    "description": "Ondansetron blocks serotonin receptors involved in triggering nausea and vomiting. The injectable preparation is used around surgery and with selected chemotherapy or radiotherapy regimens. Heart rhythm risk and concurrent medicines are relevant considerations for clinical teams. The solution for injection contains 2 mg/mL of ondansetron. The 2 mL and 4 mL presentations provide 4 mg and 8 mg of ondansetron respectively at the same concentration. The injectable presentation is supplied in a sealed container. The primary container and outer carton identify the medicine and its strength. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "2 mg/mL (1 × 2 mL and 1 × 4 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ondansetron hydrochloride dihydrate",
+    "strengthAndDosageForm": "2 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 2 mL and 1 × 4 mL ampoules",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Gastroenterology",
+      "Oncology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology",
+      "oncology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

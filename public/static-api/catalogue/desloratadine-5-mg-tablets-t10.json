@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T10",
+    "name": "Desloratadine 5 mg Tablets",
+    "slug": "desloratadine-5-mg-tablets-t10",
+    "genericNameAndForm": "Desloratadine tablets.",
+    "strengthAndComposition": "5 mg of desloratadine per tablet.",
+    "therapeuticCategory": "Antihistamine",
+    "description": "Desloratadine relieves symptoms of allergic rhinitis, including sneezing, nasal itching and a runny nose. It also helps relieve itching and wheals associated with urticaria. Its action at peripheral histamine H1 receptors reduces the allergic response. Each tablet contains 5 mg of desloratadine. The medicine targets symptoms triggered by histamine release following exposure to allergens such as pollen or house dust mites. The tablet is supplied ready for oral administration in the strength shown on the pack. The blister presentations include 1 × 10 and 3 × 10 packs. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "5 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Desloratadine",
+    "strengthAndDosageForm": "5 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "60 months",
+    "storageConditions": "Keep in the original packaging to protect from moisture.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care",
+      "Dermatology"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care",
+      "dermatology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

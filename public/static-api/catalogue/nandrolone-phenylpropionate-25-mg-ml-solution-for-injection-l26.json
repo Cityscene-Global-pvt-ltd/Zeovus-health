@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L26",
+    "name": "Nandrolone Phenylpropionate 25 mg/mL Solution for Injection",
+    "slug": "nandrolone-phenylpropionate-25-mg-ml-solution-for-injection-l26",
+    "genericNameAndForm": "Nandrolone phenylpropionate solution for injection.",
+    "strengthAndComposition": "Nandrolone phenylpropionate 25 mg/mL.",
+    "therapeuticCategory": "Anabolic steroid",
+    "description": "Nandrolone phenylpropionate is an ester of the anabolic steroid nandrolone. The ester affects the release profile following intramuscular administration. It is distinct from the decanoate presentation, and national rules govern its medical use and distribution. The solution for injection contains 25 mg/mL of nandrolone phenylpropionate. The product label distinguishes the strength of the preparation from the volume of liquid in each individual container. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 1 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "25 mg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Nandrolone phenylpropionate",
+    "strengthAndDosageForm": "25 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original carton and follow the labelled temperature range.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Endocrinology"
+    ],
+    "therapeuticAreaSlugs": [
+      "endocrinology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

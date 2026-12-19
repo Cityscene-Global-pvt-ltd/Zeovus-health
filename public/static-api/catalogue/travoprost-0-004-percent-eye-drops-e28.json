@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E28",
+    "name": "Travoprost 0.004% Eye Drops",
+    "slug": "travoprost-0-004-percent-eye-drops-e28",
+    "genericNameAndForm": "Travoprost eye drops.",
+    "strengthAndComposition": "Travoprost 0.004% w/v.",
+    "therapeuticCategory": "Prostaglandin analogue",
+    "description": "Travoprost reduces intraocular pressure by increasing the outflow of aqueous humour. It is used in open-angle glaucoma and ocular hypertension. Periodic assessment of eye pressure and optic nerve health guides the ongoing management of these conditions. Travoprost is supplied as eye drops at a strength of 0.004%. Pressure can remain elevated without obvious symptoms, making regular eye examinations important for assessing the response to treatment. The dropper bottle delivers the preparation to the eye without a separate applicator. The 1 × 2.5 mL dropper bottle comes with a patient information leaflet. The opening date helps users track the permitted period of use. Zeovus Health welcomes enquiries for branded and generic supply. Please specify the destination market and expected order volume.",
+    "availableVariants": "0.004% w/v (1 × 2.5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Travoprost",
+    "strengthAndDosageForm": "0.004% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 2.5 mL dropper bottle",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

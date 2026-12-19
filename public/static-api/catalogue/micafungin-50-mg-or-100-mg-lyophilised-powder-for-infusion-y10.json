@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y10",
+    "name": "Micafungin 50 mg or 100 mg Lyophilised Powder for Infusion",
+    "slug": "micafungin-50-mg-or-100-mg-lyophilised-powder-for-infusion-y10",
+    "genericNameAndForm": "Micafungin lyophilised powder for infusion.",
+    "strengthAndComposition": "50 mg or 100 mg of micafungin per vial.",
+    "therapeuticCategory": "Echinocandin antifungal",
+    "description": "Micafungin inhibits fungal cell wall glucan synthesis. It is used for invasive candidiasis and, in selected high-risk patients, prevention of Candida infection. The choice of treatment takes account of the fungal species, clinical setting and liver function. The vial strengths available for this preparation are 50 mg or 100 mg. The species causing the infection and its susceptibility to antifungal medicines help guide selection of the most appropriate treatment. The powder is freeze-dried and sealed in a vial. The vial has a rubber closure secured by a crimp seal. The final concentration depends on the preparation instructions for the selected product. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination market and expected order volume.",
+    "availableVariants": "50 mg or 100 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Micafungin sodium",
+    "strengthAndDosageForm": "50 mg or 100 mg lyophilised powder for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic reconstitution by a healthcare professional. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

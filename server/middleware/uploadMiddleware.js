@@ -24,8 +24,8 @@ const ENQUIRY_MIMES = new Set([
   'image/jpeg',
 ]);
 
-const MEDIA_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.svg']);
-const MEDIA_MIMES = new Set(['image/png', 'image/jpeg', 'image/webp', 'image/svg+xml']);
+const MEDIA_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.svg', '.mp4', '.webm']);
+const MEDIA_MIMES = new Set(['image/png', 'image/jpeg', 'image/webp', 'image/svg+xml', 'video/mp4', 'video/webm']);
 
 function makeSafeFilename(originalName) {
   const ext = path.extname(originalName || '').toLowerCase();
@@ -53,11 +53,11 @@ export const mediaUpload = multer({
     destination: (_req, _file, cb) => cb(null, mediaUploadsDir),
     filename: (_req, file, cb) => cb(null, makeSafeFilename(file.originalname)),
   }),
-  limits: { fileSize: 5 * 1024 * 1024, files: 1 },
+  limits: { fileSize: 100 * 1024 * 1024, files: 1 },
   fileFilter: (_req, file, cb) => {
     const ext = path.extname(file.originalname || '').toLowerCase();
     if (!MEDIA_EXTS.has(ext) || !MEDIA_MIMES.has(file.mimetype)) {
-      return cb(new AppError('Unsupported image format. Allowed: PNG, JPG, WEBP, SVG.', 400));
+      return cb(new AppError('Unsupported media format. Allowed: PNG, JPG, WEBP, SVG, MP4, WEBM.', 400));
     }
     return cb(null, true);
   },

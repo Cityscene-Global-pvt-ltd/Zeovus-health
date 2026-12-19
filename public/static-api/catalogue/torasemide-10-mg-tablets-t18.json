@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T18",
+    "name": "Torasemide 10 mg Tablets",
+    "slug": "torasemide-10-mg-tablets-t18",
+    "genericNameAndForm": "Torasemide tablets.",
+    "strengthAndComposition": "5 mg, 10 mg or 20 mg of torasemide per tablet.",
+    "therapeuticCategory": "Loop diuretic",
+    "description": "Torasemide helps the kidneys remove excess salt and water. It is used to manage fluid retention associated with conditions such as heart failure. Changes in fluid balance, kidney function and electrolyte levels are important considerations during treatment. The tablets are available in strengths of 5 mg, 10 mg and 20 mg. The effect on salt and water balance makes changes in body weight and blood pressure relevant during follow-up visits. The tablet is supplied ready for oral administration in the strength shown on the pack. The available blister formats are 1 × 10 and 3 × 10. The printed carton identifies the strength, batch and expiry date. Zeovus Health can quote for branded or generic presentations. Specify the destination market.",
+    "availableVariants": "5 mg, 10 mg or 20 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Torasemide",
+    "strengthAndDosageForm": "5 mg, 10 mg or 20 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "48 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Cardiovascular care"
+    ],
+    "therapeuticAreaSlugs": [
+      "cardiovascular-care"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

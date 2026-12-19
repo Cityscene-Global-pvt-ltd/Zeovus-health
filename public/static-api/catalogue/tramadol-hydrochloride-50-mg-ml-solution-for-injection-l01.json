@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L01",
+    "name": "Tramadol Hydrochloride 50 mg/mL Solution for Injection",
+    "slug": "tramadol-hydrochloride-50-mg-ml-solution-for-injection-l01",
+    "genericNameAndForm": "Tramadol hydrochloride solution for injection.",
+    "strengthAndComposition": "Tramadol hydrochloride 50 mg/mL.",
+    "therapeuticCategory": "Opioid analgesic",
+    "description": "Tramadol is used for moderate to severe pain. It acts at opioid receptors and modifies the handling of noradrenaline and serotonin in the nervous system. Respiratory depression, dependence and interactions with serotonergic medicines are important clinical considerations. The solution for injection contains 50 mg/mL of tramadol hydrochloride. The clinical team considers previous opioid exposure and other medicines that can increase sedation when assessing the suitability of tramadol. The label identifies the intended route of administration. The primary container and outer carton identify the medicine and its strength. The container should remain sealed until the clinical team is ready to use it. Contact Zeovus Health for branded or generic supply options. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "50 mg/mL (1 × 1 mL and 1 × 2 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Tramadol hydrochloride",
+    "strengthAndDosageForm": "50 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 mL and 1 × 2 mL ampoules",
+    "shelfLife": "48 months",
+    "storageConditions": "Keep in the original carton. Do not refrigerate or freeze.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the ampoule before opening. Use aseptic technique.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

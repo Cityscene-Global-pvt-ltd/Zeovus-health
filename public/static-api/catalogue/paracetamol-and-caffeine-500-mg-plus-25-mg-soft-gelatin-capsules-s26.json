@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S26",
+    "name": "Paracetamol and Caffeine 500 mg + 25 mg Soft Gelatin Capsules",
+    "slug": "paracetamol-and-caffeine-500-mg-plus-25-mg-soft-gelatin-capsules-s26",
+    "genericNameAndForm": "Paracetamol and caffeine soft gelatin capsules.",
+    "strengthAndComposition": "Paracetamol 500 mg and caffeine 25 mg per capsule.",
+    "therapeuticCategory": "Combination analgesic",
+    "description": "Paracetamol provides pain relief and reduces fever. Caffeine is included as an analgesic adjunct and also has stimulant effects. Other medicines containing paracetamol and dietary sources of caffeine can contribute to overall exposure to these ingredients. Each capsule contains paracetamol 500 mg and caffeine 25 mg. The choice of pain relief depends on the cause of the symptoms, other medicines in use and individual risk factors. The soft gelatin shell encloses a premeasured fill for oral use. The 10 × 10 blister format keeps each capsule sealed until use. The outer carton displays the strength and the number of units supplied. Contact Zeovus Health for branded or generic supply options. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "500 mg + 25 mg (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Paracetamol and caffeine",
+    "strengthAndDosageForm": "500 mg + 25 mg soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP, Ph. Eur., JP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

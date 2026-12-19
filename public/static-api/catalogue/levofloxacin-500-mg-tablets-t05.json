@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T05",
+    "name": "Levofloxacin 500 mg Tablets",
+    "slug": "levofloxacin-500-mg-tablets-t05",
+    "genericNameAndForm": "Levofloxacin tablets.",
+    "strengthAndComposition": "250 mg, 500 mg or 750 mg of levofloxacin per tablet.",
+    "therapeuticCategory": "Fluoroquinolone antibiotic",
+    "description": "Levofloxacin treats selected bacterial infections when commonly recommended alternatives are unsuitable. It blocks bacterial enzymes involved in DNA replication. Prescribers consider susceptibility results and the risk of serious, potentially lasting adverse effects when selecting this antibiotic. The tablets are available in strengths of 250 mg, 500 mg and 750 mg. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The tablet is supplied ready for oral administration in the strength shown on the pack. The available blister formats are 1 × 5 and 1 × 10. The printed carton identifies the strength, batch and expiry date. Contact Zeovus Health for branded or generic supply options. Specify the destination market.",
+    "availableVariants": "250 mg, 500 mg or 750 mg (1 × 5 and 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Levofloxacin hemihydrate",
+    "strengthAndDosageForm": "250 mg, 500 mg or 750 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 5 and 1 × 10 blister packs",
+    "shelfLife": "48 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

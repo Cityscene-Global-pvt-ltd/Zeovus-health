@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T28",
+    "name": "Cetirizine Hydrochloride 10 mg Tablets",
+    "slug": "cetirizine-hydrochloride-10-mg-tablets-t28",
+    "genericNameAndForm": "Cetirizine hydrochloride tablets.",
+    "strengthAndComposition": "10 mg of cetirizine hydrochloride per tablet.",
+    "therapeuticCategory": "Antihistamine",
+    "description": "Cetirizine helps relieve sneezing, nasal discharge and itchy or watery eyes associated with allergic rhinitis. It also reduces itching and wheals in chronic urticaria. Its action comes from blocking peripheral histamine H1 receptors. Each tablet contains 10 mg of cetirizine hydrochloride. The medicine targets symptoms triggered by histamine release following exposure to allergens such as pollen or house dust mites. The oral tablet format allows each unit to be dispensed separately. Blister pack options include 1 × 10 and 3 × 10. The printed carton identifies the strength, batch and expiry date. Pharmaceutical distributors, hospital procurement teams and importers can contact Zeovus Health for a branded or generic supply quotation. Include your destination country, pack preference and estimated order quantity.",
+    "availableVariants": "10 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Cetirizine hydrochloride",
+    "strengthAndDosageForm": "10 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care",
+      "Dermatology"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care",
+      "dermatology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

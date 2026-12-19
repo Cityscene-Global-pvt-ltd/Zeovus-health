@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L09",
+    "name": "Cholecalciferol 600,000 IU/mL Solution for Injection",
+    "slug": "cholecalciferol-600-000-iu-ml-solution-for-injection-l09",
+    "genericNameAndForm": "Cholecalciferol solution for injection.",
+    "strengthAndComposition": "Cholecalciferol 600,000 IU/mL.",
+    "therapeuticCategory": "Vitamin D preparation",
+    "description": "Cholecalciferol supplies vitamin D3 and supports calcium and phosphate balance. A high-strength intramuscular preparation may be considered in selected cases of deficiency where oral treatment is unsuitable. Calcium levels and total vitamin D exposure require clinical assessment. The solution for injection contains 600,000 IU/mL of cholecalciferol. The total vitamin D intake from other medicines and supplements is relevant because excessive exposure can raise calcium levels in the blood. The label identifies the intended route of administration. The printed carton contains the 1 × 1 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please include your preferred presentation and destination market.",
+    "availableVariants": "600,000 IU/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Cholecalciferol",
+    "strengthAndDosageForm": "600,000 IU/mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in a cool, dry place protected from light.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

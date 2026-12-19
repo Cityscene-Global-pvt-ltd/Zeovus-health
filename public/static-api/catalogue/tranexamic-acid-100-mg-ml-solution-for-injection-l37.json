@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L37",
+    "name": "Tranexamic Acid 100 mg/mL Solution for Injection",
+    "slug": "tranexamic-acid-100-mg-ml-solution-for-injection-l37",
+    "genericNameAndForm": "Tranexamic acid solution for injection.",
+    "strengthAndComposition": "Tranexamic acid 100 mg/mL.",
+    "therapeuticCategory": "Antifibrinolytic",
+    "description": "Tranexamic acid helps limit bleeding caused by excessive breakdown of fibrin clots. It reduces the interaction of plasminogen with fibrin. The injectable form is intended for intravenous use, and accidental administration into the spinal canal can cause fatal harm. The solution for injection contains 100 mg/mL of tranexamic acid. The 5 mL and 10 mL presentations contain 500 mg and 1000 mg respectively at the same concentration. The label identifies the intended route of administration. The primary container and outer carton identify the medicine and its strength. The container should remain sealed until the clinical team is ready to use it. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "100 mg/mL (1 × 5 mL and 1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Tranexamic acid",
+    "strengthAndDosageForm": "100 mg/mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 5 mL and 1 × 10 mL ampoules",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original carton. Do not refrigerate or freeze.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur., JP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Intravenous use only. Keep separate from medicines for spinal administration.",
+    "therapeuticAreas": [
+      "Haematology"
+    ],
+    "therapeuticAreaSlugs": [
+      "haematology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

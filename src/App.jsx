@@ -14,6 +14,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Capabilities from './pages/Capabilities';
 import Products from './pages/Products';
+import ProductDetail from './pages/ProductDetail';
 import CountryGuide from './pages/CountryGuide';
 import Contact from './pages/Contact';
 import News from './pages/News';
@@ -97,10 +98,12 @@ function AppRoutes() {
         <Route path="/" element={<Home bootstrap={bootstrap} />} />
         <Route path="/about" element={<About />} />
         <Route path="/about/" element={<About />} />
-        <Route path="/capabilities" element={<Capabilities />} />
-        <Route path="/capabilities/" element={<Capabilities />} />
+        <Route path="/capabilities" element={<Capabilities bootstrap={bootstrap} />} />
+        <Route path="/capabilities/" element={<Capabilities bootstrap={bootstrap} />} />
         <Route path="/products" element={<Products />} />
         <Route path="/products/" element={<Products />} />
+        <Route path="/products/:slug" element={<ProductDetail />} />
+        <Route path="/products/:slug/" element={<ProductDetail />} />
         <Route path="/contact" element={<Contact bootstrap={bootstrap} />} />
         <Route path="/contact/" element={<Contact bootstrap={bootstrap} />} />
         <Route path="/pharmaceutical-supply/:slug" element={<CountryGuide />} />

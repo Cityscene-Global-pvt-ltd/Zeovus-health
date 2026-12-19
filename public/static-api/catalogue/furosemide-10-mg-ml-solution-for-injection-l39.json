@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L39",
+    "name": "Furosemide 10 mg/mL Solution for Injection",
+    "slug": "furosemide-10-mg-ml-solution-for-injection-l39",
+    "genericNameAndForm": "Furosemide solution for injection.",
+    "strengthAndComposition": "Furosemide 10 mg/mL.",
+    "therapeuticCategory": "Loop diuretic",
+    "description": "Furosemide increases urinary excretion of sodium and water by acting in the loop of Henle. Parenteral use is appropriate in selected situations involving fluid overload where rapid action is important or oral administration is impractical. Electrolyte monitoring supports safe treatment. The solution for injection contains 10 mg/mL of furosemide. The smaller 2 mL ampoule contains 20 mg of furosemide, while the 4 mL ampoule contains 40 mg. The injectable presentation is supplied in a sealed container. The outer carton carries the batch number and expiry date. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "10 mg/mL (1 × 2 mL and 1 × 4 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Furosemide",
+    "strengthAndDosageForm": "10 mg/mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 2 mL and 1 × 4 mL ampoules",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Cardiovascular care"
+    ],
+    "therapeuticAreaSlugs": [
+      "cardiovascular-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

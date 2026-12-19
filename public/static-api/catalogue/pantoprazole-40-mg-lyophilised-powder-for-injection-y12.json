@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y12",
+    "name": "Pantoprazole 40 mg Lyophilised Powder for Injection",
+    "slug": "pantoprazole-40-mg-lyophilised-powder-for-injection-y12",
+    "genericNameAndForm": "Pantoprazole lyophilised powder for injection.",
+    "strengthAndComposition": "40 mg of pantoprazole per vial.",
+    "therapeuticCategory": "Proton pump inhibitor",
+    "description": "Pantoprazole reduces gastric acid production by inhibiting proton pumps in the stomach lining. The parenteral presentation is used for selected acid-related disorders when oral administration is temporarily unsuitable. The strength is expressed as the equivalent amount of pantoprazole. The preparation provides 40 mg of pantoprazole per vial. The quantity of medicine per vial is fixed, while the concentration of the prepared solution depends on the final liquid volume. The powder is supplied in a freeze-dried form for reconstitution before administration. A printed carton protects the vial and contains the prescribing information. The final concentration depends on the preparation instructions for the selected product. Zeovus Health can quote for branded or generic presentations. Please include your preferred presentation and destination market.",
+    "availableVariants": "40 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Pantoprazole sodium",
+    "strengthAndDosageForm": "40 mg lyophilised powder for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic reconstitution by a healthcare professional. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Gastroenterology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "A16",
+    "name": "Amoxicillin 250 mg per 5 mL Powder for Oral Suspension",
+    "slug": "amoxicillin-250-mg-per-5-ml-powder-for-oral-suspension-a16",
+    "genericNameAndForm": "Amoxicillin powder for oral suspension.",
+    "strengthAndComposition": "250 mg of amoxicillin per 5 mL of reconstituted suspension.",
+    "therapeuticCategory": "Aminopenicillin antibiotic",
+    "description": "Amoxicillin is an aminopenicillin that disrupts bacterial cell wall synthesis. It is used for selected ear, respiratory and urinary tract infections caused by susceptible bacteria. The strength of the suspension refers to the prepared liquid. The prepared liquid contains 250 mg of amoxicillin per 5 mL of reconstituted suspension. The prescriber considers a history of penicillin allergy and local patterns of bacterial resistance when selecting treatment. The dry powder forms a suspension when prepared with the volume of water specified on the bottle. The bottle formats include 1 × 30 mL, 1 × 60 mL and 1 × 100 mL. A calibrated oral measure helps deliver the prescribed volume accurately. Importers and distributors can request a quotation from Zeovus Health.",
+    "availableVariants": "250 mg per 5 mL (1 × 30 mL, 1 × 60 mL and 1 × 100 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate",
+    "strengthAndDosageForm": "250 mg per 5 mL powder for oral suspension",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 30 mL, 1 × 60 mL and 1 × 100 mL bottles",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP",
+    "primaryPackaging": "Sealed bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a measuring device and patient information leaflet.",
+    "specialHandling": "Shake after reconstitution and before measuring. Follow the in-use period on the label.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Powders"
+  }
+}

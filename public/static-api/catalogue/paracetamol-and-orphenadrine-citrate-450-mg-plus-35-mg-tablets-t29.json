@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T29",
+    "name": "Paracetamol and Orphenadrine Citrate 450 mg + 35 mg Tablets",
+    "slug": "paracetamol-and-orphenadrine-citrate-450-mg-plus-35-mg-tablets-t29",
+    "genericNameAndForm": "Paracetamol and orphenadrine citrate tablets.",
+    "strengthAndComposition": "Paracetamol 450 mg and orphenadrine citrate 35 mg per tablet.",
+    "therapeuticCategory": "Analgesic and muscle relaxant",
+    "description": "Paracetamol relieves pain, while orphenadrine is a centrally acting muscle relaxant with anticholinergic properties. The combination is used for painful musculoskeletal conditions associated with muscle spasm. Drowsiness and dry mouth may occur during treatment. Each tablet contains paracetamol 450 mg and orphenadrine citrate 35 mg. The muscle relaxant component has anticholinergic effects that may be relevant in people with glaucoma or difficulties passing urine. The tablet provides a measured oral unit without the need to prepare a liquid. The 1 × 10 blister format keeps each tablet sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "450 mg + 35 mg (1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Paracetamol and orphenadrine citrate",
+    "strengthAndDosageForm": "450 mg + 35 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 blister pack",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, Ph. Eur., JP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

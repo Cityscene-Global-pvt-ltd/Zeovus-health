@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T27",
+    "name": "Ciprofloxacin 500 mg Tablets",
+    "slug": "ciprofloxacin-500-mg-tablets-t27",
+    "genericNameAndForm": "Ciprofloxacin tablets.",
+    "strengthAndComposition": "250 mg, 500 mg or 750 mg of ciprofloxacin per tablet.",
+    "therapeuticCategory": "Fluoroquinolone antibiotic",
+    "description": "Ciprofloxacin inhibits enzymes that bacteria need to copy and repair DNA. It is used for selected susceptible infections, including some complicated urinary tract infections. Prescribers weigh the benefits against the risk of serious and potentially persistent adverse effects. The tablets are available in strengths of 250 mg, 500 mg and 750 mg. A history of allergy to related antibiotics is an important consideration before the prescriber selects a treatment. The tablet provides a measured oral unit without the need to prepare a liquid. Blister pack options include 1 × 10 and 2 × 10. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health welcomes enquiries for branded and generic supply. Please include the required quantity and destination.",
+    "availableVariants": "250 mg, 500 mg or 750 mg (1 × 10 and 2 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ciprofloxacin",
+    "strengthAndDosageForm": "250 mg, 500 mg or 750 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 2 × 10 blister packs",
+    "shelfLife": "48 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

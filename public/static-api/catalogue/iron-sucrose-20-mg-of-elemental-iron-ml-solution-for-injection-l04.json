@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L04",
+    "name": "Iron Sucrose 20 mg of elemental iron/mL Solution for Injection",
+    "slug": "iron-sucrose-20-mg-of-elemental-iron-ml-solution-for-injection-l04",
+    "genericNameAndForm": "Iron sucrose solution for injection.",
+    "strengthAndComposition": "Iron sucrose equivalent to 20 mg of elemental iron per mL.",
+    "therapeuticCategory": "Intravenous iron replacement",
+    "description": "Iron sucrose replenishes iron in patients with iron deficiency when oral replacement is unsuitable or insufficient. Iron is present in a complex with sucrose and becomes available for haemoglobin production. Clinical supervision allows prompt management of hypersensitivity reactions. Each millilitre of solution provides 20 mg of elemental iron. A 5 mL container provides 100 mg of elemental iron, expressed independently of the total mass of the iron sucrose complex. The injectable presentation is supplied in a sealed container. The 1 × 5 mL presentation comes in a labelled outer carton. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Specify the destination and quantity required.",
+    "availableVariants": "20 mg of elemental iron/mL (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Iron sucrose",
+    "strengthAndDosageForm": "20 mg of elemental iron/mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 5 mL vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C. Do not freeze.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Haematology"
+    ],
+    "therapeuticAreaSlugs": [
+      "haematology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

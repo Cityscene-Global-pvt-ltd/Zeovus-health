@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T33",
+    "name": "Deflazacort 6 mg Tablets",
+    "slug": "deflazacort-6-mg-tablets-t33",
+    "genericNameAndForm": "Deflazacort tablets.",
+    "strengthAndComposition": "6 mg or 30 mg of deflazacort per tablet.",
+    "therapeuticCategory": "Systemic corticosteroid",
+    "description": "Deflazacort reduces inflammation and modifies immune responses through glucocorticoid receptor activity. It is used in selected inflammatory and immune-mediated disorders. Long-term treatment requires clinical oversight because corticosteroids can affect bone health, metabolism and adrenal function. The tablets are available in strengths of 6 mg and 30 mg. The duration of treatment and any previous exposure to corticosteroids influence how the prescribing clinician manages changes in therapy. The oral tablet format allows each unit to be dispensed separately. Blister pack options include 1 × 10 and 3 × 10. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "6 mg or 30 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Deflazacort",
+    "strengthAndDosageForm": "6 mg or 30 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Pain and inflammation",
+      "Immunology and transplantation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation",
+      "immunology-and-transplantation"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

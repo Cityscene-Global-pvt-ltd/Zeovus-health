@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T36",
+    "name": "Ofloxacin and Ornidazole 200 mg + 500 mg Tablets",
+    "slug": "ofloxacin-and-ornidazole-200-mg-plus-500-mg-tablets-t36",
+    "genericNameAndForm": "Ofloxacin and ornidazole tablets.",
+    "strengthAndComposition": "Ofloxacin 200 mg and ornidazole 500 mg per tablet.",
+    "therapeuticCategory": "Antibacterial and antiprotozoal combination",
+    "description": "Ofloxacin is a fluoroquinolone antibacterial agent. Ornidazole acts against certain anaerobic bacteria and protozoa. Use of this combination depends on the organisms involved and whether both agents are clinically justified under local prescribing guidance. Each tablet contains ofloxacin 200 mg and ornidazole 500 mg. The strength printed on the blister identifies the amount in each tablet, independently of the number of tablets supplied. The tablet is supplied ready for oral administration in the strength shown on the pack. The 1 × 10 blister format keeps each tablet sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Importers and distributors can request a quotation from Zeovus Health. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "200 mg + 500 mg (1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ofloxacin and ornidazole",
+    "strengthAndDosageForm": "200 mg + 500 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 blister pack",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

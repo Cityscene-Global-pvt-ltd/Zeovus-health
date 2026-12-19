@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T41",
+    "name": "Pantoprazole and Domperidone 40 mg + 10 mg Tablets",
+    "slug": "pantoprazole-and-domperidone-40-mg-plus-10-mg-tablets-t41",
+    "genericNameAndForm": "Pantoprazole and domperidone tablets.",
+    "strengthAndComposition": "Pantoprazole 40 mg and domperidone 10 mg per tablet.",
+    "therapeuticCategory": "Acid suppressant and prokinetic",
+    "description": "Pantoprazole reduces gastric acid production, while domperidone acts on dopamine receptors involved in nausea and gastrointestinal motility. The combination is intended for selected patients where both components are appropriate. Cardiac risk and interactions influence domperidone prescribing. Each tablet contains pantoprazole 40 mg and domperidone 10 mg. The amounts of both ingredients are stated separately, which helps distinguish this tablet from products containing sustained-release domperidone. The tablet provides a measured oral unit without the need to prepare a liquid. The 10 × 10 blister format keeps each tablet sealed until use. The outer carton displays the strength and the number of units supplied. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "40 mg + 10 mg (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Pantoprazole sodium sesquihydrate and domperidone",
+    "strengthAndDosageForm": "40 mg + 10 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging to protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Aluminium–aluminium blister packs.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Gastroenterology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

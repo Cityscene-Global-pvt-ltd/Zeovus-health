@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T30",
+    "name": "Sirolimus 1 mg Tablets",
+    "slug": "sirolimus-1-mg-tablets-t30",
+    "genericNameAndForm": "Sirolimus tablets.",
+    "strengthAndComposition": "0.5 mg, 1 mg or 2 mg of sirolimus per tablet.",
+    "therapeuticCategory": "Immunosuppressant",
+    "description": "Sirolimus is used in selected kidney transplant recipients to help prevent organ rejection. It inhibits the mTOR pathway, reducing activation and proliferation of immune cells. Blood concentration monitoring and assessment of interacting medicines guide specialist treatment. The tablets are available in strengths of 0.5 mg, 1 mg and 2 mg. Consistent use in relation to food is important because food can affect how much sirolimus enters the bloodstream. The tablet provides a measured oral unit without the need to prepare a liquid. The available blister formats are 1 × 10 and 3 × 10. The printed carton identifies the strength, batch and expiry date. Contact Zeovus Health for branded or generic supply options. Please include the required quantity and destination.",
+    "availableVariants": "0.5 mg, 1 mg or 2 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Sirolimus",
+    "strengthAndDosageForm": "0.5 mg, 1 mg or 2 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Immunology and transplantation",
+      "Nephrology"
+    ],
+    "therapeuticAreaSlugs": [
+      "immunology-and-transplantation",
+      "nephrology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

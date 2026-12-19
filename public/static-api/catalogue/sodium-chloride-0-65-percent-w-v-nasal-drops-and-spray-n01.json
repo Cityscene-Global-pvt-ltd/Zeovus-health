@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "N01",
+    "name": "Sodium Chloride 0.65% w/v Nasal Drops and Spray",
+    "slug": "sodium-chloride-0-65-percent-w-v-nasal-drops-and-spray-n01",
+    "genericNameAndForm": "Sodium chloride nasal drops and spray.",
+    "strengthAndComposition": "Sodium chloride 0.65% w/v.",
+    "therapeuticCategory": "Saline nasal preparation",
+    "description": "Saline helps moisten the nasal passages and loosen dried secretions. The solution acts locally through hydration and rinsing. The smaller presentation uses a squeeze bottle, while the larger bottle includes a pump to deliver the saline as a spray. The solution contains sodium chloride at a concentration of 0.65% w/v. The squeeze bottle allows local application of saline drops, while the larger pump bottle distributes the liquid as a spray. The preparation acts through the nasal route and is supplied in a bottle with a dedicated applicator. Available bottle sizes include 1 × 20 mL and 1 × 50 mL. The protective cap helps keep the applicator clean between uses. Importers and distributors can request a quotation from Zeovus Health.",
+    "availableVariants": "0.65% nasal drops (1 × 20 mL) and nasal spray (1 × 50 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Sodium chloride",
+    "strengthAndDosageForm": "0.65% w/v nasal drops and spray",
+    "routeOfAdministration": "Intranasal",
+    "packSizes": "1 × 20 mL and 1 × 50 mL bottles",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Squeeze bottle or HDPE bottle with a nasal pump.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the applicator clean. Do not share the bottle.",
+    "therapeuticAreas": [
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care"
+    ],
+    "dosageForm": "Nasal drops"
+  }
+}

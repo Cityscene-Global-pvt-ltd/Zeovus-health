@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D19",
+    "name": "Ceftizoxime 500 mg or 1 g Powder for Injection",
+    "slug": "ceftizoxime-500-mg-or-1-g-powder-for-injection-d19",
+    "genericNameAndForm": "Ceftizoxime powder for injection.",
+    "strengthAndComposition": "500 mg or 1 g of ceftizoxime per vial.",
+    "therapeuticCategory": "Third-generation cephalosporin",
+    "description": "Ceftizoxime is a cephalosporin antibacterial agent that interferes with bacterial cell wall formation. It is used for selected infections involving susceptible organisms. The sodium salt provides a soluble form for preparation of the injectable medicine. The vial strengths available for this preparation are 500 mg or 1 g. The site of infection and the susceptibility of the organism help the prescriber determine whether this antibiotic is suitable. The dry presentation is intended for professional preparation before use. The vial has a rubber closure secured by a crimp seal. The concentration of the resulting solution depends on the specified preparation volume. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "500 mg or 1 g (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ceftizoxime sodium",
+    "strengthAndDosageForm": "500 mg or 1 g powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "",
+    "storageConditions": "Keep the vial sealed in its original carton. Protect from moisture.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

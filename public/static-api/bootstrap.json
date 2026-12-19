@@ -6,7 +6,12 @@
       "parent_organization_name": "Zeovus Group",
       "parent_organization_url": "https://www.zeovus.com/businesses",
       "contact_email": "info@zeovushealth.com",
+      "contact_phone": "+91 9721062811",
       "logo_url": "/assets/zeovus-health-logo.png",
+      "home_hero_video_url": "/assets/editorial/zeovus-manufacturing.mp4",
+      "home_hero_video_secondary_url": "/assets/editorial/zeovus-manufacturing.mp4#t=10",
+      "capabilities_hero_video_url": "/assets/editorial/zeovus-manufacturing.mp4",
+      "group_brands_json": "[{\"name\":\"Zeovus Group\",\"url\":\"https://www.zeovus.com/businesses\"},{\"name\":\"Zeovus Life\",\"url\":\"https://www.zeovuslife.com\"},{\"name\":\"Zeovus Food\",\"url\":\"https://www.zeovusfood.com\"},{\"name\":\"Zeovus Herbs\",\"url\":\"https://www.zeovusherbs.com\"},{\"name\":\"Zeovus Vet\",\"url\":\"https://www.zeovusvet.com\"}]",
       "experience_years": "20+",
       "product_count_display": "60+",
       "markets_count_display": "20",
@@ -140,7 +145,7 @@
         "name": "WHO-GMP",
         "fullTitle": "World Health Organization Good Manufacturing Practice",
         "description": "Facility and batch compliance aligned to WHO international pharmaceutical quality guidelines.",
-        "logoUrl": "/assets/authorities/who-gmp.svg",
+        "logoUrl": "/assets/authorities/who-gmp.png",
         "sortOrder": 1,
         "isActive": true
       },
@@ -149,7 +154,7 @@
         "name": "EU-GMP",
         "fullTitle": "European Union Good Manufacturing Practice",
         "description": "Quality management systems supporting regulated market dossier and inspection expectations.",
-        "logoUrl": "/assets/authorities/eu-gmp.svg",
+        "logoUrl": "/assets/authorities/eu-gmp.png",
         "sortOrder": 2,
         "isActive": true
       },
@@ -158,7 +163,7 @@
         "name": "India CDSCO",
         "fullTitle": "Central Drugs Standard Control Organisation",
         "description": "Licensed manufacturing, Certificate of Pharmaceutical Product (CoPP), and export compliance from India.",
-        "logoUrl": "/assets/authorities/india-cdsco.svg",
+        "logoUrl": "/assets/authorities/india-cdsco.png",
         "sortOrder": 3,
         "isActive": true
       },
@@ -167,7 +172,7 @@
         "name": "ISO 9001",
         "fullTitle": "ISO 9001 Quality Management System",
         "description": "Audited quality management processes covering batch documentation, release, and export dispatch.",
-        "logoUrl": "/assets/authorities/iso-9001.svg",
+        "logoUrl": "/assets/authorities/iso-9001.png",
         "sortOrder": 4,
         "isActive": true
       }
@@ -199,7 +204,7 @@
       }
     ],
     "stats": {
-      "activeProductCount": 21
+      "activeProductCount": 252
     },
     "security": {
       "captchaMode": "static-challenge",

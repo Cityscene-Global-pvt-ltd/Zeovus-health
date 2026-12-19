@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L34",
+    "name": "Sodium Valproate 100 mg/mL Solution for Injection",
+    "slug": "sodium-valproate-100-mg-ml-solution-for-injection-l34",
+    "genericNameAndForm": "Sodium valproate solution for injection.",
+    "strengthAndComposition": "Sodium valproate 100 mg/mL.",
+    "therapeuticCategory": "Antiseizure medicine",
+    "description": "Intravenous sodium valproate provides an alternative for selected patients with epilepsy when oral treatment is temporarily impractical. Valproate has substantial reproductive risks, including birth defects and developmental disorders after pregnancy exposure. Specialist supervision and applicable prevention measures are essential. The solution for injection contains 100 mg/mL of sodium valproate. The 4 mL vial contains a total of 400 mg of sodium valproate for administration in a supervised clinical setting. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 4 mL presentation and prescribing information. The labelled route and concentration guide selection at the point of care. Importers and distributors can request a quotation from Zeovus Health. Specify the destination and quantity required.",
+    "availableVariants": "100 mg/mL (1 × 4 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Sodium valproate",
+    "strengthAndDosageForm": "100 mg/mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 4 mL vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Neurology"
+    ],
+    "therapeuticAreaSlugs": [
+      "neurology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "V05",
+    "name": "Neomycin, Nystatin, Metronidazole and Hydrocortisone Soft Vaginal Capsules",
+    "slug": "neomycin-nystatin-metronidazole-and-hydrocortisone-soft-vaginal-capsules-v05",
+    "genericNameAndForm": "Neomycin, nystatin, metronidazole and hydrocortisone soft vaginal capsules.",
+    "strengthAndComposition": "Each capsule contains neomycin sulphate 100 mg, nystatin 10,000 IU, metronidazole 250 mg and hydrocortisone 5 mg.",
+    "therapeuticCategory": "Vaginal anti-infective with corticosteroid",
+    "description": "Neomycin and metronidazole act against different groups of susceptible organisms. Nystatin targets Candida yeasts, while hydrocortisone reduces inflammation. A clinician assesses the cause of vaginal symptoms before considering a preparation containing several anti-infective agents and a corticosteroid. Each capsule contains neomycin sulphate 100 mg, nystatin 10,000 IU, metronidazole 250 mg and hydrocortisone 5 mg. This preparation releases its contents at the vaginal surface, where the active ingredients act locally. The soft gelatin shell encloses the fill for local release after vaginal insertion. The 10 × 10 blister format keeps each vaginal capsule sealed until use. The patient leaflet explains local use and relevant precautions. Importers and distributors can request a quotation from Zeovus Health. Specify the destination and quantity required.",
+    "availableVariants": "Soft Vaginal Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Neomycin sulphate, nystatin, metronidazole and hydrocortisone",
+    "strengthAndDosageForm": "Soft vaginal capsules containing Neomycin sulphate 100 mg, nystatin 10,000 IU, metronidazole 250 mg and hydrocortisone 5 mg",
+    "routeOfAdministration": "Intravaginal",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "For vaginal use only. Do not swallow.",
+    "therapeuticAreas": [
+      "Women’s health",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "womens-health",
+      "anti-infectives"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

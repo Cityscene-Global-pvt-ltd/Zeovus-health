@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D15",
+    "name": "Methylprednisolone 40 mg, 125 mg, 500 mg or 1 g Powder for Injection",
+    "slug": "methylprednisolone-40-mg-125-mg-500-mg-or-1-g-powder-for-injection-d15",
+    "genericNameAndForm": "Methylprednisolone powder for injection.",
+    "strengthAndComposition": "40 mg, 125 mg, 500 mg or 1 g of methylprednisolone per vial.",
+    "therapeuticCategory": "Systemic corticosteroid",
+    "description": "Methylprednisolone sodium succinate is a water-soluble corticosteroid used for selected severe inflammatory or immune-mediated conditions. It modifies immune activity and inflammatory signalling. The succinate formulation is distinct from the longer-acting acetate suspension used for other purposes. The vial strengths available for this preparation are 40 mg, 125 mg, 500 mg or 1 g. The vial strength and the concentration of the prepared liquid are expressed separately to help clinical teams identify the correct presentation. The powder is reconstituted before administration. A printed carton protects the vial and contains the prescribing information. The prepared solution has a separate period of use after reconstitution. Importers and distributors can request a quotation from Zeovus Health. Please include your preferred presentation and destination market.",
+    "availableVariants": "40 mg, 125 mg, 500 mg or 1 g (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Methylprednisolone sodium succinate",
+    "strengthAndDosageForm": "40 mg, 125 mg, 500 mg or 1 g powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "60 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Pain and inflammation",
+      "Immunology and transplantation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation",
+      "immunology-and-transplantation"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S01",
+    "name": "Calcitriol, Calcium and Zinc Soft Gelatin Capsules",
+    "slug": "calcitriol-calcium-and-zinc-soft-gelatin-capsules-s01",
+    "genericNameAndForm": "Calcitriol, calcium and zinc soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains calcitriol 0.25 mcg, calcium carbonate 500 mg (elemental calcium 200 mg) and zinc 7.5 mg as zinc sulphate monohydrate.",
+    "therapeuticCategory": "Calcium and active vitamin D preparation",
+    "description": "Calcitriol is the active form of vitamin D and promotes intestinal calcium absorption. Calcium carbonate supplies calcium for bone mineralisation. Zinc contributes to normal bone maintenance and cellular processes. Calcium levels require attention during calcitriol treatment. Each capsule contains calcitriol 0.25 mcg, calcium carbonate 500 mg (elemental calcium 200 mg) and zinc 7.5 mg as zinc sulphate monohydrate. The strength of the vitamin D analogue is important when comparing products that differ in their effects on calcium metabolism. The soft gelatin shell encloses a premeasured fill for oral use. The 10 × 10 blister pack protects individual units until opening. The enclosed patient leaflet explains appropriate use and important precautions. Importers and distributors can request a quotation from Zeovus Health.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Calcitriol, calcium carbonate and zinc sulphate monohydrate",
+    "strengthAndDosageForm": "0.25 mcg calcitriol + 200 mg elemental calcium + 7.5 mg zinc soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

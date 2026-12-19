@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O08",
+    "name": "Chloramphenicol 1% Eye Ointment",
+    "slug": "chloramphenicol-1-percent-eye-ointment-o08",
+    "genericNameAndForm": "Chloramphenicol eye ointment.",
+    "strengthAndComposition": "Chloramphenicol 1% w/w.",
+    "therapeuticCategory": "Ophthalmic antibiotic",
+    "description": "Chloramphenicol is used for selected cases of acute bacterial conjunctivitis. It acts at the bacterial ribosome to inhibit protein synthesis. The ointment provides prolonged surface contact, with temporary blurring possible as the base spreads across the eye. Chloramphenicol is supplied as an eye ointment at a strength of 1%. Bacterial eye infections can resemble viral or allergic conditions, so the cause of redness matters when selecting therapy. The tube has a narrow nozzle designed for controlled application to the eye. A printed carton holds the 1 × 4 g tube. The nozzle should remain clear of the eye to reduce the risk of contamination. Contact Zeovus Health for branded or generic supply options. Please include the required quantity and destination.",
+    "availableVariants": "1% w/w (1 × 4 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Chloramphenicol",
+    "strengthAndDosageForm": "1% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 4 g tube",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

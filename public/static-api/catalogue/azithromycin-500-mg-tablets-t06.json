@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T06",
+    "name": "Azithromycin 500 mg Tablets",
+    "slug": "azithromycin-500-mg-tablets-t06",
+    "genericNameAndForm": "Azithromycin tablets.",
+    "strengthAndComposition": "250 mg or 500 mg of azithromycin per tablet.",
+    "therapeuticCategory": "Macrolide antibiotic",
+    "description": "Azithromycin treats susceptible bacterial infections of the respiratory tract, skin and certain other sites. It binds to the bacterial ribosome and interferes with protein production. Local patterns of macrolide resistance influence its place in treatment. The tablets are available in strengths of 250 mg and 500 mg. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The tablet is supplied ready for oral administration in the strength shown on the pack. The blister presentations include 1 × 3 and 1 × 6 packs. The printed carton identifies the strength, batch and expiry date. Contact Zeovus Health for branded or generic supply options. Please include the required quantity and destination.",
+    "availableVariants": "250 mg or 500 mg (1 × 3 and 1 × 6)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Azithromycin dihydrate",
+    "strengthAndDosageForm": "250 mg or 500 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 3 and 1 × 6 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives",
+      "Respiratory care",
+      "Dermatology"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives",
+      "respiratory-care",
+      "dermatology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

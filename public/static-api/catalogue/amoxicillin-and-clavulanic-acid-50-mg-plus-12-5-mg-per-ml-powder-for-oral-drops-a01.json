@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "A01",
+    "name": "Amoxicillin and Clavulanic Acid 50 mg + 12.5 mg per mL Powder for Oral Drops",
+    "slug": "amoxicillin-and-clavulanic-acid-50-mg-plus-12-5-mg-per-ml-powder-for-oral-drops-a01",
+    "genericNameAndForm": "Amoxicillin and clavulanic acid powder for oral drops.",
+    "strengthAndComposition": "50 mg of amoxicillin and 12.5 mg of clavulanic acid per mL of reconstituted suspension.",
+    "therapeuticCategory": "Penicillin and beta-lactamase inhibitor",
+    "description": "Amoxicillin is a penicillin antibiotic. Clavulanic acid blocks some bacterial beta-lactamases that would otherwise inactivate it. Together they treat selected infections caused by susceptible organisms. The two components are present in a ratio of approximately 4 to one by weight. The prepared liquid contains 50 mg of amoxicillin and 12.5 mg of clavulanic acid per mL of reconstituted suspension. The combination is intended for bacterial infections and has no role in treating viral colds or influenza. The finished volume on the bottle refers to the liquid after the powder has been mixed with water. Available bottle sizes include 1 × 10 mL and 1 × 20 mL. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Specify the destination market.",
+    "availableVariants": "50 mg + 12.5 mg per mL (1 × 10 mL and 1 × 20 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate and potassium clavulanate",
+    "strengthAndDosageForm": "50 mg + 12.5 mg per mL powder for oral drops",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 mL and 1 × 20 mL bottles",
+    "shelfLife": "",
+    "storageConditions": "Keep the dry powder tightly closed and protected from moisture.",
+    "pharmacopoeialStandards": "Amoxicillin trihydrate (IP, BP, USP) and potassium clavulanate (IP, BP)",
+    "primaryPackaging": "Sealed bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a measuring device and patient information leaflet.",
+    "specialHandling": "Shake after reconstitution and before measuring. Follow the in-use period on the label.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Powders"
+  }
+}

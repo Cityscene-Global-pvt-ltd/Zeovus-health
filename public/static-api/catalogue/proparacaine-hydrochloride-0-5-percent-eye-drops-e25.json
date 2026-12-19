@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E25",
+    "name": "Proparacaine Hydrochloride 0.5% Eye Drops",
+    "slug": "proparacaine-hydrochloride-0-5-percent-eye-drops-e25",
+    "genericNameAndForm": "Proparacaine hydrochloride eye drops.",
+    "strengthAndComposition": "Proparacaine hydrochloride 0.5% w/v.",
+    "therapeuticCategory": "Ophthalmic local anaesthetic",
+    "description": "Proparacaine produces brief surface anaesthesia for procedures such as measurement of eye pressure or removal of a superficial foreign body. It blocks nerve conduction locally. Repeated unsupervised use can cause serious damage to the cornea. Proparacaine hydrochloride is supplied as eye drops at a strength of 0.5%. Loss of sensation can leave the eye vulnerable to injury until the anaesthetic effect has worn off. The dropper bottle delivers the preparation to the eye without a separate applicator. The 1 × 15 mL dropper bottle comes with a patient information leaflet. The opening date helps users track the permitted period of use. Zeovus Health can quote for branded or generic presentations. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "0.5% w/v (1 × 15 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Proparacaine hydrochloride",
+    "strengthAndDosageForm": "0.5% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 15 mL dropper bottle",
+    "shelfLife": "",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Maintain the cold chain during transport. For professional use only.",
+    "therapeuticAreas": [
+      "Eye care"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

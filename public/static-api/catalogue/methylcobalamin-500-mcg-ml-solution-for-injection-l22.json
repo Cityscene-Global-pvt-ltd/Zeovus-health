@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L22",
+    "name": "Methylcobalamin 500 mcg/mL Solution for Injection",
+    "slug": "methylcobalamin-500-mcg-ml-solution-for-injection-l22",
+    "genericNameAndForm": "Methylcobalamin solution for injection.",
+    "strengthAndComposition": "Methylcobalamin 500 mcg/mL.",
+    "therapeuticCategory": "Vitamin B12 replacement",
+    "description": "Methylcobalamin is an active form of vitamin B12 involved in nerve function and blood cell production. Injectable replacement is an option where a clinician identifies a need for parenteral therapy. The solution is sensitive to light. The solution for injection contains 500 mcg/mL of methylcobalamin. The light-sensitive vitamin remains inside the original outer carton during distribution so that the container is shielded from direct light. The label identifies the intended route of administration. The printed carton contains the 1 × 1 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "500 mcg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Methylcobalamin",
+    "strengthAndDosageForm": "500 mcg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

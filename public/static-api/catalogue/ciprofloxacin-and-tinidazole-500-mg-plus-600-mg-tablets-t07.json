@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T07",
+    "name": "Ciprofloxacin and Tinidazole 500 mg + 600 mg Tablets",
+    "slug": "ciprofloxacin-and-tinidazole-500-mg-plus-600-mg-tablets-t07",
+    "genericNameAndForm": "Ciprofloxacin and tinidazole tablets.",
+    "strengthAndComposition": "Ciprofloxacin 500 mg and tinidazole 600 mg per tablet.",
+    "therapeuticCategory": "Antibacterial and antiprotozoal combination",
+    "description": "Ciprofloxacin acts against susceptible bacteria by interfering with DNA replication. Tinidazole acts against certain anaerobic bacteria and protozoa. A clinician selects this combination only where the infection warrants both components and local treatment guidance supports their use. Each tablet contains ciprofloxacin 500 mg and tinidazole 600 mg. The fluoroquinolone component warrants particular caution in patients with a history of serious adverse effects from this antibiotic class. The tablet provides a measured oral unit without the need to prepare a liquid. The 1 × 10 blister pack protects individual units until opening. The outer carton displays the strength and the number of units supplied. Zeovus Health welcomes enquiries for branded and generic supply. Please include your preferred presentation and destination market.",
+    "availableVariants": "500 mg + 600 mg (1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ciprofloxacin hydrochloride and tinidazole",
+    "strengthAndDosageForm": "500 mg + 600 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 blister pack",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O12",
+    "name": "Aciclovir 3% Eye Ointment",
+    "slug": "aciclovir-3-percent-eye-ointment-o12",
+    "genericNameAndForm": "Aciclovir eye ointment.",
+    "strengthAndComposition": "Aciclovir 3% w/w.",
+    "therapeuticCategory": "Ophthalmic antiviral",
+    "description": "Aciclovir is used for herpes simplex keratitis, a viral infection involving the cornea. After activation in infected cells, it interferes with viral DNA synthesis. Ophthalmic assessment is essential because corneal infections can threaten vision. Aciclovir is supplied as an eye ointment at a strength of 3%. The semisolid preparation remains in contact with the surface of the eye for longer than a typical aqueous drop. A narrow applicator tip allows the ointment to be dispensed from the tube directly onto the intended area. The 1 × 4.5 g tube comes with a patient information leaflet. The cap protects the applicator tip between uses. Zeovus Health can quote for branded or generic presentations. Please include your preferred presentation and destination market.",
+    "availableVariants": "3% w/w (1 × 4.5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Aciclovir",
+    "strengthAndDosageForm": "3% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 4.5 g tube",
+    "shelfLife": "60 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "V02",
+    "name": "Clindamycin and Clotrimazole 100 mg + 200 mg Soft Vaginal Capsules",
+    "slug": "clindamycin-and-clotrimazole-100-mg-plus-200-mg-soft-vaginal-capsules-v02",
+    "genericNameAndForm": "Clindamycin and clotrimazole soft vaginal capsules.",
+    "strengthAndComposition": "Clindamycin 100 mg and clotrimazole 200 mg per capsule.",
+    "therapeuticCategory": "Vaginal antibacterial and antifungal",
+    "description": "Clindamycin inhibits protein synthesis in susceptible bacteria, while clotrimazole interferes with the fungal cell membrane. The combination is intended for local use when a clinician identifies a vaginal infection involving organisms susceptible to both components. Each vaginal capsule contains clindamycin 100 mg and clotrimazole 200 mg. A vaginal product containing both medicines differs from clotrimazole alone, which targets a fungal cause of symptoms. The vaginal route places the ingredients in direct contact with the affected area. Each vaginal capsule is sealed separately in a 10 × 1 × 10 blister pack. The sealed blister protects each capsule until it is needed. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "100 mg + 200 mg (10 × 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Clindamycin phosphate and clotrimazole",
+    "strengthAndDosageForm": "100 mg + 200 mg soft vaginal capsules",
+    "routeOfAdministration": "Intravaginal",
+    "packSizes": "10 × 1 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed vaginal capsule blister packs.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "For vaginal use only. Do not swallow.",
+    "therapeuticAreas": [
+      "Women’s health",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "womens-health",
+      "anti-infectives"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

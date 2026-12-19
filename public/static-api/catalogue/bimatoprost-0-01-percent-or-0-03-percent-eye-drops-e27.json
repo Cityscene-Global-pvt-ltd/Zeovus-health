@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E27",
+    "name": "Bimatoprost 0.01% or 0.03% Eye Drops",
+    "slug": "bimatoprost-0-01-percent-or-0-03-percent-eye-drops-e27",
+    "genericNameAndForm": "Bimatoprost eye drops.",
+    "strengthAndComposition": "Bimatoprost 0.01% w/v or 0.03% w/v.",
+    "therapeuticCategory": "Ocular hypotensive",
+    "description": "Bimatoprost lowers raised intraocular pressure in open-angle glaucoma and ocular hypertension. It increases the drainage of fluid from the eye. Changes in eyelash growth and pigmentation of the iris or surrounding skin may occur during treatment. The available strengths are 0.01% or 0.03%. Pressure can remain elevated without obvious symptoms, making regular eye examinations important for assessing the response to treatment. The ophthalmic bottle has a narrow tip that allows the preparation to be dispensed in drops. The 1 × 3 mL dropper bottle comes with a patient information leaflet. Keeping the tip clear of the eye helps prevent contamination. Importers and distributors can request a quotation from Zeovus Health. Include your destination country, pack preference and estimated order quantity.",
+    "availableVariants": "0.01% w/v or 0.03% w/v (1 × 3 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Bimatoprost",
+    "strengthAndDosageForm": "0.01% w/v or 0.03% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 3 mL dropper bottle",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

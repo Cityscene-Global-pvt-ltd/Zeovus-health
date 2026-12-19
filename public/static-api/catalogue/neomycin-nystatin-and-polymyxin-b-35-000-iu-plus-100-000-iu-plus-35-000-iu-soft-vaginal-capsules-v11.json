@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "V11",
+    "name": "Neomycin, Nystatin and Polymyxin B 35,000 IU + 100,000 IU + 35,000 IU Soft Vaginal Capsules",
+    "slug": "neomycin-nystatin-and-polymyxin-b-35-000-iu-plus-100-000-iu-plus-35-000-iu-soft-vaginal-capsules-v11",
+    "genericNameAndForm": "Neomycin, nystatin and polymyxin B soft vaginal capsules.",
+    "strengthAndComposition": "Neomycin 35,000 IU, nystatin 100,000 IU and polymyxin B 35,000 IU per capsule.",
+    "therapeuticCategory": "Vaginal antibacterial and antifungal",
+    "description": "Neomycin and polymyxin B act on susceptible bacteria through different mechanisms. Nystatin binds to sterols in fungal membranes and acts against Candida yeasts. The combination is used locally for selected vaginal infections involving susceptible organisms. Each vaginal capsule contains neomycin 35,000 IU, nystatin 100,000 IU and polymyxin B 35,000 IU. This preparation releases its contents at the vaginal surface, where the active ingredients act locally. The vaginal route places the ingredients in direct contact with the affected area. The available blister formats are 1 × 6, 2 × 6 and 10 × 10. The sealed blister protects each capsule until it is needed. Zeovus Health can quote for branded or generic presentations. Please include your preferred presentation and destination market.",
+    "availableVariants": "35,000 IU + 100,000 IU + 35,000 IU (1 × 6, 2 × 6 and 10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Neomycin, nystatin and polymyxin B",
+    "strengthAndDosageForm": "35,000 IU + 100,000 IU + 35,000 IU soft vaginal capsules",
+    "routeOfAdministration": "Intravaginal",
+    "packSizes": "1 × 6, 2 × 6 and 10 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "PVC/PVdC–aluminium blister packs.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "For vaginal use only. Do not swallow.",
+    "therapeuticAreas": [
+      "Women’s health",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "womens-health",
+      "anti-infectives"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

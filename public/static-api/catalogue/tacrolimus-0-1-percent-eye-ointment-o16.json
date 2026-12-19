@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O16",
+    "name": "Tacrolimus 0.1% Eye Ointment",
+    "slug": "tacrolimus-0-1-percent-eye-ointment-o16",
+    "genericNameAndForm": "Tacrolimus eye ointment.",
+    "strengthAndComposition": "Tacrolimus 0.1% w/w.",
+    "therapeuticCategory": "Ophthalmic immunomodulator",
+    "description": "Tacrolimus modifies T-cell activity through inhibition of calcineurin. Specialist ophthalmic use includes selected inflammatory ocular surface conditions that require additional control. The ointment is formulated specifically for the eye and has different requirements from a skin preparation. Tacrolimus is supplied as an eye ointment at a strength of 0.1%. The weight shown on the tube refers to the whole preparation, including the base in which the active ingredient is dispersed. A narrow applicator tip allows the ointment to be dispensed from the tube directly onto the intended area. The 1 × 5 g tube comes with a patient information leaflet. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "0.1% w/w (1 × 5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Tacrolimus",
+    "strengthAndDosageForm": "0.1% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 g tube",
+    "shelfLife": "",
+    "storageConditions": "Keep the tube tightly capped in its original carton.",
+    "pharmacopoeialStandards": "IP, USP, Ph. Eur., JP",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

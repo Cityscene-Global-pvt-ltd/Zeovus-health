@@ -34,7 +34,22 @@ async function main() {
     { key: 'parent_organization_name', value: 'Zeovus Group', group: 'organization' },
     { key: 'parent_organization_url', value: 'https://www.zeovus.com/businesses', group: 'organization' },
     { key: 'contact_email', value: 'info@zeovushealth.com', group: 'general' },
+    { key: 'contact_phone', value: '+91 9721062811', group: 'general' },
     { key: 'logo_url', value: '/assets/zeovus-health-logo.png', group: 'general' },
+    { key: 'home_hero_video_url', value: '/assets/editorial/zeovus-manufacturing.mp4', group: 'media' },
+    { key: 'home_hero_video_secondary_url', value: '/assets/editorial/zeovus-manufacturing.mp4#t=10', group: 'media' },
+    { key: 'capabilities_hero_video_url', value: '/assets/editorial/zeovus-manufacturing.mp4', group: 'media' },
+    {
+      key: 'group_brands_json',
+      value: JSON.stringify([
+        { name: 'Zeovus Group', url: 'https://www.zeovus.com/businesses' },
+        { name: 'Zeovus Life', url: 'https://www.zeovuslife.com' },
+        { name: 'Zeovus Food', url: 'https://www.zeovusfood.com' },
+        { name: 'Zeovus Herbs', url: 'https://www.zeovusherbs.com' },
+        { name: 'Zeovus Vet', url: 'https://www.zeovusvet.com' },
+      ]),
+      group: 'organization',
+    },
     { key: 'experience_years', value: '20+', group: 'general' },
     { key: 'product_count_display', value: '60+', group: 'general' },
     { key: 'markets_count_display', value: '20', group: 'general' },
@@ -54,34 +69,34 @@ async function main() {
     });
   }
 
-  // 3. Quality Authorities (4 retained authorities + bespoke logoUrl assets)
+  // 3. Quality Authorities (4 retained authorities + official logoUrl PNG assets)
   const authorities = [
     {
       name: 'WHO-GMP',
       fullTitle: 'World Health Organization Good Manufacturing Practice',
       description: 'Facility and batch compliance aligned to WHO international pharmaceutical quality guidelines.',
-      logoUrl: '/assets/authorities/who-gmp.svg',
+      logoUrl: '/assets/authorities/who-gmp.png',
       sortOrder: 1,
     },
     {
       name: 'EU-GMP',
       fullTitle: 'European Union Good Manufacturing Practice',
       description: 'Quality management systems supporting regulated market dossier and inspection expectations.',
-      logoUrl: '/assets/authorities/eu-gmp.svg',
+      logoUrl: '/assets/authorities/eu-gmp.png',
       sortOrder: 2,
     },
     {
       name: 'India CDSCO',
       fullTitle: 'Central Drugs Standard Control Organisation',
       description: 'Licensed manufacturing, Certificate of Pharmaceutical Product (CoPP), and export compliance from India.',
-      logoUrl: '/assets/authorities/india-cdsco.svg',
+      logoUrl: '/assets/authorities/india-cdsco.png',
       sortOrder: 3,
     },
     {
       name: 'ISO 9001',
       fullTitle: 'ISO 9001 Quality Management System',
       description: 'Audited quality management processes covering batch documentation, release, and export dispatch.',
-      logoUrl: '/assets/authorities/iso-9001.svg',
+      logoUrl: '/assets/authorities/iso-9001.png',
       sortOrder: 4,
     },
   ];

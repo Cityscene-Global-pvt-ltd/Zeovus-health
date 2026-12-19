@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S34",
+    "name": "Calcium, Calcitriol and Vitamin K2 Soft Gelatin Capsules",
+    "slug": "calcium-calcitriol-and-vitamin-k2-soft-gelatin-capsules-s34",
+    "genericNameAndForm": "Calcium, calcitriol and vitamin K2 soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains calcium carbonate 625 mg (elemental calcium 250 mg), calcitriol 0.25 mcg and vitamin K2 as MK-7 45 mcg.",
+    "therapeuticCategory": "Calcium and active vitamin D preparation",
+    "description": "Calcitriol helps the intestine absorb calcium, while calcium carbonate provides the elemental mineral. Menaquinone-7 is a form of vitamin K2 involved in activating vitamin K-dependent proteins. Vitamin K intake is particularly relevant for patients taking vitamin K antagonists. Each capsule contains calcium carbonate 625 mg (elemental calcium 250 mg), calcitriol 0.25 mcg and vitamin K2 as MK-7 45 mcg. The 625 mg calcium carbonate component contributes 250 mg of elemental calcium, the quantity used to assess total calcium intake. The soft gelatin shell encloses a premeasured fill for oral use. The 10 × 10 blister format keeps each capsule sealed until use. Contact Zeovus Health for branded or generic supply options. Please specify the destination market and expected order volume.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Calcium carbonate, calcitriol and menaquinone-7",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Calcium carbonate 625 mg (elemental calcium 250 mg), calcitriol 0.25 mcg and vitamin K2 as MK-7 45 mcg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP, USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

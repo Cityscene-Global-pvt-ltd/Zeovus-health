@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T26",
+    "name": "Dihydroartemisinin and Piperaquine 40 mg + 320 mg Tablets",
+    "slug": "dihydroartemisinin-and-piperaquine-40-mg-plus-320-mg-tablets-t26",
+    "genericNameAndForm": "Dihydroartemisinin and piperaquine tablets.",
+    "strengthAndComposition": "Dihydroartemisinin 40 mg and piperaquine 320 mg per tablet.",
+    "therapeuticCategory": "Combination antimalarial",
+    "description": "Dihydroartemisinin acts rapidly against blood stages of the malaria parasite. Piperaquine has a longer duration of action. The combination treats uncomplicated falciparum malaria in appropriate settings, with cardiac risk and local resistance patterns influencing selection. Each tablet pairs 40 mg of dihydroartemisinin with 320 mg of piperaquine phosphate. Assessment of malaria includes identification of the parasite species and evaluation of the patient for signs of severe illness. The tablet provides a measured oral unit without the need to prepare a liquid. The 1 × 9 blister format keeps each tablet sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health welcomes enquiries for branded and generic supply. Please include your preferred presentation and destination market.",
+    "availableVariants": "40 mg + 320 mg (1 × 9)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Dihydroartemisinin and piperaquine phosphate",
+    "strengthAndDosageForm": "40 mg + 320 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 9 blister pack",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "H01",
+    "name": "Clindamycin 150 mg Hard Capsules",
+    "slug": "clindamycin-150-mg-hard-capsules-h01",
+    "genericNameAndForm": "Clindamycin hard capsules.",
+    "strengthAndComposition": "150 mg or 300 mg of clindamycin per capsule.",
+    "therapeuticCategory": "Lincosamide antibiotic",
+    "description": "Clindamycin treats infections caused by susceptible Gram-positive and anaerobic bacteria. It binds to the bacterial ribosome and inhibits protein production. The potential for severe antibiotic-associated diarrhoea is an important consideration when selecting this medicine. Each capsule contains 150 mg or 300 mg of clindamycin. The site of infection and the susceptibility of the organism help the prescriber determine whether this antibiotic is suitable. The oral capsule provides a measured quantity without the need to prepare a liquid. The available blister formats are 1 × 10 and 2 × 8. The outer carton displays the strength and the number of units supplied. Contact Zeovus Health for branded or generic supply options. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "150 mg or 300 mg (1 × 10 and 2 × 8)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Clindamycin hydrochloride",
+    "strengthAndDosageForm": "150 mg or 300 mg hard capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 2 × 8 blister packs",
+    "shelfLife": "27 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid opening or altering capsules unless directed in the patient leaflet.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

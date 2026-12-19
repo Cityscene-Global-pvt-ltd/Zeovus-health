@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O07",
+    "name": "Gentamicin 0.3% Eye Ointment",
+    "slug": "gentamicin-0-3-percent-eye-ointment-o07",
+    "genericNameAndForm": "Gentamicin eye ointment.",
+    "strengthAndComposition": "Gentamicin 0.3% w/w.",
+    "therapeuticCategory": "Ophthalmic aminoglycoside",
+    "description": "Gentamicin is an aminoglycoside active against susceptible bacteria responsible for some infections of the eye and eyelids. It interferes with bacterial protein synthesis. An ointment provides a semisolid preparation that remains in contact with the treated surface. Gentamicin is supplied as an eye ointment at a strength of 0.3%. Bacterial eye infections can resemble viral or allergic conditions, so the cause of redness matters when selecting therapy. A narrow applicator tip allows the ointment to be dispensed from the tube directly onto the intended area. Available tube sizes include 1 × 3.5 g and 1 × 5 g. The cap protects the applicator tip between uses. Zeovus Health can quote for branded or generic presentations. Please include the quantity required.",
+    "availableVariants": "0.3% w/w (1 × 3.5 g and 1 × 5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Gentamicin sulphate",
+    "strengthAndDosageForm": "0.3% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 3.5 g and 1 × 5 g tubes",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

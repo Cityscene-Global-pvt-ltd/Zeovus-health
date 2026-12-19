@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L36",
+    "name": "Tobramycin 40 mg/mL Solution for Injection",
+    "slug": "tobramycin-40-mg-ml-solution-for-injection-l36",
+    "genericNameAndForm": "Tobramycin solution for injection.",
+    "strengthAndComposition": "Tobramycin 40 mg/mL.",
+    "therapeuticCategory": "Aminoglycoside antibiotic",
+    "description": "Tobramycin interferes with bacterial protein synthesis. Injectable tobramycin treats selected serious infections caused by susceptible organisms, particularly Gram-negative bacteria. Clinical teams monitor kidney function, hearing and drug concentrations as appropriate to help limit toxicity. The solution for injection contains 40 mg/mL of tobramycin. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 2 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "40 mg/mL (1 × 2 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Tobramycin sulphate",
+    "strengthAndDosageForm": "40 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 2 mL vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

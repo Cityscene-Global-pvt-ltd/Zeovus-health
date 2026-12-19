@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D14",
+    "name": "Meropenem 500 mg or 1 g Powder for Injection",
+    "slug": "meropenem-500-mg-or-1-g-powder-for-injection-d14",
+    "genericNameAndForm": "Meropenem powder for injection.",
+    "strengthAndComposition": "500 mg or 1 g of meropenem per vial.",
+    "therapeuticCategory": "Carbapenem antibiotic",
+    "description": "Meropenem is used for selected serious bacterial infections, including complicated abdominal infections and bacterial meningitis. It interferes with cell wall formation in susceptible bacteria. Microbiological assessment helps determine when carbapenem treatment is necessary and when a narrower option is appropriate. The vial strengths available for this preparation are 500 mg or 1 g. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The dry presentation is intended for professional preparation before use. A printed carton protects the vial and contains the prescribing information. The strength refers to the entire vial before any diluent is added. Contact Zeovus Health for branded or generic supply options. Include your preferred pack size.",
+    "availableVariants": "500 mg or 1 g (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Meropenem",
+    "strengthAndDosageForm": "500 mg or 1 g powder for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "48 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

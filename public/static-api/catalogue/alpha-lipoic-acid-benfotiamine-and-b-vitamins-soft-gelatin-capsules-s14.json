@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S14",
+    "name": "Alpha-Lipoic Acid, Benfotiamine and B Vitamins Soft Gelatin Capsules",
+    "slug": "alpha-lipoic-acid-benfotiamine-and-b-vitamins-soft-gelatin-capsules-s14",
+    "genericNameAndForm": "Alpha-lipoic acid, benfotiamine and B vitamins soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains alpha-lipoic acid 100 mg, vitamin B6 3 mg, methylcobalamin 1500 mcg, folic acid 1.5 mg and benfotiamine 100 mg.",
+    "therapeuticCategory": "B vitamin and antioxidant combination",
+    "description": "Benfotiamine is a derivative of thiamine, also known as vitamin B1. The formulation pairs it with alpha-lipoic acid, folate and vitamins B6 and B12. These B vitamins participate in energy metabolism and normal nervous system function. Each capsule contains alpha-lipoic acid 100 mg, vitamin B6 3 mg, methylcobalamin 1500 mcg, folic acid 1.5 mg and benfotiamine 100 mg. The declared amount for each nutrient helps healthcare professionals compare the formulation with other sources in an individual’s diet. The 10 × 10 blister pack protects individual units until opening. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Include your destination country, pack preference and estimated order quantity.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Alpha-lipoic acid, vitamin B6, methylcobalamin, folic acid and benfotiamine",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Alpha-lipoic acid 100 mg, vitamin B6 3 mg, methylcobalamin 1500 mcg, folic acid 1.5 mg and benfotiamine 100 mg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "P03",
+    "name": "Salmeterol and Fluticasone Propionate 50 mcg + 250 mcg Dry Powder Inhalation Capsules",
+    "slug": "salmeterol-and-fluticasone-propionate-50-mcg-plus-250-mcg-dry-powder-inhalation-capsules-p03",
+    "genericNameAndForm": "Salmeterol and fluticasone propionate dry powder inhalation capsules.",
+    "strengthAndComposition": "Salmeterol and fluticasone propionate 50 mcg + 250 mcg per inhalation capsule.",
+    "therapeuticCategory": "Long-acting bronchodilator and inhaled corticosteroid",
+    "description": "Salmeterol provides sustained relaxation of airway smooth muscle. Fluticasone propionate reduces inflammation in the airways. The combination is intended for regular maintenance treatment in selected patients with obstructive airway disease and does not provide emergency relief of sudden symptoms. Each capsule provides 50 mcg + 250 mcg for use with a compatible dry powder inhaler. The corticosteroid and bronchodilator occupy the same capsule, so a single inhalation device delivers both components of the prescribed combination. The capsule belongs in the inhaler and must never be swallowed. The 1 × 30 pack contains inhalation capsules in a tightly closed HDPE bottle. A tight closure helps protect the powder from atmospheric moisture. Importers and distributors can request a quotation from Zeovus Health.",
+    "availableVariants": "50 mcg + 250 mcg (1 × 30)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Salmeterol xinafoate and fluticasone propionate",
+    "strengthAndDosageForm": "50 mcg + 250 mcg dry powder inhalation capsules",
+    "routeOfAdministration": "Oral inhalation",
+    "packSizes": "1 × 30 inhalation capsules per bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed and protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "HDPE bottle with a tightly fitting closure.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Use only with the compatible inhaler. Never swallow the capsules.",
+    "therapeuticAreas": [
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

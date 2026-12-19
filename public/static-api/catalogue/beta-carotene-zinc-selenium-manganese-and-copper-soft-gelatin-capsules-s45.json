@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S45",
+    "name": "Beta-Carotene, Zinc, Selenium, Manganese and Copper Soft Gelatin Capsules",
+    "slug": "beta-carotene-zinc-selenium-manganese-and-copper-soft-gelatin-capsules-s45",
+    "genericNameAndForm": "Beta-carotene, zinc, selenium, manganese and copper soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains beta-carotene preparation (30%) 30 mg, zinc sulphate 27.5 mg, selenium 200 mcg, manganese sulphate 2 mg and copper 1 mg.",
+    "therapeuticCategory": "Carotenoid and mineral supplement",
+    "description": "Beta-carotene is a carotenoid that the body can convert to vitamin A. The formulation also includes zinc, selenium, manganese and copper. These trace elements participate in a variety of enzymes involved in cellular metabolism and antioxidant protection. Each capsule contains beta-carotene preparation (30%) 30 mg, zinc sulphate 27.5 mg, selenium 200 mcg, manganese sulphate 2 mg and copper 1 mg. When several supplements are used together, the amount of each nutrient from all sources contributes to the total intake. The soft gelatin shell holds a measured quantity of the preparation. The 10 × 10 blister pack protects individual units until opening. The printed carton identifies the strength, batch and expiry date. Zeovus Health accepts enquiries from pharmaceutical importers and distributors.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Beta-carotene, zinc sulphate, selenium dioxide, manganese sulphate and copper sulphate pentahydrate",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Beta-carotene preparation (30%) 30 mg, zinc sulphate 27.5 mg, selenium 200 mcg as selenium dioxide, manganese sulphate 2 mg and copper 1 mg as copper sulphate pentahydrate",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

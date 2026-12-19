@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L28",
+    "name": "Octreotide 50 mcg/mL, 100 mcg/mL or 500 mcg/mL Solution for Injection",
+    "slug": "octreotide-50-mcg-ml-100-mcg-ml-or-500-mcg-ml-solution-for-injection-l28",
+    "genericNameAndForm": "Octreotide solution for injection.",
+    "strengthAndComposition": "Octreotide 50 mcg/mL, 100 mcg/mL or 500 mcg/mL.",
+    "therapeuticCategory": "Somatostatin analogue",
+    "description": "Octreotide reduces the release of growth hormone and selected gastrointestinal hormones. The immediate-release injection is used in acromegaly and for symptoms associated with certain functional neuroendocrine tumours. Its formulation and duration differ from long-acting depot products. The available strengths are 50 mcg/mL, 100 mcg/mL or 500 mcg/mL. Refrigerated transport and temperature monitoring help maintain the labelled conditions from dispatch through receipt at the hospital pharmacy. The label identifies the intended route of administration. The printed carton contains the 1 × 1 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "50 mcg/mL, 100 mcg/mL or 500 mcg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Octreotide acetate",
+    "strengthAndDosageForm": "50 mcg/mL, 100 mcg/mL or 500 mcg/mL solution for injection",
+    "routeOfAdministration": "Subcutaneous or intravenous",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Maintain the cold chain during transport.",
+    "therapeuticAreas": [
+      "Endocrinology",
+      "Oncology"
+    ],
+    "therapeuticAreaSlugs": [
+      "endocrinology",
+      "oncology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S12",
+    "name": "Isotretinoin 10 mg or 20 mg Soft Gelatin Capsules",
+    "slug": "isotretinoin-10-mg-or-20-mg-soft-gelatin-capsules-s12",
+    "genericNameAndForm": "Isotretinoin soft gelatin capsules.",
+    "strengthAndComposition": "10 mg or 20 mg of isotretinoin per capsule.",
+    "therapeuticCategory": "Systemic retinoid",
+    "description": "Isotretinoin is used for severe acne that has resisted appropriate standard treatment. It reduces sebaceous gland activity and sebum production. Exposure during pregnancy can cause severe birth defects, so specialist supervision and strict pregnancy prevention measures are essential. The soft gelatin capsules are available in strengths of 10 mg and 20 mg. The two capsule strengths allow the specialist to adjust treatment according to body weight, clinical response and tolerance. The soft gelatin shell holds a measured quantity of the preparation. The 10 × 1 × 10 blister format keeps each capsule sealed until use. The printed carton identifies the strength, batch and expiry date. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination and quantity required.",
+    "availableVariants": "10 mg or 20 mg (10 × 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Isotretinoin",
+    "strengthAndDosageForm": "10 mg or 20 mg soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 1 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "PVC/PVdC–aluminium blister packs.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Strict pregnancy prevention measures apply. Return unused capsules to a pharmacy.",
+    "therapeuticAreas": [
+      "Dermatology"
+    ],
+    "therapeuticAreaSlugs": [
+      "dermatology"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

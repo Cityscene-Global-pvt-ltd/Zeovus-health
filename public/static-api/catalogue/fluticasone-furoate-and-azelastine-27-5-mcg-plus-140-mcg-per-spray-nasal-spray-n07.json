@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "N07",
+    "name": "Fluticasone Furoate and Azelastine 27.5 mcg + 140 mcg per spray Nasal Spray",
+    "slug": "fluticasone-furoate-and-azelastine-27-5-mcg-plus-140-mcg-per-spray-nasal-spray-n07",
+    "genericNameAndForm": "Fluticasone furoate and azelastine nasal spray.",
+    "strengthAndComposition": "Fluticasone furoate and azelastine 27.5 mcg + 140 mcg per spray.",
+    "therapeuticCategory": "Intranasal corticosteroid and antihistamine",
+    "description": "Fluticasone furoate reduces nasal inflammation and azelastine blocks the effects of histamine. The two ingredients address congestion, sneezing, itching and discharge associated with allergic rhinitis. This combination uses the furoate ester of fluticasone. Each spray provides 27.5 mcg of fluticasone furoate and 140 mcg of azelastine hydrochloride. The quantity of fluticasone furoate is expressed separately from the amount of azelastine hydrochloride delivered by the same pump. The container and applicator are designed to deliver the medicine through the nose. The 1 × 7 mL bottle is supplied in a printed carton. The protective cap helps keep the applicator clean between uses. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination market and expected order volume.",
+    "availableVariants": "27.5 mcg + 140 mcg per spray (1 × 7 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Fluticasone furoate and azelastine hydrochloride",
+    "strengthAndDosageForm": "27.5 mcg + 140 mcg per actuation, nasal spray",
+    "routeOfAdministration": "Intranasal",
+    "packSizes": "1 × 7 mL bottle",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "HDPE bottle with a metered nasal pump and protective cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the applicator clean. Do not share the bottle.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care"
+    ],
+    "dosageForm": "Nasal Spray"
+  }
+}

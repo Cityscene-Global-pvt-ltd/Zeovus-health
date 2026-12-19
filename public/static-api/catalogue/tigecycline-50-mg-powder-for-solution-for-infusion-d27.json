@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D27",
+    "name": "Tigecycline 50 mg Powder for Solution for Infusion",
+    "slug": "tigecycline-50-mg-powder-for-solution-for-infusion-d27",
+    "genericNameAndForm": "Tigecycline powder for solution for infusion.",
+    "strengthAndComposition": "50 mg of tigecycline per vial.",
+    "therapeuticCategory": "Glycylcycline antibiotic",
+    "description": "Tigecycline interferes with bacterial protein synthesis. It is reserved for selected complicated skin, soft tissue and intra-abdominal infections when other treatments are unsuitable. Its spectrum and safety profile make careful assessment of the infection site particularly important. The preparation provides 50 mg of tigecycline per vial. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The dry presentation is intended for professional preparation before use. The labelled vial is packed in a printed carton with prescribing information. The concentration of the resulting solution depends on the specified preparation volume. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "50 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Tigecycline",
+    "strengthAndDosageForm": "50 mg powder for solution for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

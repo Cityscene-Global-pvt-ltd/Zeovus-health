@@ -32,6 +32,11 @@ export function resolveApiUrl(apiPath) {
     return `${base}/static-api/countries/${slug}.json`;
   }
   if (rawPath === '/api/public/products') return `${base}/static-api/products.json`;
+  if (rawPath === '/api/public/catalogue') return `${base}/static-api/catalogue.json`;
+  if (rawPath.startsWith('/api/public/catalogue/')) {
+    const slug = rawPath.replace('/api/public/catalogue/', '');
+    return `${base}/static-api/catalogue/${slug}.json`;
+  }
   if (rawPath === '/api/public/news') return `${base}/static-api/news.json`;
   if (rawPath.startsWith('/api/public/news/')) {
     const slug = rawPath.replace('/api/public/news/', '');

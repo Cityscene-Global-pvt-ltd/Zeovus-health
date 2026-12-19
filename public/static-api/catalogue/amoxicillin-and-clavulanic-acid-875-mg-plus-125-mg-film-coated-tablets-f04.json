@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "F04",
+    "name": "Amoxicillin and Clavulanic Acid 875 mg + 125 mg Film-Coated Tablets",
+    "slug": "amoxicillin-and-clavulanic-acid-875-mg-plus-125-mg-film-coated-tablets-f04",
+    "genericNameAndForm": "Amoxicillin and clavulanic acid film-coated tablets.",
+    "strengthAndComposition": "875 mg of amoxicillin and 125 mg of clavulanic acid per tablet.",
+    "therapeuticCategory": "Penicillin and beta-lactamase inhibitor",
+    "description": "Amoxicillin interferes with the formation of bacterial cell walls. Clavulanic acid inhibits certain enzymes that can break down amoxicillin, helping the antibiotic remain active against susceptible bacteria. The two components are present in a ratio of approximately 7 to one by weight. The formulation provides 875 mg of amoxicillin and 125 mg of clavulanic acid per tablet. The combination is intended for bacterial infections and has no role in treating viral colds or influenza. The available blister formats are 1 × 6, 1 × 7 and 1 × 10. The outer carton displays the strength and the number of units supplied. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "875 mg + 125 mg (1 × 6, 1 × 7 and 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate and potassium clavulanate",
+    "strengthAndDosageForm": "875 mg + 125 mg film-coated tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 6, 1 × 7 and 1 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "Amoxicillin trihydrate (IP, BP, USP) and potassium clavulanate (IP, BP)",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Open each blister only when needed.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

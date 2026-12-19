@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O09",
+    "name": "Ofloxacin 0.3% Eye Ointment",
+    "slug": "ofloxacin-0-3-percent-eye-ointment-o09",
+    "genericNameAndForm": "Ofloxacin eye ointment.",
+    "strengthAndComposition": "Ofloxacin 0.3% w/w.",
+    "therapeuticCategory": "Ophthalmic fluoroquinolone",
+    "description": "Ofloxacin interferes with bacterial DNA replication and is used for susceptible external eye infections. The ointment places the active ingredient in a semisolid base. Selection depends on assessment of the infected tissue and the likely causative organism. Ofloxacin is supplied as an eye ointment at a strength of 0.3%. Bacterial eye infections can resemble viral or allergic conditions, so the cause of redness matters when selecting therapy. A narrow applicator tip allows the ointment to be dispensed from the tube directly onto the intended area. The 1 × 5 g tube comes with a patient information leaflet. The nozzle should remain clean and capped between applications. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Include your preferred pack size.",
+    "availableVariants": "0.3% w/w (1 × 5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ofloxacin",
+    "strengthAndDosageForm": "0.3% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 g tube",
+    "shelfLife": "",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T39",
+    "name": "Atorvastatin 10 mg Tablets",
+    "slug": "atorvastatin-10-mg-tablets-t39",
+    "genericNameAndForm": "Atorvastatin tablets.",
+    "strengthAndComposition": "10 mg, 20 mg, 40 mg or 80 mg of atorvastatin per tablet.",
+    "therapeuticCategory": "Lipid-lowering agent",
+    "description": "Atorvastatin helps manage raised cholesterol and reduce cardiovascular risk in selected patients. It acts in the liver, lowering cholesterol synthesis and increasing uptake of circulating LDL particles. The strength is selected according to treatment goals and individual tolerance. The tablets are available in strengths of 10 mg, 20 mg, 40 mg and 80 mg. A follow-up lipid profile helps the clinician assess the response and decide whether the prescribed strength remains appropriate. The tablet is supplied ready for oral administration in the strength shown on the pack. Blister pack options include 1 × 10 and 3 × 10. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health.",
+    "availableVariants": "10 mg, 20 mg, 40 mg or 80 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Atorvastatin calcium",
+    "strengthAndDosageForm": "10 mg, 20 mg, 40 mg or 80 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Cardiovascular care",
+      "Diabetes and metabolic health"
+    ],
+    "therapeuticAreaSlugs": [
+      "cardiovascular-care",
+      "diabetes-and-metabolic-health"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D20",
+    "name": "Ceftriaxone 250 mg, 500 mg, 1 g or 2 g Powder for Injection",
+    "slug": "ceftriaxone-250-mg-500-mg-1-g-or-2-g-powder-for-injection-d20",
+    "genericNameAndForm": "Ceftriaxone powder for injection.",
+    "strengthAndComposition": "250 mg, 500 mg, 1 g or 2 g of ceftriaxone per vial.",
+    "therapeuticCategory": "Third-generation cephalosporin",
+    "description": "Ceftriaxone treats susceptible bacterial infections, including selected cases of pneumonia, meningitis and sepsis. It inhibits bacterial cell wall synthesis. The intended route and compatibility of the diluent are particularly important, especially where calcium-containing intravenous solutions are involved. The vial strengths available for this preparation are 250 mg, 500 mg, 1 g or 2 g. A history of allergy to related antibiotics is an important consideration before the prescriber selects a treatment. The dry presentation is intended for professional preparation before use. A printed carton protects the vial and contains the prescribing information. The prepared solution has a separate period of use after reconstitution. Importers and distributors can request a quotation from Zeovus Health. Please include the required quantity and destination.",
+    "availableVariants": "250 mg, 500 mg, 1 g or 2 g (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ceftriaxone sodium",
+    "strengthAndDosageForm": "250 mg, 500 mg, 1 g or 2 g powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the outer carton to protect from light.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Follow the product instructions for calcium compatibility and diluent selection.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

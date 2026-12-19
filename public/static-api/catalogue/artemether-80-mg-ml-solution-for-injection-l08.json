@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L08",
+    "name": "Artemether 80 mg/mL Solution for Injection",
+    "slug": "artemether-80-mg-ml-solution-for-injection-l08",
+    "genericNameAndForm": "Artemether solution for injection.",
+    "strengthAndComposition": "Artemether 80 mg/mL.",
+    "therapeuticCategory": "Antimalarial",
+    "description": "Artemether is an artemisinin derivative active against blood stages of malaria parasites. The oil-based intramuscular preparation is an alternative in severe malaria when injectable artesunate is unavailable. Local and international malaria guidance informs subsequent treatment. The solution for injection contains 80 mg/mL of artemether. Patients with suspected severe malaria need urgent assessment and close observation for complications during hospital treatment. The label identifies the intended route of administration. The 1 × 1 mL presentation comes in a labelled outer carton. The container should remain sealed until the clinical team is ready to use it. Pharmaceutical distributors, hospital procurement teams and importers can contact Zeovus Health for a branded or generic supply quotation. Please include your preferred presentation and destination market.",
+    "availableVariants": "80 mg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Artemether",
+    "strengthAndDosageForm": "80 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

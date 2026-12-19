@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E26",
+    "name": "Fluorometholone 0.1% Eye Drops, Suspension",
+    "slug": "fluorometholone-0-1-percent-eye-drops-suspension-e26",
+    "genericNameAndForm": "Fluorometholone eye drops, suspension.",
+    "strengthAndComposition": "Fluorometholone 0.1% w/v.",
+    "therapeuticCategory": "Ophthalmic corticosteroid",
+    "description": "Fluorometholone reduces inflammation in steroid-responsive disorders affecting the outer eye and anterior segment. Clinical examination helps determine whether a corticosteroid is appropriate. Prolonged use may increase intraocular pressure and requires monitoring by an eye care professional. Fluorometholone is supplied as an eye drop suspension at a strength of 0.1%. Examination of the eye helps identify corneal changes or signs of infection that could affect the suitability of a steroid. The ophthalmic bottle has a narrow tip that allows the preparation to be dispensed in drops. Available dropper bottle sizes include 1 × 5 mL and 1 × 10 mL. The cap protects the dropper tip between applications. Contact Zeovus Health for branded or generic supply options. Specify the destination market.",
+    "availableVariants": "0.1% w/v (1 × 5 mL and 1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Fluorometholone",
+    "strengthAndDosageForm": "0.1% w/v eye drops, suspension",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL and 1 × 10 mL dropper bottles",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C. Do not freeze.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Shake the suspension well before use. Keep the dropper tip clean.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

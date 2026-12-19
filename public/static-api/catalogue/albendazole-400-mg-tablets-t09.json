@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T09",
+    "name": "Albendazole 400 mg Tablets",
+    "slug": "albendazole-400-mg-tablets-t09",
+    "genericNameAndForm": "Albendazole tablets.",
+    "strengthAndComposition": "400 mg of albendazole per tablet.",
+    "therapeuticCategory": "Anthelmintic",
+    "description": "Albendazole is used against susceptible intestinal worms, including roundworms, hookworms and pinworms. It interferes with parasite microtubules and limits glucose uptake. The parasite involved determines the appropriate treatment and whether further medical assessment is necessary. Each tablet contains 400 mg of albendazole. The tablet is an oral preparation for susceptible parasites, with local deworming programmes following their own age and eligibility criteria. The tablet is supplied ready for oral administration in the strength shown on the pack. The 1 × 1 blister format keeps each tablet sealed until use. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination market and expected order volume.",
+    "availableVariants": "400 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Albendazole",
+    "strengthAndDosageForm": "400 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 1 blister pack",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in a cool, dry place protected from light.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

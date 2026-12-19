@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D21",
+    "name": "Ceftriaxone and Sulbactam 1000 mg + 500 mg Powder for Injection",
+    "slug": "ceftriaxone-and-sulbactam-1000-mg-plus-500-mg-powder-for-injection-d21",
+    "genericNameAndForm": "Ceftriaxone and sulbactam powder for injection.",
+    "strengthAndComposition": "Ceftriaxone 1000 mg and sulbactam 500 mg per vial.",
+    "therapeuticCategory": "Cephalosporin and beta-lactamase inhibitor",
+    "description": "Ceftriaxone acts on bacterial cell wall synthesis, while sulbactam inhibits certain beta-lactamases. The vial combines both components in a fixed proportion. Selection for a particular infection depends on local authorisation and the organism’s susceptibility to the combination. Each vial contains ceftriaxone 1000 mg and sulbactam 500 mg. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The dry presentation is intended for professional preparation before use. A printed carton protects the vial and contains the prescribing information. The strength refers to the entire vial before any diluent is added. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "1000 mg + 500 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ceftriaxone sodium and sulbactam sodium",
+    "strengthAndDosageForm": "1000 mg + 500 mg powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "",
+    "storageConditions": "Keep the vial sealed in its original carton. Protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

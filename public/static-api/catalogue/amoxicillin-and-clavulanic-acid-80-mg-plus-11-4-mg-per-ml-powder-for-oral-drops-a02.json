@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "A02",
+    "name": "Amoxicillin and Clavulanic Acid 80 mg + 11.4 mg per mL Powder for Oral Drops",
+    "slug": "amoxicillin-and-clavulanic-acid-80-mg-plus-11-4-mg-per-ml-powder-for-oral-drops-a02",
+    "genericNameAndForm": "Amoxicillin and clavulanic acid powder for oral drops.",
+    "strengthAndComposition": "80 mg of amoxicillin and 11.4 mg of clavulanic acid per mL of reconstituted suspension.",
+    "therapeuticCategory": "Penicillin and beta-lactamase inhibitor",
+    "description": "Amoxicillin acts on the bacterial cell wall, while clavulanic acid protects it from selected beta-lactamases. The combination is used where bacteria are susceptible and the additional inhibitor is clinically justified. The two components are present in a ratio of approximately 7 to one by weight. The prepared liquid contains 80 mg of amoxicillin and 11.4 mg of clavulanic acid per mL of reconstituted suspension. The combination is intended for bacterial infections and has no role in treating viral colds or influenza. The bottle contains dry powder that forms a liquid suspension after reconstitution. The bottle comes in a 1 × 10 mL presentation. Zeovus Health welcomes enquiries for branded and generic supply. Please include your preferred presentation and destination market.",
+    "availableVariants": "80 mg + 11.4 mg per mL (1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate and potassium clavulanate",
+    "strengthAndDosageForm": "80 mg + 11.4 mg per mL powder for oral drops",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 mL bottle",
+    "shelfLife": "",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "Amoxicillin trihydrate (IP, BP, USP) and potassium clavulanate (IP, BP)",
+    "primaryPackaging": "Sealed bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a measuring device and patient information leaflet.",
+    "specialHandling": "After reconstitution, refrigerate at 2–8°C. Do not freeze. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Powders"
+  }
+}

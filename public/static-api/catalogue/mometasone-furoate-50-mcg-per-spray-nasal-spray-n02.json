@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "N02",
+    "name": "Mometasone Furoate 50 mcg per spray Nasal Spray",
+    "slug": "mometasone-furoate-50-mcg-per-spray-nasal-spray-n02",
+    "genericNameAndForm": "Mometasone furoate nasal spray.",
+    "strengthAndComposition": "Mometasone furoate 50 mcg per spray.",
+    "therapeuticCategory": "Intranasal corticosteroid",
+    "description": "Mometasone reduces inflammation in the lining of the nose. It helps relieve congestion, sneezing, itching and discharge associated with allergic rhinitis. Some nasal preparations are also indicated for nasal polyps in adults under medical supervision. Mometasone furoate is supplied as a nasal spray at a strength of 50 mcg per spray. The container volume and the amount delivered with each use are separate features of the finished nasal preparation. The preparation acts through the nasal route and is supplied in a bottle with a dedicated applicator. The 1 × 10 mL bottle is supplied in a printed carton. Each bottle is intended for use by one person. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Specify the order quantity.",
+    "availableVariants": "50 mcg per spray (1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Mometasone furoate monohydrate",
+    "strengthAndDosageForm": "50 mcg per actuation, nasal spray",
+    "routeOfAdministration": "Intranasal",
+    "packSizes": "1 × 10 mL bottle",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "HDPE bottle with a metered nasal pump and protective cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the applicator clean. Do not share the bottle.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care"
+    ],
+    "dosageForm": "Nasal Spray"
+  }
+}

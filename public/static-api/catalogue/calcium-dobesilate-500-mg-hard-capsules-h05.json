@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "H05",
+    "name": "Calcium Dobesilate 500 mg Hard Capsules",
+    "slug": "calcium-dobesilate-500-mg-hard-capsules-h05",
+    "genericNameAndForm": "Calcium dobesilate hard capsules.",
+    "strengthAndComposition": "500 mg of calcium dobesilate per capsule.",
+    "therapeuticCategory": "Vasoprotective agent",
+    "description": "Calcium dobesilate acts on the microcirculation and influences capillary permeability. It is used in selected conditions involving small blood vessels and symptoms of chronic venous disease where locally approved. The active ingredient is supplied as the monohydrate. Each capsule contains 500 mg of calcium dobesilate. The 500 mg strength refers to calcium dobesilate monohydrate, a medicinal compound with a different purpose from nutritional calcium salts. The oral capsule provides a measured quantity without the need to prepare a liquid. Blister pack options include 1 × 10 and 3 × 10. The outer carton displays the strength and the number of units supplied. Contact Zeovus Health for branded or generic supply options. Please specify the destination market and expected order volume.",
+    "availableVariants": "500 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Calcium dobesilate monohydrate",
+    "strengthAndDosageForm": "500 mg hard capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid opening or altering capsules unless directed in the patient leaflet.",
+    "therapeuticAreas": [
+      "Cardiovascular care"
+    ],
+    "therapeuticAreaSlugs": [
+      "cardiovascular-care"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

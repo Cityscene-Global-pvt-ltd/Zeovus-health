@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T38",
+    "name": "Metronidazole 400 mg Tablets",
+    "slug": "metronidazole-400-mg-tablets-t38",
+    "genericNameAndForm": "Metronidazole tablets.",
+    "strengthAndComposition": "200 mg or 400 mg of metronidazole per tablet.",
+    "therapeuticCategory": "Nitroimidazole antimicrobial",
+    "description": "Metronidazole is active against susceptible anaerobic bacteria and certain protozoa. Within sensitive organisms, conversion to reactive intermediates leads to DNA damage. Uses include selected dental and abdominal infections and protozoal diseases such as giardiasis. The tablets are available in strengths of 200 mg and 400 mg. The strength printed on the blister identifies the amount in each tablet, independently of the number of tablets supplied. The oral tablet format allows each unit to be dispensed separately. The available blister formats are 1 × 10 and 2 × 10. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "200 mg or 400 mg (1 × 10 and 2 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Metronidazole",
+    "strengthAndDosageForm": "200 mg or 400 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 2 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

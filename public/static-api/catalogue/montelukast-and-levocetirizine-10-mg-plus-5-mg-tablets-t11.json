@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T11",
+    "name": "Montelukast and Levocetirizine 10 mg + 5 mg Tablets",
+    "slug": "montelukast-and-levocetirizine-10-mg-plus-5-mg-tablets-t11",
+    "genericNameAndForm": "Montelukast and levocetirizine tablets.",
+    "strengthAndComposition": "Montelukast 10 mg and levocetirizine 5 mg per tablet.",
+    "therapeuticCategory": "Antiallergic combination",
+    "description": "Montelukast blocks leukotriene receptors and levocetirizine blocks histamine H1 receptors. These actions address different pathways involved in allergic rhinitis. Prescribers consider the risk of mood and behavioural changes associated with montelukast when assessing treatment options. Each tablet contains montelukast 10 mg and levocetirizine 5 mg. The two active ingredients are expressed separately, with montelukast supplied in the form of its sodium salt. The tablet is supplied ready for oral administration in the strength shown on the pack. The 1 × 10 blister pack protects individual units until opening. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Include your destination country, pack preference and estimated order quantity.",
+    "availableVariants": "10 mg + 5 mg (1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Montelukast sodium and levocetirizine dihydrochloride",
+    "strengthAndDosageForm": "10 mg + 5 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 blister pack",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

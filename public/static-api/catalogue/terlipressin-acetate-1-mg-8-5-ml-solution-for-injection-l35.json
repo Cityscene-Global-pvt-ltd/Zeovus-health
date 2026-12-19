@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L35",
+    "name": "Terlipressin Acetate 1 mg/8.5 mL Solution for Injection",
+    "slug": "terlipressin-acetate-1-mg-8-5-ml-solution-for-injection-l35",
+    "genericNameAndForm": "Terlipressin acetate solution for injection.",
+    "strengthAndComposition": "Terlipressin acetate 1 mg/8.5 mL.",
+    "therapeuticCategory": "Vasopressin analogue",
+    "description": "Terlipressin causes constriction of blood vessels in the splanchnic circulation, reducing portal blood flow. It is used in specialist management of bleeding oesophageal varices. The liquid presentation specifies the amount of terlipressin acetate in each container. The solution for injection contains 1 mg/8.5 mL of terlipressin acetate. Refrigerated transport and temperature monitoring help maintain the labelled conditions from dispatch through receipt at the hospital pharmacy. The label identifies the intended route of administration. The printed carton contains the 5 × 8.5 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "1 mg/8.5 mL (5 × 8.5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Terlipressin acetate",
+    "strengthAndDosageForm": "1 mg/8.5 mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "5 × 8.5 mL ampoules",
+    "shelfLife": "24 months",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "Ph. Eur.",
+    "primaryPackaging": "Sealed glass ampoules.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Maintain the cold chain during transport.",
+    "therapeuticAreas": [
+      "Gastroenterology",
+      "Anaesthesia and critical care"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology",
+      "anaesthesia-and-critical-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

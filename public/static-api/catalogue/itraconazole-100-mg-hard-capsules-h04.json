@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "H04",
+    "name": "Itraconazole 100 mg Hard Capsules",
+    "slug": "itraconazole-100-mg-hard-capsules-h04",
+    "genericNameAndForm": "Itraconazole hard capsules.",
+    "strengthAndComposition": "100 mg of itraconazole per capsule.",
+    "therapeuticCategory": "Triazole antifungal",
+    "description": "Itraconazole is used for selected fungal infections of the skin, nails and other tissues. It interferes with ergosterol synthesis in fungal cells. Absorption differs between capsules and oral solution, and clinically important interactions can occur with other medicines. Each capsule contains 100 mg of itraconazole. Conventional itraconazole capsules depend on gastric acidity for absorption, making concurrent use of acid-suppressing medicines relevant to treatment. The oral capsule provides a measured quantity without the need to prepare a liquid. The blister presentations include 1 × 4, 1 × 10 and 1 × 14 packs. The enclosed patient leaflet explains appropriate use and important precautions. Contact Zeovus Health for branded or generic supply options. Please specify the destination market and expected order volume.",
+    "availableVariants": "100 mg (1 × 4, 1 × 10 and 1 × 14)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Itraconazole",
+    "strengthAndDosageForm": "100 mg hard capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 4, 1 × 10 and 1 × 14 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid opening or altering capsules unless directed in the patient leaflet.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

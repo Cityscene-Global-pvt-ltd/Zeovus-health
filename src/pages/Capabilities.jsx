@@ -7,7 +7,7 @@ import LoadingState from '../components/LoadingState';
 import ErrorState from '../components/ErrorState';
 import EditorialBanner from '../components/EditorialBanner';
 
-export default function Capabilities() {
+export default function Capabilities({ bootstrap }) {
   const { data: page, loading: pageLoading, error: pageError, reload: reloadPage } = useApiResource('/api/public/pages/capabilities');
   const { data: catalog, loading: catalogLoading } = useApiResource('/api/public/products');
 
@@ -41,6 +41,9 @@ export default function Capabilities() {
   const qaSec = getSection('quality_documents');
   const qaDocs = Array.isArray(qaSec?.items) ? qaSec.items : [];
 
+  const capabilitiesVideoUrl =
+    bootstrap?.settings?.capabilities_hero_video_url || '/assets/editorial/zeovus-manufacturing.mp4';
+
   return (
     <div className="bg-white">
       <EditorialBanner
@@ -50,7 +53,7 @@ export default function Capabilities() {
         slides={[
           {
             type: 'video',
-            src: '/assets/editorial/zeovus-manufacturing.mp4',
+            src: capabilitiesVideoUrl,
             poster: formsSec?.imageUrl || '/assets/editorial/facility-manufacturing.jpg',
             alt: 'Pharmaceutical finished formulation manufacturing facility',
           },

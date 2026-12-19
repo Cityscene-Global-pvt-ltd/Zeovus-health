@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L47",
+    "name": "Atracurium Besilate 25 mg/2.5 mL Solution for Injection",
+    "slug": "atracurium-besilate-25-mg-2-5-ml-solution-for-injection-l47",
+    "genericNameAndForm": "Atracurium besilate solution for injection.",
+    "strengthAndComposition": "Atracurium besilate 25 mg/2.5 mL.",
+    "therapeuticCategory": "Non-depolarising neuromuscular blocker",
+    "description": "Atracurium produces temporary skeletal muscle relaxation during anaesthesia or assisted ventilation. It blocks neuromuscular transmission without providing sedation or pain relief. Use is restricted to trained clinicians with facilities for airway management, ventilation and neuromuscular monitoring. The solution for injection contains 25 mg/2.5 mL of atracurium besilate. Distinct labelling and separate storage help clinical teams prevent accidental selection of a neuromuscular blocker during routine medicine preparation. The liquid is intended for administration by trained healthcare professionals. The 1 × 2.5 mL presentation comes in a labelled outer carton. The labelled route and concentration guide selection at the point of care. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "25 mg/2.5 mL (1 × 2.5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Atracurium besilate",
+    "strengthAndDosageForm": "25 mg/2.5 mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 2.5 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Paralysing agent. Separate from routine medicines and restrict access to trained staff.",
+    "therapeuticAreas": [
+      "Anaesthesia and critical care"
+    ],
+    "therapeuticAreaSlugs": [
+      "anaesthesia-and-critical-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

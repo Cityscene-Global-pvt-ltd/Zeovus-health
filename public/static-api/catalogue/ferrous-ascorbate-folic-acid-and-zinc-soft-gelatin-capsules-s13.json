@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S13",
+    "name": "Ferrous Ascorbate, Folic Acid and Zinc Soft Gelatin Capsules",
+    "slug": "ferrous-ascorbate-folic-acid-and-zinc-soft-gelatin-capsules-s13",
+    "genericNameAndForm": "Ferrous ascorbate, folic acid and zinc soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains ferrous ascorbate 100 mg, folic acid 1.5 mg and zinc sulphate monohydrate 61.8 mg.",
+    "therapeuticCategory": "Haematinic and mineral supplement",
+    "description": "Ferrous ascorbate supplies iron, a component of haemoglobin. Folate supports the formation of new blood cells, and zinc contributes to normal cell division. The listed quantities for iron and zinc refer to their respective compounds. Each capsule contains ferrous ascorbate 100 mg, folic acid 1.5 mg and zinc sulphate monohydrate 61.8 mg. The declared amount for each nutrient helps healthcare professionals compare the formulation with other sources in an individual’s diet. The soft gelatin shell holds a measured quantity of the preparation. Each capsule is sealed separately in a 10 × 10 blister pack. The enclosed patient leaflet explains appropriate use and important precautions. Contact Zeovus Health for branded or generic supply options. Please include the required quantity and destination.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ferrous ascorbate, folic acid and zinc sulphate monohydrate",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Ferrous ascorbate 100 mg, folic acid 1.5 mg and zinc sulphate monohydrate 61.8 mg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging to protect from moisture.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Haematology",
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "haematology",
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

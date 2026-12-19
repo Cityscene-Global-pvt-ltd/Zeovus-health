@@ -26,13 +26,13 @@ export default function News() {
 
   return (
     <div className="bg-white">
-      <div className="bg-white px-3 sm:px-6 lg:px-8 pt-2">
-        <section className="max-w-7xl mx-auto rounded-tl-[28px] sm:rounded-tl-[40px] bg-zeovus-navy text-white py-14 sm:py-16 px-6 sm:px-12">
+      <section className="w-full bg-zeovus-navy text-white py-14 sm:py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-3xl sm:text-5xl font-bold tracking-[-0.025em]">
             News and export updates
           </h1>
-        </section>
-      </div>
+        </div>
+      </section>
 
       <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {!articles || articles.length === 0 ? (

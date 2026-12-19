@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S25",
+    "name": "Cholecalciferol 50,000 IU Soft Gelatin Capsules",
+    "slug": "cholecalciferol-50-000-iu-soft-gelatin-capsules-s25",
+    "genericNameAndForm": "Cholecalciferol soft gelatin capsules.",
+    "strengthAndComposition": "50,000 IU of cholecalciferol per capsule.",
+    "therapeuticCategory": "Vitamin D preparation",
+    "description": "Cholecalciferol helps maintain calcium and phosphate balance. This high-strength vitamin D3 preparation is used in supervised replacement regimens for deficiency. The amount per capsule is expressed in international units, a measure of vitamin activity. Each capsule contains 50,000 IU of cholecalciferol. The total vitamin D intake from other medicines and supplements is relevant because excessive exposure can raise calcium levels in the blood. The soft gelatin shell encloses a premeasured fill for oral use. Each capsule is sealed separately in a 10 × 10 blister pack. The outer carton displays the strength and the number of units supplied. Pharmaceutical distributors, hospital procurement teams and importers can contact Zeovus Health for a branded or generic supply quotation. Specify the destination market.",
+    "availableVariants": "50,000 IU (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Cholecalciferol",
+    "strengthAndDosageForm": "50,000 IU soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

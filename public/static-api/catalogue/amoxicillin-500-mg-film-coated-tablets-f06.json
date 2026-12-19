@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "F06",
+    "name": "Amoxicillin 500 mg Film-Coated Tablets",
+    "slug": "amoxicillin-500-mg-film-coated-tablets-f06",
+    "genericNameAndForm": "Amoxicillin film-coated tablets.",
+    "strengthAndComposition": "500 mg of amoxicillin per tablet.",
+    "therapeuticCategory": "Aminopenicillin antibiotic",
+    "description": "Amoxicillin is a penicillin antibiotic that disrupts the formation of bacterial cell walls. It is used for susceptible infections at several sites, including the respiratory tract. Microbiological findings and local recommendations guide the choice of antibacterial treatment. The formulation provides 500 mg of amoxicillin per tablet. Penicillin allergy is an important consideration before a clinician selects amoxicillin for a bacterial infection. The film coating surrounds the tablet core and helps mask the taste of the ingredients. The blister presentations include 1 × 10 and 10 × 10 packs. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "500 mg (1 × 10 and 10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate",
+    "strengthAndDosageForm": "500 mg film-coated tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 10 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Open each blister only when needed.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

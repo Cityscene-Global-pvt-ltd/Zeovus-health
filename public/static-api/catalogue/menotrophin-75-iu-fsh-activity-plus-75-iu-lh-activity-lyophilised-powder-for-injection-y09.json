@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y09",
+    "name": "Menotrophin 75 IU FSH activity + 75 IU LH activity Lyophilised Powder for Injection",
+    "slug": "menotrophin-75-iu-fsh-activity-plus-75-iu-lh-activity-lyophilised-powder-for-injection-y09",
+    "genericNameAndForm": "Menotrophin lyophilised powder for injection.",
+    "strengthAndComposition": "Each vial provides 75 IU of FSH activity and 75 IU of LH activity.",
+    "therapeuticCategory": "Gonadotrophin hormone",
+    "description": "Menotrophin provides follicle-stimulating and luteinising hormone activity for controlled ovarian stimulation. It is used in selected fertility treatment programmes under specialist supervision. The two activities are expressed separately in international units, and clinical monitoring follows the ovarian response. Each vial supplies 75 IU of follicle-stimulating hormone activity and 75 IU of luteinising hormone activity. The two figures describe separate hormone activities in one vial and should be read together when comparing gonadotrophin presentations. The powder is freeze-dried and sealed in a vial. A printed carton protects the vial and contains the prescribing information. The labelled in-use period applies once the solution has been prepared. Importers and distributors can request a quotation from Zeovus Health. Specify the destination and quantity required.",
+    "availableVariants": "75 IU FSH activity + 75 IU LH activity (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Menotrophin",
+    "strengthAndDosageForm": "75 IU FSH + 75 IU LH activity, lyophilised powder for injection",
+    "routeOfAdministration": "Subcutaneous or intramuscular",
+    "packSizes": "1 × 1 vial with solvent",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C. Do not freeze.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Glass vial with a rubber stopper and separate solvent ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic reconstitution by a healthcare professional. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Women’s health",
+      "Endocrinology"
+    ],
+    "therapeuticAreaSlugs": [
+      "womens-health",
+      "endocrinology"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

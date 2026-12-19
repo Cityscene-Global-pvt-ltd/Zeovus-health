@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "A11",
+    "name": "Amoxicillin and Clavulanic Acid 400 mg + 57 mg per 5 mL Powder for Oral Suspension",
+    "slug": "amoxicillin-and-clavulanic-acid-400-mg-plus-57-mg-per-5-ml-powder-for-oral-suspension-a11",
+    "genericNameAndForm": "Amoxicillin and clavulanic acid powder for oral suspension.",
+    "strengthAndComposition": "400 mg of amoxicillin and 57 mg of clavulanic acid per 5 mL of reconstituted suspension.",
+    "therapeuticCategory": "Penicillin and beta-lactamase inhibitor",
+    "description": "Amoxicillin disrupts bacterial cell wall synthesis. Clavulanic acid limits the activity of certain resistance enzymes. The combination is used for selected bacterial infections, including some respiratory tract infections. The two components are present in a ratio of approximately 7 to one by weight. The prepared liquid contains 400 mg of amoxicillin and 57 mg of clavulanic acid per 5 mL of reconstituted suspension. The combination is intended for bacterial infections and has no role in treating viral colds or influenza. The bottle formats include 1 × 30 mL, 1 × 60 mL and 1 × 100 mL. The suspension needs shaking before each measured dose. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination and quantity required.",
+    "availableVariants": "400 mg + 57 mg per 5 mL (1 × 30 mL, 1 × 60 mL and 1 × 100 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate and potassium clavulanate",
+    "strengthAndDosageForm": "400 mg + 57 mg per 5 mL powder for oral suspension",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 30 mL, 1 × 60 mL and 1 × 100 mL bottles",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging to protect from moisture.",
+    "pharmacopoeialStandards": "Amoxicillin trihydrate (IP, BP, USP) and potassium clavulanate (IP, BP)",
+    "primaryPackaging": "Sealed bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a measuring device and patient information leaflet.",
+    "specialHandling": "After reconstitution, refrigerate at 2–8°C. Do not freeze. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Powders"
+  }
+}

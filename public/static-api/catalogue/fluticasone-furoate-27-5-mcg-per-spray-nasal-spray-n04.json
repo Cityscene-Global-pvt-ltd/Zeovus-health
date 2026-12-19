@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "N04",
+    "name": "Fluticasone Furoate 27.5 mcg per spray Nasal Spray",
+    "slug": "fluticasone-furoate-27-5-mcg-per-spray-nasal-spray-n04",
+    "genericNameAndForm": "Fluticasone furoate nasal spray.",
+    "strengthAndComposition": "Fluticasone furoate 27.5 mcg per spray.",
+    "therapeuticCategory": "Intranasal corticosteroid",
+    "description": "Fluticasone furoate controls inflammation in the nasal passages and helps relieve nasal symptoms of allergic rhinitis. Its furoate ester and the amount delivered by each actuation distinguish this preparation from sprays containing fluticasone propionate. Fluticasone furoate is supplied as a nasal spray at a strength of 27.5 mcg per spray. The container volume and the amount delivered with each use are separate features of the finished nasal preparation. The nasal applicator directs the preparation into the nasal passages. A printed carton holds the 1 × 6 g bottle and patient leaflet. Each bottle is intended for use by one person. Importers and distributors can request a quotation from Zeovus Health. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "27.5 mcg per spray (1 × 6 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Fluticasone furoate",
+    "strengthAndDosageForm": "27.5 mcg per actuation, nasal spray",
+    "routeOfAdministration": "Intranasal",
+    "packSizes": "1 × 6 g bottle",
+    "shelfLife": "36 months",
+    "storageConditions": "Do not refrigerate or freeze.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "HDPE bottle with a metered nasal pump and protective cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep upright and replace the protective cap after use.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care"
+    ],
+    "dosageForm": "Nasal Spray"
+  }
+}

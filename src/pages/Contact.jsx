@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Mail, Paperclip, CheckCircle2, AlertCircle, ChevronDown, RefreshCw, ShieldCheck } from 'lucide-react';
+import { Mail, Phone, Paperclip, CheckCircle2, AlertCircle, ChevronDown, RefreshCw, ShieldCheck } from 'lucide-react';
 import { useApiResource } from '../hooks/useApi';
 import { useDocumentMeta } from '../hooks/useDocumentMeta';
 import { getAttributionContext } from '../utils/attribution';
@@ -180,6 +180,7 @@ export default function Contact({ bootstrap }) {
   const formSec = getSection('enquiry_form_intro');
   const faqSec = getSection('faq_heading');
   const contactEmail = bootstrap?.settings?.contact_email || 'info@zeovushealth.com';
+  const contactPhone = bootstrap?.settings?.contact_phone || '+91 9721062811';
 
   const validate = () => {
     const errs = {};
@@ -311,18 +312,34 @@ export default function Contact({ bootstrap }) {
                 )}
               </div>
 
-              <div className="border border-zeovus-border bg-zeovus-stone p-6 space-y-3">
-                <p className="font-ui text-xs font-bold uppercase tracking-widest text-zeovus-muted">
-                  Direct Email
-                </p>
-                <a
-                  href={`mailto:${contactEmail}`}
-                  className="inline-flex items-center gap-2.5 text-base font-ui font-bold text-zeovus-blue hover:underline break-all"
-                >
-                  <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span>{contactEmail}</span>
-                </a>
-                <p className="text-xs text-zeovus-slate leading-relaxed">
+              <div className="border border-zeovus-border bg-zeovus-stone p-6 space-y-4">
+                <div className="space-y-2">
+                  <p className="font-ui text-xs font-bold uppercase tracking-widest text-zeovus-muted">
+                    Direct Email
+                  </p>
+                  <a
+                    href={`mailto:${contactEmail}`}
+                    className="inline-flex items-center gap-2.5 text-base font-ui font-bold text-zeovus-blue hover:underline break-all"
+                  >
+                    <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{contactEmail}</span>
+                  </a>
+                </div>
+
+                <div className="pt-4 border-t border-zeovus-border space-y-2">
+                  <p className="font-ui text-xs font-bold uppercase tracking-widest text-zeovus-muted">
+                    Direct Phone (India HQ)
+                  </p>
+                  <a
+                    href={`tel:${contactPhone.replace(/[^+\d]/g, '')}`}
+                    className="inline-flex items-center gap-2.5 text-base font-ui font-bold text-zeovus-blue hover:underline"
+                  >
+                    <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{contactPhone}</span>
+                  </a>
+                </div>
+
+                <p className="pt-1 text-xs text-zeovus-slate leading-relaxed">
                   For tender schedules, product lists, and commercial pack quotations across all export markets.
                 </p>
               </div>

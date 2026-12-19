@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D26",
+    "name": "Teicoplanin 200 mg or 400 mg Powder for Injection",
+    "slug": "teicoplanin-200-mg-or-400-mg-powder-for-injection-d26",
+    "genericNameAndForm": "Teicoplanin powder for injection.",
+    "strengthAndComposition": "200 mg or 400 mg of teicoplanin per vial.",
+    "therapeuticCategory": "Glycopeptide antibiotic",
+    "description": "Teicoplanin disrupts cell wall synthesis in susceptible Gram-positive organisms, including certain resistant staphylococci. It is used for selected serious infections of the skin, bones, joints and other sites. Blood concentration monitoring may be appropriate during prolonged treatment. The vial strengths available for this preparation are 200 mg or 400 mg. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The powder is reconstituted before administration. The labelled vial is packed in a printed carton with prescribing information. The strength refers to the entire vial before any diluent is added. Importers and distributors can request a quotation from Zeovus Health. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "200 mg or 400 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Teicoplanin",
+    "strengthAndDosageForm": "200 mg or 400 mg powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

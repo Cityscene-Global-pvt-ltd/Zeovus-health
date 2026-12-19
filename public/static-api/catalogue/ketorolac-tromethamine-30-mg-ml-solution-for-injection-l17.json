@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L17",
+    "name": "Ketorolac Tromethamine 30 mg/mL Solution for Injection",
+    "slug": "ketorolac-tromethamine-30-mg-ml-solution-for-injection-l17",
+    "genericNameAndForm": "Ketorolac tromethamine solution for injection.",
+    "strengthAndComposition": "Ketorolac tromethamine 30 mg/mL.",
+    "therapeuticCategory": "Nonsteroidal anti-inflammatory drug",
+    "description": "Ketorolac is used for short-term management of moderate to severe acute postoperative pain. It reduces prostaglandin production and has a pronounced analgesic effect. Gastrointestinal bleeding and kidney injury are important risks when deciding whether treatment is appropriate. The solution for injection contains 30 mg/mL of ketorolac tromethamine. The product label distinguishes the strength of the preparation from the volume of liquid in each individual container. The injectable presentation is supplied in a sealed container. The printed carton contains the 1 × 1 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination market and expected order volume.",
+    "availableVariants": "30 mg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ketorolac tromethamine",
+    "strengthAndDosageForm": "30 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original carton. Do not refrigerate or freeze.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L31",
+    "name": "Piracetam 1 g/5 mL Solution for Injection",
+    "slug": "piracetam-1-g-5-ml-solution-for-injection-l31",
+    "genericNameAndForm": "Piracetam solution for injection.",
+    "strengthAndComposition": "Piracetam 1 g/5 mL.",
+    "therapeuticCategory": "Neurological agent",
+    "description": "Piracetam is a cyclic derivative of gamma-aminobutyric acid used for selected neurological indications, including cortical myoclonus in some markets. Kidney function influences its elimination. The injectable presentation provides a parenteral option under specialist supervision. The solution for injection contains 1 g/5 mL of piracetam. The amount of medicine in the whole container depends on both the concentration of the liquid and the volume supplied. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 5 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Contact Zeovus Health for branded or generic supply options. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "1 g/5 mL (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Piracetam",
+    "strengthAndDosageForm": "1 g/5 mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 5 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Neurology"
+    ],
+    "therapeuticAreaSlugs": [
+      "neurology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

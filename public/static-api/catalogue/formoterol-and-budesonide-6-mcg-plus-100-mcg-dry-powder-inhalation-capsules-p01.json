@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "P01",
+    "name": "Formoterol and Budesonide 6 mcg + 100 mcg Dry Powder Inhalation Capsules",
+    "slug": "formoterol-and-budesonide-6-mcg-plus-100-mcg-dry-powder-inhalation-capsules-p01",
+    "genericNameAndForm": "Formoterol and budesonide dry powder inhalation capsules.",
+    "strengthAndComposition": "Formoterol and budesonide 6 mcg + 100 mcg per inhalation capsule.",
+    "therapeuticCategory": "Long-acting bronchodilator and inhaled corticosteroid",
+    "description": "Formoterol relaxes airway smooth muscle and budesonide reduces airway inflammation. This lower-strength combination is used for maintenance treatment of asthma in selected patients. Delivery depends on the inhalation device and the patient’s ability to use it correctly. Each capsule provides 6 mcg + 100 mcg for use with a compatible dry powder inhaler. The lower budesonide content distinguishes this presentation from capsules that supply the same formoterol strength alongside more corticosteroid. The capsule belongs in the inhaler and must never be swallowed. Each HDPE bottle contains 30 inhalation capsules. Correct inhaler technique is important for delivery of the medicine to the lungs. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "6 mcg + 100 mcg (1 × 30)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Formoterol fumarate dihydrate and budesonide",
+    "strengthAndDosageForm": "6 mcg + 100 mcg dry powder inhalation capsules",
+    "routeOfAdministration": "Oral inhalation",
+    "packSizes": "1 × 30 inhalation capsules per bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed and protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "HDPE bottle with a tightly fitting closure.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Use only with the compatible inhaler. Never swallow the capsules.",
+    "therapeuticAreas": [
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

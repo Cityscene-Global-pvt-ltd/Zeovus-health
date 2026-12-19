@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y15",
+    "name": "Teicoplanin 200 mg or 400 mg Lyophilised Powder for Injection",
+    "slug": "teicoplanin-200-mg-or-400-mg-lyophilised-powder-for-injection-y15",
+    "genericNameAndForm": "Teicoplanin lyophilised powder for injection.",
+    "strengthAndComposition": "200 mg or 400 mg of teicoplanin per vial.",
+    "therapeuticCategory": "Glycopeptide antibiotic",
+    "description": "Teicoplanin disrupts cell wall synthesis in susceptible Gram-positive organisms, including certain resistant staphylococci. It is used for selected serious infections of the skin, bones, joints and other sites. Blood concentration monitoring may be appropriate during prolonged treatment. The vial strengths available for this preparation are 200 mg or 400 mg. A history of allergy to related antibiotics is an important consideration before the prescriber selects a treatment. The powder is supplied in a freeze-dried form for reconstitution before administration. The vial has a rubber closure secured by a crimp seal. The stated strength applies to the contents of the vial before reconstitution. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "200 mg or 400 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Teicoplanin",
+    "strengthAndDosageForm": "200 mg or 400 mg lyophilised powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic reconstitution by a healthcare professional. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "B01",
+    "name": "Amoxicillin 250 mg and Clavulanic Acid 125 mg with Lactic Acid Bacillus, Film-Coated Tablets",
+    "slug": "amoxicillin-250-mg-and-clavulanic-acid-125-mg-with-lactic-acid-bacillus-film-coated-tablets-b01",
+    "genericNameAndForm": "Amoxicillin, clavulanic acid and lactic acid bacillus film-coated tablets.",
+    "strengthAndComposition": "250 mg of amoxicillin and 125 mg of clavulanic acid, with 60 million spores of lactic acid bacillus per tablet.",
+    "therapeuticCategory": "Penicillin and beta-lactamase inhibitor with lactic acid bacillus",
+    "description": "Amoxicillin is a penicillin antibiotic. Clavulanic acid blocks some bacterial beta-lactamases that would otherwise inactivate it. Together they treat selected infections caused by susceptible organisms. Each tablet also contains 60 million spores of lactic acid bacillus. Each tablet pairs 250 mg of amoxicillin with 125 mg of clavulanic acid. The prescriber considers a history of penicillin allergy and local patterns of bacterial resistance when selecting treatment. The spore count is stated separately from the milligram strengths of the two medicines. The 1 × 10 blister format keeps each tablet sealed until use. The printed carton identifies the strength, batch and expiry date. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "250 mg + 125 mg + 60 million spores (1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate, potassium clavulanate and lactic acid bacillus",
+    "strengthAndDosageForm": "250 mg + 125 mg + 60 million spores film-coated tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 blister pack",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "Amoxicillin trihydrate (IP, BP, USP) and potassium clavulanate (IP, BP)",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Protect the sealed blisters from moisture.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

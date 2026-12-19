@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E21",
+    "name": "Brimonidine and Timolol Eye Drops",
+    "slug": "brimonidine-and-timolol-eye-drops-e21",
+    "genericNameAndForm": "Brimonidine and timolol eye drops.",
+    "strengthAndComposition": "Brimonidine tartrate 0.2% w/v and timolol 0.5% w/v as timolol maleate.",
+    "therapeuticCategory": "Combination glaucoma therapy",
+    "description": "Brimonidine and timolol lower intraocular pressure through complementary actions on aqueous humour dynamics. The combination is used when a single medicine provides insufficient pressure control. Cardiovascular and respiratory history matter because timolol is a beta blocker. The drops combine brimonidine tartrate 0.2% with timolol 0.5%. Pressure can remain elevated without obvious symptoms, making regular eye examinations important for assessing the response to treatment. The ophthalmic bottle has a narrow tip that allows the preparation to be dispensed in drops. The 1 × 5 mL dropper bottle comes with a patient information leaflet. Keeping the tip clear of the eye helps prevent contamination. Importers and distributors can request a quotation from Zeovus Health. Please include your preferred presentation and destination market.",
+    "availableVariants": "0.2% + 0.5% (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Brimonidine tartrate and timolol maleate",
+    "strengthAndDosageForm": "0.2% w/v + 0.5% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL dropper bottle",
+    "shelfLife": "21 months",
+    "storageConditions": "Keep in the outer carton to protect from light.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

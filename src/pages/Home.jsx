@@ -41,13 +41,16 @@ export default function Home({ bootstrap }) {
   const authorities = bootstrap?.qualityAuthorities || [];
   const articles = Array.isArray(newsList) ? newsList : [];
 
+  const settings = bootstrap?.settings || {};
+  const homeVideoPrimary = settings.home_hero_video_url || '/assets/editorial/zeovus-manufacturing.mp4';
+  const homeVideoSecondary = settings.home_hero_video_secondary_url || '/assets/editorial/zeovus-manufacturing.mp4#t=10';
+
   // Hero slides synced with the < • • • > blue dot carousel:
-  // Videos intentionally placed on 2 hero slides + 1 supply showcase banner (not every slide),
-  // with crisp photography on the alternating slides.
+  // Videos managed via Admin Settings (home_hero_video_url / home_hero_video_secondary_url).
   const heroSlides = [
     {
       type: 'video',
-      src: '/assets/editorial/zeovus-manufacturing.mp4',
+      src: homeVideoPrimary,
       poster: heroSec?.imageUrl || '/assets/editorial/hero-export-operations.jpg',
       alt: 'Zeovus Health pharmaceutical manufacturing and export operations in India',
     },
@@ -58,7 +61,7 @@ export default function Home({ bootstrap }) {
     },
     {
       type: 'video',
-      src: '/assets/editorial/zeovus-manufacturing.mp4#t=10',
+      src: homeVideoSecondary,
       poster: '/assets/editorial/facility-manufacturing.jpg',
       alt: 'WHO-GMP aligned pharmaceutical production line and packaging operations',
     },
@@ -253,10 +256,10 @@ export default function Home({ bootstrap }) {
         </div>
       </section>
 
-      {/* 4. AbbVie Full-Width Supply Showcase (Static editorial photography + Stepped Blue Grading) */}
+      {/* 4. Full-Width Supply Showcase (Static editorial photography + Stepped Blue Grading) */}
       {supplySec && (
-        <div className="px-3 sm:px-6 lg:px-8 py-8">
-          <section className="max-w-7xl mx-auto relative overflow-hidden rounded-tl-[32px] sm:rounded-tl-[44px] bg-zeovus-navy text-white min-h-[440px] flex items-center">
+        <div className="py-8">
+          <section className="w-full relative overflow-hidden bg-zeovus-navy text-white min-h-[440px] flex items-center">
             <img
               src={assetUrl(supplySec.imageUrl || '/assets/editorial/export-logistics.jpg')}
               alt="Pharmaceutical order fulfilment and international logistics"
@@ -265,9 +268,9 @@ export default function Home({ bootstrap }) {
             />
 
             <div className="absolute inset-0 banner-stepped-scrim pointer-events-none" aria-hidden="true" />
-            <div className="absolute inset-0 banner-stepped-bars pointer-events-none" aria-hidden="true" />
+            <div className="absolute inset-y-0 left-0 banner-stepped-bars pointer-events-none" aria-hidden="true" />
 
-            <div className="relative z-10 w-full px-6 sm:px-14 lg:px-20 py-16 sm:py-24">
+            <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
               <div className="max-w-2xl space-y-5">
                 <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-[-0.025em] leading-[1.12] text-white">
                   {supplySec.heading}
@@ -405,7 +408,65 @@ export default function Home({ bootstrap }) {
         </section>
       )}
 
-      {/* 7. Quality Standards & Regulatory Authorities (Clean box-free list on ice background) */}
+      {/* 7. Zeovus Group Impact & Sustainability Band */}
+      <section
+        aria-label="Zeovus Group sustainability and community commitments"
+        className="relative w-full overflow-hidden py-16 sm:py-24 lg:py-28"
+      >
+        <img
+          src={assetUrl('/assets/editorial/zeovus-impact-park.jpg')}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          className="absolute inset-0 w-full h-full object-cover object-center"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-zeovus-navy/10 pointer-events-none"
+        />
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7">
+            <article className="bg-white p-8 sm:p-10 shadow-[0_14px_38px_rgba(7,29,73,0.14)] flex flex-col justify-between min-h-[300px] sm:min-h-[330px]">
+              <p className="font-ui text-xs sm:text-[13px] font-bold uppercase tracking-[0.06em] text-zeovus-navy">
+                Net Zero Goals
+              </p>
+              <p className="font-display text-6xl sm:text-[72px] font-light tracking-[-0.03em] leading-none text-zeovus-blue-mid my-6">
+                2035
+              </p>
+              <p className="text-base sm:text-[17px] text-zeovus-navy leading-snug">
+                The Zeovus Group&rsquo;s target for net zero emissions.
+              </p>
+            </article>
+
+            <article className="bg-white p-8 sm:p-10 shadow-[0_14px_38px_rgba(7,29,73,0.14)] flex flex-col justify-between min-h-[300px] sm:min-h-[330px]">
+              <p className="font-ui text-xs sm:text-[13px] font-bold uppercase tracking-[0.06em] text-zeovus-navy">
+                Human Rights &amp; Equality
+              </p>
+              <p className="font-display text-4xl sm:text-[42px] font-normal tracking-[-0.02em] leading-[1.12] text-zeovus-navy my-6">
+                Equal opportunity
+              </p>
+              <p className="text-base sm:text-[17px] text-zeovus-navy leading-snug">
+                Fair treatment at work and across our supply chain.
+              </p>
+            </article>
+
+            <article className="bg-white p-8 sm:p-10 shadow-[0_14px_38px_rgba(7,29,73,0.14)] flex flex-col justify-between min-h-[300px] sm:min-h-[330px]">
+              <p className="font-ui text-xs sm:text-[13px] font-bold uppercase tracking-[0.06em] text-zeovus-navy">
+                Spark of Joy
+              </p>
+              <p className="font-display text-6xl sm:text-[72px] font-light tracking-[-0.03em] leading-none text-zeovus-blue-mid my-6">
+                1%
+              </p>
+              <p className="text-base sm:text-[17px] text-zeovus-navy leading-snug">
+                of Group profits pledged to support children&rsquo;s nutrition and education.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      {/* 8. Quality Standards & Regulatory Authorities (Clean box-free list on ice background) */}
       {qualitySec && (
         <section className="py-16 sm:py-20 bg-zeovus-surface border-t border-zeovus-border">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -436,16 +497,18 @@ export default function Home({ bootstrap }) {
                 <ul className="grid grid-cols-1 sm:grid-cols-2 divide-y divide-zeovus-border sm:gap-x-10">
                   {authorities.map((auth) => {
                     const fallbackSlug = auth.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-                    const logoSrc = assetUrl(auth.logoUrl || `/assets/authorities/${fallbackSlug}.svg`);
+                    const logoSrc = assetUrl(auth.logoUrl || `/assets/authorities/${fallbackSlug}.png`);
                     return (
-                      <li key={auth.id} className="py-4 border-b border-zeovus-border flex items-center gap-4">
-                        <img
-                          src={logoSrc}
-                          alt={`${auth.name} emblem`}
-                          width="52"
-                          height="52"
-                          className="w-12 h-12 shrink-0 object-contain"
-                        />
+                      <li key={auth.id} className="py-5 border-b border-zeovus-border flex items-center gap-5">
+                        <div className="w-16 h-16 sm:w-[76px] sm:h-[76px] shrink-0 flex items-center justify-center">
+                          <img
+                            src={logoSrc}
+                            alt={`${auth.name} official logo`}
+                            width="76"
+                            height="76"
+                            className="max-w-full max-h-full object-contain"
+                          />
+                        </div>
                         <div>
                           <span className="block text-base font-bold text-zeovus-navy">{auth.name}</span>
                           {auth.fullTitle && (

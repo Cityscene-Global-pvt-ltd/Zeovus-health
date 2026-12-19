@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E20",
+    "name": "Olopatadine 0.2% Eye Drops",
+    "slug": "olopatadine-0-2-percent-eye-drops-e20",
+    "genericNameAndForm": "Olopatadine eye drops.",
+    "strengthAndComposition": "Olopatadine 0.2% w/v.",
+    "therapeuticCategory": "Ophthalmic antiallergic",
+    "description": "Olopatadine helps relieve ocular itching associated with allergic conjunctivitis. It blocks histamine H1 receptors and reduces the release of inflammatory mediators from mast cells. This strength is one of several ophthalmic concentrations used for ocular allergy. Olopatadine is supplied as eye drops at a strength of 0.2%. The concentration describes the amount of medicine in the liquid, while the bottle size indicates the total volume supplied. The dropper bottle delivers the preparation to the eye without a separate applicator. Available dropper bottle sizes include 1 × 2.5 mL and 1 × 5 mL. The opening date helps users track the permitted period of use. Importers and distributors can request a quotation from Zeovus Health. Specify the destination and quantity required.",
+    "availableVariants": "0.2% w/v (1 × 2.5 mL and 1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Olopatadine hydrochloride",
+    "strengthAndDosageForm": "0.2% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 2.5 mL and 1 × 5 mL dropper bottles",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Allergy and antihistamines"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "allergy-and-antihistamines"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

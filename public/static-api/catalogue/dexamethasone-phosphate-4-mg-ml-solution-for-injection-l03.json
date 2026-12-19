@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L03",
+    "name": "Dexamethasone Phosphate 4 mg/mL Solution for Injection",
+    "slug": "dexamethasone-phosphate-4-mg-ml-solution-for-injection-l03",
+    "genericNameAndForm": "Dexamethasone phosphate solution for injection.",
+    "strengthAndComposition": "Dexamethasone sodium phosphate equivalent to 4 mg of dexamethasone phosphate per mL.",
+    "therapeuticCategory": "Systemic corticosteroid",
+    "description": "Dexamethasone is a long-acting corticosteroid used to control inflammation and immune responses. Its phosphate ester provides a water-soluble injectable form. A strength expressed as dexamethasone phosphate differs numerically from the corresponding quantity of dexamethasone base. Each millilitre supplies the equivalent of 4 mg of dexamethasone phosphate. The product label distinguishes the strength of the preparation from the volume of liquid in each individual container. The injectable presentation is supplied in a sealed container. The printed carton contains the 1 × 2 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "4 mg/mL (1 × 2 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Dexamethasone sodium phosphate",
+    "strengthAndDosageForm": "4 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 2 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C. Do not freeze.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Check whether the strength is expressed as phosphate or dexamethasone base.",
+    "therapeuticAreas": [
+      "Pain and inflammation",
+      "Immunology and transplantation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation",
+      "immunology-and-transplantation"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

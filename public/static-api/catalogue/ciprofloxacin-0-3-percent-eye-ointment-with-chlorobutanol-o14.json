@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O14",
+    "name": "Ciprofloxacin 0.3% Eye Ointment with Chlorobutanol",
+    "slug": "ciprofloxacin-0-3-percent-eye-ointment-with-chlorobutanol-o14",
+    "genericNameAndForm": "Ciprofloxacin eye ointment.",
+    "strengthAndComposition": "Ciprofloxacin 0.3% w/w with chlorobutanol 0.5% w/w as preservative.",
+    "therapeuticCategory": "Ophthalmic fluoroquinolone",
+    "description": "Ciprofloxacin acts against susceptible bacteria by inhibiting enzymes required for DNA replication. This ophthalmic ointment incorporates chlorobutanol as its preservative. The preservative system distinguishes it from other ciprofloxacin ointments with the same antibiotic concentration. Ciprofloxacin is present at a concentration of 0.3% by weight. Bacterial eye infections can resemble viral or allergic conditions, so the cause of redness matters when selecting therapy. The tube has a narrow nozzle designed for controlled application to the eye. The 1 × 5 g tube comes with a patient information leaflet. The nozzle should remain clear of the eye to reduce the risk of contamination. Contact Zeovus Health for branded or generic supply options. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "0.3% w/w (1 × 5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ciprofloxacin hydrochloride",
+    "strengthAndDosageForm": "0.3% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 g tube",
+    "shelfLife": "",
+    "storageConditions": "Keep the tube tightly capped in its original carton.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

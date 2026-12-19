@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L41",
+    "name": "Potassium Chloride 15% w/v (150 mg/mL) Concentrate for Solution for Infusion",
+    "slug": "potassium-chloride-15-percent-w-v-150-mg-ml-concentrate-for-solution-for-infusion-l41",
+    "genericNameAndForm": "Potassium chloride concentrate for solution for infusion.",
+    "strengthAndComposition": "Potassium chloride 15% w/v (150 mg/mL).",
+    "therapeuticCategory": "Concentrated electrolyte",
+    "description": "Potassium chloride concentrate provides potassium for correction of clinically significant deficiency when intravenous replacement is necessary. The concentrate is a high-risk medicine requiring controlled dilution and professional administration. Direct injection of undiluted potassium chloride can be fatal. The concentrate for solution for infusion contains 15% w/v (150 mg/mL) of potassium chloride. The concentrate is prepared for infusion according to the prescribing information, which defines compatibility and the permitted period of use. Only trained professionals should handle this concentrate in a setting equipped for clinical monitoring. The printed carton contains the 1 × 10 mL presentation and prescribing information. The labelled route and concentration guide selection at the point of care. Importers and distributors can request a quotation from Zeovus Health.",
+    "availableVariants": "15% w/v (150 mg/mL) (1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Potassium chloride",
+    "strengthAndDosageForm": "15% w/v (150 mg/mL) concentrate for solution for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 10 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "High-alert concentrate. Dilution is mandatory. Never inject undiluted.",
+    "therapeuticAreas": [
+      "Anaesthesia and critical care"
+    ],
+    "therapeuticAreaSlugs": [
+      "anaesthesia-and-critical-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

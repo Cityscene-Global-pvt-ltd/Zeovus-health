@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L32",
+    "name": "Piroxicam 20 mg/mL Solution for Injection",
+    "slug": "piroxicam-20-mg-ml-solution-for-injection-l32",
+    "genericNameAndForm": "Piroxicam solution for injection.",
+    "strengthAndComposition": "Piroxicam 20 mg/mL.",
+    "therapeuticCategory": "Nonsteroidal anti-inflammatory drug",
+    "description": "Piroxicam inhibits prostaglandin formation and reduces pain and inflammation. The intramuscular presentation is used only for selected indications where authorised. Gastrointestinal and skin reactions are particularly important considerations when choosing piroxicam among anti-inflammatory medicines. The solution for injection contains 20 mg/mL of piroxicam. The amount of medicine in the whole container depends on both the concentration of the liquid and the volume supplied. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 1 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "20 mg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Piroxicam",
+    "strengthAndDosageForm": "20 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

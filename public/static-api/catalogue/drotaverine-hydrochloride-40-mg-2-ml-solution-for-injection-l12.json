@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L12",
+    "name": "Drotaverine Hydrochloride 40 mg/2 mL Solution for Injection",
+    "slug": "drotaverine-hydrochloride-40-mg-2-ml-solution-for-injection-l12",
+    "genericNameAndForm": "Drotaverine hydrochloride solution for injection.",
+    "strengthAndComposition": "Drotaverine hydrochloride 40 mg/2 mL.",
+    "therapeuticCategory": "Smooth muscle antispasmodic",
+    "description": "Drotaverine relaxes smooth muscle through effects on phosphodiesterase activity. It is used for spasms involving the biliary, urinary or gastrointestinal tract in selected markets. Clinical assessment of the cause of pain guides the choice of an injectable antispasmodic. The solution for injection contains 40 mg/2 mL of drotaverine hydrochloride. The product label distinguishes the strength of the preparation from the volume of liquid in each individual container. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 2 mL presentation and prescribing information. The clinical team checks the label and container integrity before use. Zeovus Health welcomes enquiries for branded and generic supply. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "40 mg/2 mL (1 × 2 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Drotaverine hydrochloride",
+    "strengthAndDosageForm": "40 mg/2 mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 2 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Gastroenterology",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

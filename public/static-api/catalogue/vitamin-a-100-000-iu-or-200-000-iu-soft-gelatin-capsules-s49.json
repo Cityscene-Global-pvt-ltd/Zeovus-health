@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S49",
+    "name": "Vitamin A 100,000 IU or 200,000 IU Soft Gelatin Capsules",
+    "slug": "vitamin-a-100-000-iu-or-200-000-iu-soft-gelatin-capsules-s49",
+    "genericNameAndForm": "Vitamin A soft gelatin capsules.",
+    "strengthAndComposition": "100,000 IU or 200,000 IU of vitamin A per capsule.",
+    "therapeuticCategory": "Vitamin A preparation",
+    "description": "Vitamin A supports normal vision, immune function and maintenance of epithelial tissues. These high-strength preparations are used in supervised vitamin A supplementation programmes. Selection depends on the relevant public health protocol, age group and individual clinical circumstances. The soft gelatin capsules are available in strengths of 100,000 IU and 200,000 IU. The colour and pack markings of the selected product help programme teams distinguish the two high-strength presentations during distribution. The soft gelatin shell holds a measured quantity of the preparation. The 10 × 10 blister format keeps each capsule sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Contact Zeovus Health for branded or generic supply options. Please include your preferred presentation and destination market.",
+    "availableVariants": "100,000 IU or 200,000 IU (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Vitamin A",
+    "strengthAndDosageForm": "100,000 IU or 200,000 IU soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the outer carton to protect from light.",
+    "pharmacopoeialStandards": "BP, USP",
+    "primaryPackaging": "Blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Use only within an appropriate clinical or public health programme.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

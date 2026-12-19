@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y16",
+    "name": "Thymosin Alpha-1 1.6 mg Lyophilised Powder for Injection",
+    "slug": "thymosin-alpha-1-1-6-mg-lyophilised-powder-for-injection-y16",
+    "genericNameAndForm": "Thymosin alpha-1 lyophilised powder for injection.",
+    "strengthAndComposition": "1.6 mg of thymosin alpha-1 per vial.",
+    "therapeuticCategory": "Immunomodulatory peptide",
+    "description": "Thymosin alpha-1, also known as thymalfasin, is a synthetic peptide corresponding to a naturally occurring thymic peptide. It is marketed for selected specialist indications in certain countries. The freeze-dried presentation supplies the peptide as a measured quantity per vial. The preparation provides 1.6 mg of thymosin alpha-1 per vial. Refrigerated transport and temperature monitoring help maintain the labelled conditions from dispatch through receipt at the hospital pharmacy. The powder is supplied in a freeze-dried form for reconstitution before administration. A printed carton protects the vial and contains the prescribing information. The stated strength applies to the contents of the vial before reconstitution. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "1.6 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Thymalfasin",
+    "strengthAndDosageForm": "1.6 mg lyophilised powder for injection",
+    "routeOfAdministration": "Subcutaneous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Maintain the cold chain during transport. Reconstitute using the specified diluent.",
+    "therapeuticAreas": [
+      "Immunology and transplantation"
+    ],
+    "therapeuticAreaSlugs": [
+      "immunology-and-transplantation"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "N10",
+    "name": "Xylometazoline Hydrochloride 0.05% w/v Nasal Drops",
+    "slug": "xylometazoline-hydrochloride-0-05-percent-w-v-nasal-drops-n10",
+    "genericNameAndForm": "Xylometazoline hydrochloride nasal drops.",
+    "strengthAndComposition": "Xylometazoline hydrochloride 0.05% w/v.",
+    "therapeuticCategory": "Nasal decongestant",
+    "description": "Xylometazoline provides temporary relief of nasal congestion by narrowing blood vessels in the nasal mucosa. This lower concentration is used in age-specific presentations. The approved age range and duration limits are important because excessive use can worsen congestion. Xylometazoline hydrochloride is supplied as nasal drops at a strength of 0.05% w/v. The label identifies the intended age group and the maximum period of continuous use for the particular strength of nasal drops. The nasal applicator directs the preparation into the nasal passages. A printed carton holds the 1 × 10 mL bottle and patient leaflet. The protective cap helps keep the applicator clean between uses. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination and quantity required.",
+    "availableVariants": "0.05% w/v (1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Xylometazoline hydrochloride",
+    "strengthAndDosageForm": "0.05% w/v nasal drops",
+    "routeOfAdministration": "Intranasal",
+    "packSizes": "1 × 10 mL bottle",
+    "shelfLife": "36 months",
+    "storageConditions": "Protect from excessive heat.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Squeeze bottle with a nasal dropper tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the applicator clean. Do not share the bottle.",
+    "therapeuticAreas": [
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care"
+    ],
+    "dosageForm": "Nasal drops"
+  }
+}

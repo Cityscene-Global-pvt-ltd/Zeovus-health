@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D23",
+    "name": "Colistimethate Sodium 1 million IU Powder for Injection",
+    "slug": "colistimethate-sodium-1-million-iu-powder-for-injection-d23",
+    "genericNameAndForm": "Colistimethate sodium powder for injection.",
+    "strengthAndComposition": "1 million IU of colistimethate sodium per vial.",
+    "therapeuticCategory": "Polymyxin antibiotic",
+    "description": "Colistimethate sodium is converted to active colistin in the body. It is reserved for serious infections caused by certain susceptible Gram-negative organisms when treatment options are limited. International units and milligrams of colistin base activity are distinct expressions of potency. The preparation provides 1 million IU of colistimethate sodium per vial. The site of infection and the susceptibility of the organism help the prescriber determine whether this antibiotic is suitable. The dry presentation is intended for professional preparation before use. A printed carton protects the vial and contains the prescribing information. The strength refers to the entire vial before any diluent is added. Contact Zeovus Health for branded or generic supply options. Please include your preferred presentation and destination market.",
+    "availableVariants": "1 million IU (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Colistimethate sodium",
+    "strengthAndDosageForm": "1 million IU powder for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

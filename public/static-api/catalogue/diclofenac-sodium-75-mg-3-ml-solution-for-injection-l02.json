@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L02",
+    "name": "Diclofenac Sodium 75 mg/3 mL Solution for Injection",
+    "slug": "diclofenac-sodium-75-mg-3-ml-solution-for-injection-l02",
+    "genericNameAndForm": "Diclofenac sodium solution for injection.",
+    "strengthAndComposition": "Diclofenac sodium 75 mg/3 mL.",
+    "therapeuticCategory": "Nonsteroidal anti-inflammatory drug",
+    "description": "Diclofenac is an anti-inflammatory analgesic used for selected episodes of acute pain. It reduces prostaglandin production by inhibiting cyclooxygenase enzymes. The injectable presentation is intended for short-term use where the parenteral route is clinically appropriate. The solution for injection contains 75 mg/3 mL of diclofenac sodium. The amount of medicine in the whole container depends on both the concentration of the liquid and the volume supplied. The injectable presentation is supplied in a sealed container. The 10 × 3 mL presentation comes in a labelled outer carton. The container should remain sealed until the clinical team is ready to use it. Zeovus Health can quote for branded or generic presentations. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "75 mg/3 mL (10 × 3 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Diclofenac sodium",
+    "strengthAndDosageForm": "75 mg/3 mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "10 × 3 mL ampoules",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur., JP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

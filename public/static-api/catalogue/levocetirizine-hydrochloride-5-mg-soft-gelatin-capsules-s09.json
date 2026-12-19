@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S09",
+    "name": "Levocetirizine Hydrochloride 5 mg Soft Gelatin Capsules",
+    "slug": "levocetirizine-hydrochloride-5-mg-soft-gelatin-capsules-s09",
+    "genericNameAndForm": "Levocetirizine hydrochloride soft gelatin capsules.",
+    "strengthAndComposition": "5 mg of levocetirizine hydrochloride per capsule.",
+    "therapeuticCategory": "Antihistamine",
+    "description": "Levocetirizine relieves symptoms of allergic rhinitis, including sneezing and nasal itching. It is also used for itching and wheals associated with urticaria. The medicine acts by blocking histamine at peripheral H1 receptors. Each capsule contains 5 mg of levocetirizine hydrochloride. The medicine targets symptoms triggered by histamine release following exposure to allergens such as pollen or house dust mites. The soft gelatin shell encloses a premeasured fill for oral use. The 10 × 10 blister format keeps each capsule sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Pharmaceutical distributors, hospital procurement teams and importers can contact Zeovus Health for a branded or generic supply quotation. Include your destination country, pack preference and estimated order quantity.",
+    "availableVariants": "5 mg (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Levocetirizine hydrochloride",
+    "strengthAndDosageForm": "5 mg soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care",
+      "Dermatology"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care",
+      "dermatology"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

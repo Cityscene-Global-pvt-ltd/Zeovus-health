@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O05",
+    "name": "Ciprofloxacin 0.3% Eye Ointment with Benzalkonium Chloride",
+    "slug": "ciprofloxacin-0-3-percent-eye-ointment-with-benzalkonium-chloride-o05",
+    "genericNameAndForm": "Ciprofloxacin eye ointment.",
+    "strengthAndComposition": "Ciprofloxacin 0.3% w/w with benzalkonium chloride 0.01% w/w as preservative.",
+    "therapeuticCategory": "Ophthalmic fluoroquinolone",
+    "description": "Ciprofloxacin inhibits bacterial enzymes involved in DNA replication. It is used for selected susceptible infections of the outer eye. This presentation contains benzalkonium chloride as the preservative, a relevant distinction for patients with sensitivity to ophthalmic excipients. Ciprofloxacin is present at a concentration of 0.3% by weight. Bacterial eye infections can resemble viral or allergic conditions, so the cause of redness matters when selecting therapy. A narrow applicator tip allows the ointment to be dispensed from the tube directly onto the intended area. A printed carton holds the 1 × 3.5 g tube. The nozzle should remain clear of the eye to reduce the risk of contamination. Zeovus Health welcomes enquiries for branded and generic supply. Specify the order quantity.",
+    "availableVariants": "0.3% w/w (1 × 3.5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ciprofloxacin hydrochloride",
+    "strengthAndDosageForm": "0.3% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 3.5 g tube",
+    "shelfLife": "",
+    "storageConditions": "Keep the tube tightly capped in its original carton.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

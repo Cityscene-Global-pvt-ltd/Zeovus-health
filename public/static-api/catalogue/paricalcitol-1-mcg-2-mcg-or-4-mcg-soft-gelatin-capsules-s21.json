@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S21",
+    "name": "Paricalcitol 1 mcg, 2 mcg or 4 mcg Soft Gelatin Capsules",
+    "slug": "paricalcitol-1-mcg-2-mcg-or-4-mcg-soft-gelatin-capsules-s21",
+    "genericNameAndForm": "Paricalcitol soft gelatin capsules.",
+    "strengthAndComposition": "1 mcg, 2 mcg or 4 mcg of paricalcitol per capsule.",
+    "therapeuticCategory": "Vitamin D receptor activator",
+    "description": "Paricalcitol is used to manage secondary hyperparathyroidism associated with chronic kidney disease. It activates vitamin D receptors in the parathyroid glands, helping reduce parathyroid hormone production. Serum calcium, phosphate and parathyroid hormone levels guide treatment. The soft gelatin capsules are available in strengths of 1 mcg, 2 mcg and 4 mcg. The prescriber may review other sources of calcium and vitamin D when evaluating the suitability of this preparation. The soft gelatin shell encloses a premeasured fill for oral use. The 10 × 10 blister pack protects individual units until opening. The printed carton identifies the strength, batch and expiry date. Zeovus Health can quote for branded or generic presentations. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "1 mcg, 2 mcg or 4 mcg (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Paricalcitol",
+    "strengthAndDosageForm": "1 mcg, 2 mcg or 4 mcg soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nephrology",
+      "Endocrinology"
+    ],
+    "therapeuticAreaSlugs": [
+      "nephrology",
+      "endocrinology"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S15",
+    "name": "Omega-3, Folate, Zinc, Selenium and Iodine Soft Gelatin Capsules",
+    "slug": "omega-3-folate-zinc-selenium-and-iodine-soft-gelatin-capsules-s15",
+    "genericNameAndForm": "Omega-3, folate, zinc, selenium and iodine soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains DHA 60 mg, EPA 90 mg, folic acid 5 mg, pyridoxine hydrochloride 3 mg, zinc sulphate monohydrate 15 mg, selenium 60 mcg and iodine 50 mcg.",
+    "therapeuticCategory": "Omega-3 and micronutrient combination",
+    "description": "DHA and EPA are the two long-chain omega-3 fatty acids in this formulation. Folic acid and vitamin B6 contribute to homocysteine metabolism. Iodine supports thyroid hormone production, while selenium is a component of several antioxidant enzymes. Each capsule contains 60 mg of DHA and 90 mg of EPA, together with 5 mg of folic acid. The individual nutrient amounts on the label make it possible to check for overlap with other supplements already in use. The 10 × 1 × 10 blister format keeps each capsule sealed until use. The outer carton displays the strength and the number of units supplied. Zeovus Health welcomes enquiries for branded and generic supply. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "DHA, EPA, folic acid, pyridoxine hydrochloride, zinc sulphate monohydrate, selenium dioxide monohydrate and potassium iodide",
+    "strengthAndDosageForm": "Soft gelatin capsules containing DHA 60 mg, EPA 90 mg, folic acid 5 mg, pyridoxine hydrochloride 3 mg, zinc sulphate monohydrate 15 mg, selenium 60 mcg and iodine 50 mcg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 1 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP, USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

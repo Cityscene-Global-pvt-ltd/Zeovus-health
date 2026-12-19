@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T35",
+    "name": "Ofloxacin 200 mg Tablets",
+    "slug": "ofloxacin-200-mg-tablets-t35",
+    "genericNameAndForm": "Ofloxacin tablets.",
+    "strengthAndComposition": "200 mg or 400 mg of ofloxacin per tablet.",
+    "therapeuticCategory": "Fluoroquinolone antibiotic",
+    "description": "Ofloxacin acts on bacterial enzymes needed for DNA replication. It is reserved for selected susceptible infections when other commonly recommended antibacterial medicines are inappropriate. The possibility of serious tendon, nerve and other adverse reactions influences prescribing decisions. The tablets are available in strengths of 200 mg and 400 mg. Culture and susceptibility results can help the treating team decide whether to continue treatment or choose a more targeted antibiotic. The tablet is supplied ready for oral administration in the strength shown on the pack. Each tablet is sealed separately in a 1 × 10 blister pack. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health can quote for branded or generic presentations. Include your preferred pack size.",
+    "availableVariants": "200 mg or 400 mg (1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ofloxacin",
+    "strengthAndDosageForm": "200 mg or 400 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 blister pack",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

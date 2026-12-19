@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L07",
+    "name": "Amikacin 250 mg/mL Solution for Injection",
+    "slug": "amikacin-250-mg-ml-solution-for-injection-l07",
+    "genericNameAndForm": "Amikacin solution for injection.",
+    "strengthAndComposition": "Amikacin 250 mg/mL.",
+    "therapeuticCategory": "Aminoglycoside antibiotic",
+    "description": "Amikacin treats serious infections caused by susceptible bacteria, including certain Gram-negative organisms. It interferes with bacterial protein synthesis. Kidney function, hearing and serum concentrations may need monitoring because aminoglycosides can cause renal and auditory toxicity. The solution for injection contains 250 mg/mL of amikacin. A 2 mL fill at this concentration supplies 500 mg of amikacin, while a 4 mL fill contains 1000 mg. The liquid is intended for administration by trained healthcare professionals. The primary container and outer carton identify the medicine and its strength. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "250 mg/mL (1 × 2 mL and 1 × 4 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amikacin sulphate",
+    "strengthAndDosageForm": "250 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 2 mL and 1 × 4 mL ampoules",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

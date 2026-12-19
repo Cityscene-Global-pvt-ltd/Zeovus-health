@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T13",
+    "name": "Diclofenac Sodium 50 mg Tablets",
+    "slug": "diclofenac-sodium-50-mg-tablets-t13",
+    "genericNameAndForm": "Diclofenac sodium tablets.",
+    "strengthAndComposition": "25 mg or 50 mg of diclofenac sodium per tablet.",
+    "therapeuticCategory": "Nonsteroidal anti-inflammatory drug",
+    "description": "Diclofenac relieves pain and inflammation in conditions affecting joints and soft tissues. It inhibits cyclooxygenase enzymes involved in prostaglandin production. Cardiovascular, gastrointestinal and kidney risks influence whether oral diclofenac is appropriate for an individual patient. The tablets are available in strengths of 25 mg and 50 mg. The sodium salt and the release characteristics are important when comparing tablets with other oral forms of diclofenac. The tablet provides a measured oral unit without the need to prepare a liquid. Blister pack options include 1 × 10 and 2 × 10. The printed carton identifies the strength, batch and expiry date. Importers and distributors can request a quotation from Zeovus Health. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "25 mg or 50 mg (1 × 10 and 2 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Diclofenac sodium",
+    "strengthAndDosageForm": "25 mg or 50 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 2 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur., JP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

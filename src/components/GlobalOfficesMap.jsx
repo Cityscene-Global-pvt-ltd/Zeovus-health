@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Phone, MapPin, User } from 'lucide-react';
+import { assetUrl } from '../utils/url';
 
 const OFFICES = [
   {
@@ -13,10 +14,10 @@ const OFFICES = [
       'Royal Palms Estate, Aarey Milk Colony',
       'Goregaon (East), Mumbai - 400065, India',
     ],
-    // India pin position on the SVG map (0-1000 x 0-500 viewBox)
-    pinX: 695,
-    pinY: 222,
-    backdrop: 'from-[#071D49] via-[#13325C] to-[#473024]',
+    // Exact Natural Earth Equirectangular projection for Mumbai (72.88E, 19.08N)
+    pinX: 693.9,
+    pinY: 213.3,
+    backdrop: 'from-[#071D49] via-[#00356B] to-[#004C97]',
     landmarkLabel: 'Mumbai Headquarters',
   },
   {
@@ -30,9 +31,10 @@ const OFFICES = [
       'Tampa, Florida 33626',
       'USA',
     ],
-    pinX: 245,
-    pinY: 190,
-    backdrop: 'from-[#071D49] via-[#00356B] to-[#004C97]',
+    // Exact Natural Earth Equirectangular projection for Tampa (82.46W, 27.95N)
+    pinX: 250.1,
+    pinY: 184.2,
+    backdrop: 'from-[#071D49] via-[#00356B] to-[#0066CC]',
     landmarkLabel: 'North America Desk',
   },
   {
@@ -46,9 +48,10 @@ const OFFICES = [
       'Doha',
       'Qatar',
     ],
-    pinX: 608,
-    pinY: 205,
-    backdrop: 'from-[#071D49] via-[#2B3E5A] to-[#5F4131]',
+    // Exact Natural Earth Equirectangular projection for Doha (51.53E, 25.29N)
+    pinX: 632.9,
+    pinY: 192.9,
+    backdrop: 'from-[#071D49] via-[#0B3B75] to-[#0057A8]',
     landmarkLabel: 'Middle East Desk',
   },
 ];
@@ -61,14 +64,14 @@ export default function GlobalOfficesMap() {
     <section
       id="global-offices"
       aria-labelledby="global-offices-heading"
-      className="py-16 sm:py-20 bg-[#FBF9F6] border-b border-zeovus-border"
+      className="py-16 sm:py-20 bg-zeovus-surface border-b border-zeovus-border"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header & Office Pill Selector */}
         <div className="text-center max-w-2xl mx-auto space-y-3 mb-10">
           <h2
             id="global-offices-heading"
-            className="text-3xl sm:text-4xl font-bold tracking-[-0.025em] text-zeovus-brown-dark"
+            className="text-3xl sm:text-4xl font-bold tracking-[-0.025em] text-zeovus-navy"
           >
             Global Offices
           </h2>
@@ -92,8 +95,8 @@ export default function GlobalOfficesMap() {
                   onClick={() => setSelectedId(office.id)}
                   className={`px-5 py-2 rounded-full text-xs sm:text-sm font-ui font-semibold border transition-colors ${
                     isSelected
-                      ? 'bg-zeovus-brown text-white border-zeovus-brown shadow-sm'
-                      : 'bg-white text-zeovus-navy border-zeovus-border hover:border-zeovus-brown hover:text-zeovus-brown'
+                      ? 'bg-zeovus-blue text-white border-zeovus-blue shadow-sm'
+                      : 'bg-white text-zeovus-navy border-zeovus-border hover:border-zeovus-blue hover:text-zeovus-blue'
                   }`}
                 >
                   {office.country}
@@ -103,92 +106,79 @@ export default function GlobalOfficesMap() {
           </div>
         </div>
 
-        {/* Map + Office Detail Card (matching zeovus.com/contact) */}
+        {/* Map + Office Detail Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          {/* Interactive World Map */}
+          {/* Interactive Natural Earth World Map in Zeovus Blue Shades */}
           <div className="lg:col-span-8 relative">
-            <svg
-              viewBox="0 0 1000 480"
-              role="img"
-              aria-label="World map highlighting Zeovus global offices in USA, Qatar, and India"
-              className="w-full h-auto select-none"
-            >
-              {/* Stylized Continent Silhouettes in Brand Brown (#5F4131) */}
-              <g fill="#5F4131" fillOpacity="0.92" stroke="#FBF9F6" strokeWidth="1.2">
-                {/* North & Central America */}
-                <path d="M88,88 L152,62 L238,58 L302,82 L318,118 L280,154 L268,188 L235,208 L208,236 L192,262 L176,258 L162,232 L134,194 L108,162 L74,132 Z" />
-                {/* Greenland */}
-                <path d="M332,38 L398,32 L416,66 L364,88 L334,70 Z" />
-                {/* South America */}
-                <path d="M236,268 L282,272 L322,306 L312,358 L284,412 L254,446 L238,440 L236,392 L222,344 L224,296 Z" />
-                {/* Europe */}
-                <path d="M446,138 L472,108 L518,90 L578,94 L592,126 L562,150 L516,158 L468,162 L444,154 Z" />
-                {/* Africa */}
-                <path d="M446,178 L508,172 L560,188 L592,236 L582,296 L546,356 L516,390 L492,386 L478,324 L452,272 L434,224 Z" />
-                {/* Middle East / Arabian Peninsula */}
-                <path d="M562,178 L612,176 L632,204 L616,236 L582,228 L562,204 Z" />
-                {/* Asia / CIS / India / SE Asia */}
-                <path d="M578,86 L678,68 L792,76 L878,108 L896,152 L858,188 L814,202 L790,234 L758,242 L732,216 L706,248 L688,248 L674,212 L636,204 L594,168 L576,126 Z" />
-                {/* Japan / East Asian Islands */}
-                <path d="M870,152 L886,144 L890,174 L874,186 Z" />
-                {/* Indonesia / Archipelago */}
-                <path d="M768,266 L816,272 L846,282 L812,294 L772,282 Z" />
-                {/* Australia */}
-                <path d="M776,322 L844,312 L886,342 L878,392 L826,406 L782,384 L768,354 Z" />
-              </g>
-
-              {/* Clickable Office Pins */}
-              {OFFICES.map((office) => {
-                const isSelected = office.id === activeOffice.id;
-                return (
-                  <g
-                    key={office.id}
-                    transform={`translate(${office.pinX}, ${office.pinY})`}
-                    onClick={() => setSelectedId(office.id)}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        setSelectedId(office.id);
-                      }
-                    }}
-                    role="button"
-                    tabIndex={0}
-                    aria-label={`View ${office.title}`}
-                    className="cursor-pointer focus:outline-none"
-                  >
-                    {isSelected && (
-                      <circle r="18" fill="#8CC63F" fillOpacity="0.28">
-                        <animate attributeName="r" values="14;22;14" dur="2s" repeatCount="indefinite" />
-                      </circle>
-                    )}
-                    <circle
-                      r={isSelected ? 12 : 9}
-                      fill={isSelected ? '#8CC63F' : '#A6C752'}
-                      stroke="#FFFFFF"
-                      strokeWidth="2.5"
-                    />
-                    <path
-                      d="M-4,-1 L0,3.5 L5,-3"
-                      fill="none"
-                      stroke="#071D49"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                    <text
-                      y={24}
-                      textAnchor="middle"
-                      fontFamily="Poppins, Inter, sans-serif"
-                      fontSize="12"
-                      fontWeight={isSelected ? '700' : '600'}
-                      fill="#071D49"
+            <div className="relative w-full aspect-[1000/460] select-none">
+              <img
+                src={assetUrl('/assets/world-map-blue.svg')}
+                alt=""
+                aria-hidden="true"
+                className="w-full h-full object-contain pointer-events-none"
+              />
+              <svg
+                viewBox="0 0 1000 460"
+                role="img"
+                aria-label="World map highlighting Zeovus global offices in USA, Qatar, and India"
+                className="absolute inset-0 w-full h-full"
+              >
+                {/* Clickable Office Pins */}
+                {OFFICES.map((office) => {
+                  const isSelected = office.id === activeOffice.id;
+                  return (
+                    <g
+                      key={office.id}
+                      transform={`translate(${office.pinX}, ${office.pinY})`}
+                      onClick={() => setSelectedId(office.id)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          setSelectedId(office.id);
+                        }
+                      }}
+                      role="button"
+                      tabIndex={0}
+                      aria-label={`View ${office.title}`}
+                      className="cursor-pointer focus:outline-none"
                     >
-                      {office.country}
-                    </text>
-                  </g>
-                );
-              })}
-            </svg>
+                      {isSelected && (
+                        <circle r="20" fill="#3898EC" fillOpacity="0.34">
+                          <animate attributeName="r" values="14;24;14" dur="2s" repeatCount="indefinite" />
+                        </circle>
+                      )}
+                      <circle
+                        r={isSelected ? 12 : 9}
+                        fill={isSelected ? '#3898EC' : '#60B0F4'}
+                        stroke="#FFFFFF"
+                        strokeWidth="2.5"
+                      />
+                      <path
+                        d="M-3.5,-0.5 L-0.5,3 L4.5,-2.8"
+                        fill="none"
+                        stroke="#071D49"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                      <text
+                        y={25}
+                        textAnchor="middle"
+                        fontFamily="Poppins, Inter, sans-serif"
+                        fontSize="12"
+                        fontWeight={isSelected ? '700' : '600'}
+                        fill="#071D49"
+                        stroke="#F4F7FB"
+                        strokeWidth="3.5"
+                        paintOrder="stroke"
+                      >
+                        {office.country}
+                      </text>
+                    </g>
+                  );
+                })}
+              </svg>
+            </div>
           </div>
 
           {/* Right: Atmospheric Dark Landmark Office Card */}

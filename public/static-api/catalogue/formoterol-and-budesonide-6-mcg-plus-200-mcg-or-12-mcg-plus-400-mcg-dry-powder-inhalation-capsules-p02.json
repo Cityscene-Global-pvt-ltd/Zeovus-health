@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "P02",
+    "name": "Formoterol and Budesonide 6 mcg + 200 mcg or 12 mcg + 400 mcg Dry Powder Inhalation Capsules",
+    "slug": "formoterol-and-budesonide-6-mcg-plus-200-mcg-or-12-mcg-plus-400-mcg-dry-powder-inhalation-capsules-p02",
+    "genericNameAndForm": "Formoterol and budesonide dry powder inhalation capsules.",
+    "strengthAndComposition": "Formoterol and budesonide 6 mcg + 200 mcg or 12 mcg + 400 mcg per inhalation capsule.",
+    "therapeuticCategory": "Long-acting bronchodilator and inhaled corticosteroid",
+    "description": "Budesonide helps control airway inflammation while formoterol provides sustained bronchodilation. The combination is used for maintenance treatment of asthma and selected patients with chronic obstructive pulmonary disease. The two strengths provide proportional amounts of both ingredients. Each capsule provides 6 mcg + 200 mcg or 12 mcg + 400 mcg for use with a compatible dry powder inhaler. The higher-strength presentation doubles both the budesonide and formoterol content while preserving the same proportion between the two medicines. The 1 × 30 pack contains inhalation capsules in a tightly closed HDPE bottle. A tight closure helps protect the powder from atmospheric moisture. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination market and expected order volume.",
+    "availableVariants": "6 mcg + 200 mcg or 12 mcg + 400 mcg (1 × 30)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Formoterol fumarate dihydrate and budesonide",
+    "strengthAndDosageForm": "6 mcg + 200 mcg or 12 mcg + 400 mcg dry powder inhalation capsules",
+    "routeOfAdministration": "Oral inhalation",
+    "packSizes": "1 × 30 inhalation capsules per bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed and protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "HDPE bottle with a tightly fitting closure.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Use only with the compatible inhaler. Never swallow the capsules.",
+    "therapeuticAreas": [
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

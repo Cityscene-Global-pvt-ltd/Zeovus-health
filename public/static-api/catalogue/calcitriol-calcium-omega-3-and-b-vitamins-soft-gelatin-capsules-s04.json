@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S04",
+    "name": "Calcitriol, Calcium, Omega-3 and B Vitamins Soft Gelatin Capsules",
+    "slug": "calcitriol-calcium-omega-3-and-b-vitamins-soft-gelatin-capsules-s04",
+    "genericNameAndForm": "Calcitriol, calcium, omega-3 and B vitamins soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains calcitriol 0.25 mcg, calcium carbonate 500 mg, methylcobalamin 1500 mcg, folic acid 400 mcg, EPA 180 mg, DHA 120 mg and boron 1.5 mg as disodium tetraborate.",
+    "therapeuticCategory": "Active vitamin D and mineral combination",
+    "description": "Calcitriol regulates calcium absorption and calcium carbonate supplies the mineral component. Two omega-3 fatty acids, EPA and DHA, accompany methylcobalamin, folic acid and boron. The presence of active vitamin D makes clinical supervision important. Each capsule supplies 180 mg of EPA and 120 mg of DHA, alongside calcium and calcitriol. The prescriber may review other sources of calcium and vitamin D when evaluating the suitability of this preparation. The soft gelatin shell encloses a premeasured fill for oral use. The 10 × 1 × 10 blister pack protects individual units until opening. The outer carton displays the strength and the number of units supplied. Contact Zeovus Health for branded or generic supply options. Please include the required quantity and destination.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Calcitriol, calcium carbonate, methylcobalamin, folic acid, EPA, DHA and disodium tetraborate",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Calcitriol 0.25 mcg, calcium carbonate 500 mg, methylcobalamin 1500 mcg, folic acid 400 mcg, EPA 180 mg, DHA 120 mg and boron 1.5 mg as disodium tetraborate",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 1 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

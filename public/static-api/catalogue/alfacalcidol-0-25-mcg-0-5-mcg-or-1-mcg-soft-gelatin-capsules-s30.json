@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S30",
+    "name": "Alfacalcidol 0.25 mcg, 0.5 mcg or 1 mcg Soft Gelatin Capsules",
+    "slug": "alfacalcidol-0-25-mcg-0-5-mcg-or-1-mcg-soft-gelatin-capsules-s30",
+    "genericNameAndForm": "Alfacalcidol soft gelatin capsules.",
+    "strengthAndComposition": "0.25 mcg, 0.5 mcg or 1 mcg of alfacalcidol per capsule.",
+    "therapeuticCategory": "Vitamin D analogue",
+    "description": "Alfacalcidol is converted in the liver to the active form of vitamin D. It is used in selected disorders of calcium and phosphate metabolism, including renal bone disease. Clinical monitoring helps detect excessive calcium levels during treatment. The soft gelatin capsules are available in strengths of 0.25 mcg, 0.5 mcg and 1 mcg. The prescriber may review other sources of calcium and vitamin D when evaluating the suitability of this preparation. The soft gelatin shell holds a measured quantity of the preparation. The 10 × 10 blister format keeps each capsule sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health can quote for branded or generic presentations. Please include the required quantity and destination.",
+    "availableVariants": "0.25 mcg, 0.5 mcg or 1 mcg (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Alfacalcidol",
+    "strengthAndDosageForm": "0.25 mcg, 0.5 mcg or 1 mcg soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Diabetes and metabolic health",
+      "Nephrology"
+    ],
+    "therapeuticAreaSlugs": [
+      "diabetes-and-metabolic-health",
+      "nephrology"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

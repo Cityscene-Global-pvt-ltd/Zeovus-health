@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L27",
+    "name": "Noradrenaline 1 mg/mL Concentrate for Solution for Infusion",
+    "slug": "noradrenaline-1-mg-ml-concentrate-for-solution-for-infusion-l27",
+    "genericNameAndForm": "Noradrenaline concentrate for solution for infusion.",
+    "strengthAndComposition": "Noradrenaline 1 mg/mL.",
+    "therapeuticCategory": "Vasopressor",
+    "description": "Noradrenaline, also known as norepinephrine, increases vascular tone through adrenergic receptor stimulation. It is used to support blood pressure in severe acute hypotension. The stated strength is expressed as noradrenaline base, an important distinction when comparing salt-labelled preparations. The concentrate for solution for infusion contains 1 mg/mL of noradrenaline. The concentrate is prepared for infusion according to the prescribing information, which defines compatibility and the permitted period of use. The label identifies the intended route of administration. The outer carton carries the batch number and expiry date. The container should remain sealed until the clinical team is ready to use it. Zeovus Health welcomes enquiries for branded and generic supply. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "1 mg/mL (1 × 4 mL and 1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Noradrenaline tartrate",
+    "strengthAndDosageForm": "1 mg/mL concentrate for solution for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 4 mL and 1 × 10 mL ampoules",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For professional dilution and infusion according to the prescribing information.",
+    "therapeuticAreas": [
+      "Anaesthesia and critical care",
+      "Cardiovascular care"
+    ],
+    "therapeuticAreaSlugs": [
+      "anaesthesia-and-critical-care",
+      "cardiovascular-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

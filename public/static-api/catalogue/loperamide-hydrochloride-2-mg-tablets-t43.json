@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T43",
+    "name": "Loperamide Hydrochloride 2 mg Tablets",
+    "slug": "loperamide-hydrochloride-2-mg-tablets-t43",
+    "genericNameAndForm": "Loperamide hydrochloride tablets.",
+    "strengthAndComposition": "2 mg of loperamide hydrochloride per tablet.",
+    "therapeuticCategory": "Antidiarrhoeal",
+    "description": "Loperamide slows intestinal movement and helps reduce the frequency of loose stools in selected cases of diarrhoea. Fluid and electrolyte replacement remains important. Fever, blood in the stool or suspected invasive infection warrant clinical assessment before use. Each tablet contains 2 mg of loperamide hydrochloride. The medicine controls symptoms while the cause of the diarrhoea and the need for additional treatment are assessed separately. The tablet is supplied ready for oral administration in the strength shown on the pack. The blister presentations include 1 × 6 and 1 × 10 packs. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "2 mg (1 × 6 and 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Loperamide hydrochloride",
+    "strengthAndDosageForm": "2 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 6 and 1 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Gastroenterology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

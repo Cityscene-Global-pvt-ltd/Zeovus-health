@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "V03",
+    "name": "Clindamycin, Clotrimazole and Tinidazole 100 mg + 200 mg + 100 mg Soft Vaginal Capsules",
+    "slug": "clindamycin-clotrimazole-and-tinidazole-100-mg-plus-200-mg-plus-100-mg-soft-vaginal-capsules-v03",
+    "genericNameAndForm": "Clindamycin, clotrimazole and tinidazole soft vaginal capsules.",
+    "strengthAndComposition": "Clindamycin 100 mg, clotrimazole 200 mg and tinidazole 100 mg per capsule.",
+    "therapeuticCategory": "Vaginal anti-infective",
+    "description": "Clindamycin acts against susceptible bacteria and clotrimazole targets yeasts. Tinidazole contributes activity against certain anaerobes and protozoa. Selection of this local combination depends on the cause of the vaginal symptoms and the approved indications in each market. Each vaginal capsule contains clindamycin 100 mg, clotrimazole 200 mg and tinidazole 100 mg. Symptoms of different vaginal infections can overlap, making the clinical diagnosis important before a combination treatment is selected. The soft gelatin shell encloses the fill for local release after vaginal insertion. The 10 × 1 × 10 blister format keeps each vaginal capsule sealed until use. The sealed blister protects each capsule until it is needed. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination market.",
+    "availableVariants": "100 mg + 200 mg + 100 mg (10 × 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Clindamycin phosphate, clotrimazole and tinidazole",
+    "strengthAndDosageForm": "100 mg + 200 mg + 100 mg soft vaginal capsules",
+    "routeOfAdministration": "Intravaginal",
+    "packSizes": "10 × 1 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed vaginal capsule blister packs.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "For vaginal use only. Do not swallow.",
+    "therapeuticAreas": [
+      "Women’s health",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "womens-health",
+      "anti-infectives"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

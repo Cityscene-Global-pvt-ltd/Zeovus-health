@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "H03",
+    "name": "Pantoprazole and Domperidone 40 mg + 10 mg Hard Capsules",
+    "slug": "pantoprazole-and-domperidone-40-mg-plus-10-mg-hard-capsules-h03",
+    "genericNameAndForm": "Pantoprazole and domperidone hard capsules.",
+    "strengthAndComposition": "Pantoprazole 40 mg and domperidone 10 mg per capsule.",
+    "therapeuticCategory": "Acid suppressant and prokinetic",
+    "description": "Pantoprazole suppresses stomach acid secretion by inhibiting the gastric proton pump. Domperidone acts at dopamine receptors involved in nausea and gastrointestinal motility. Its potential effects on heart rhythm require consideration when selecting patients for the combination. Each capsule contains pantoprazole 40 mg and domperidone 10 mg. The 10 mg domperidone content distinguishes this presentation from capsules formulated with a higher quantity of sustained-release domperidone. The oral capsule provides a measured quantity without the need to prepare a liquid. The 1 × 10 blister pack protects individual units until opening. The outer carton displays the strength and the number of units supplied. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "40 mg + 10 mg (1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Pantoprazole sodium sesquihydrate and domperidone",
+    "strengthAndDosageForm": "40 mg + 10 mg hard capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 blister pack",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid opening or altering capsules unless directed in the patient leaflet.",
+    "therapeuticAreas": [
+      "Gastroenterology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

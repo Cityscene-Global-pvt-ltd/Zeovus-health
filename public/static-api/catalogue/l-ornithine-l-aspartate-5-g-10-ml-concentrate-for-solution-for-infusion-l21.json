@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L21",
+    "name": "L-Ornithine L-Aspartate 5 g/10 mL Concentrate for Solution for Infusion",
+    "slug": "l-ornithine-l-aspartate-5-g-10-ml-concentrate-for-solution-for-infusion-l21",
+    "genericNameAndForm": "L-ornithine L-aspartate concentrate for solution for infusion.",
+    "strengthAndComposition": "L-ornithine L-aspartate 5 g/10 mL.",
+    "therapeuticCategory": "Ammonia-lowering agent",
+    "description": "L-ornithine L-aspartate provides two amino acids involved in ammonia metabolism. It is used in selected patients with hepatic encephalopathy where locally authorised. The concentrate is intended for intravenous infusion under clinical supervision as part of liver disease management. The concentrate for solution for infusion contains 5 g/10 mL of L-ornithine L-aspartate. The concentrate is prepared for infusion according to the prescribing information, which defines compatibility and the permitted period of use. The injectable presentation is supplied in a sealed container. The 1 × 10 mL presentation comes in a labelled outer carton. The container should remain sealed until the clinical team is ready to use it. Zeovus Health welcomes enquiries for branded and generic supply. Include your preferred pack size.",
+    "availableVariants": "5 g/10 mL (1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "L-ornithine L-aspartate",
+    "strengthAndDosageForm": "5 g/10 mL concentrate for solution for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 10 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For professional dilution and infusion according to the prescribing information.",
+    "therapeuticAreas": [
+      "Gastroenterology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

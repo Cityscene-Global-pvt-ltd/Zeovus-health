@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y21",
+    "name": "Vecuronium Bromide 10 mg Lyophilised Powder for Injection",
+    "slug": "vecuronium-bromide-10-mg-lyophilised-powder-for-injection-y21",
+    "genericNameAndForm": "Vecuronium bromide lyophilised powder for injection.",
+    "strengthAndComposition": "10 mg of vecuronium bromide per vial.",
+    "therapeuticCategory": "Non-depolarising neuromuscular blocker",
+    "description": "Vecuronium provides skeletal muscle relaxation during general anaesthesia. It acts at the neuromuscular junction and has no analgesic or sedative effect. Administration requires trained anaesthesia personnel, assisted ventilation and appropriate monitoring of neuromuscular recovery. The preparation provides 10 mg of vecuronium bromide per vial. Distinct labelling and separate storage help clinical teams prevent accidental selection of a neuromuscular blocker during routine medicine preparation. The powder is freeze-dried and sealed in a vial. The labelled vial is packed in a printed carton with prescribing information. The final concentration depends on the preparation instructions for the selected product. Pharmaceutical distributors, hospital procurement teams and importers can contact Zeovus Health for a branded or generic supply quotation. Specify the destination and quantity required.",
+    "availableVariants": "10 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Vecuronium bromide",
+    "strengthAndDosageForm": "10 mg lyophilised powder for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Paralysing agent. Separate from routine medicines and restrict access to trained staff.",
+    "therapeuticAreas": [
+      "Anaesthesia and critical care"
+    ],
+    "therapeuticAreaSlugs": [
+      "anaesthesia-and-critical-care"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

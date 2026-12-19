@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O04",
+    "name": "Sodium Chloride 6% Eye Ointment",
+    "slug": "sodium-chloride-6-percent-eye-ointment-o04",
+    "genericNameAndForm": "Sodium chloride eye ointment.",
+    "strengthAndComposition": "Sodium chloride 6% w/w.",
+    "therapeuticCategory": "Hypertonic ophthalmic preparation",
+    "description": "Hypertonic sodium chloride promotes movement of excess water out of the cornea by creating an osmotic gradient. It is used for temporary relief of symptoms associated with corneal oedema. The underlying cause of swelling requires ophthalmic assessment. Sodium chloride is supplied as an eye ointment at a strength of 6%. The weight shown on the tube refers to the whole preparation, including the base in which the active ingredient is dispersed. The tube has a narrow nozzle designed for controlled application to the eye. The 1 × 5 g tube comes with a patient information leaflet. The nozzle should remain clean and capped between applications. Contact Zeovus Health for branded or generic supply options. Specify the destination and quantity required.",
+    "availableVariants": "6% w/w (1 × 5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Sodium chloride",
+    "strengthAndDosageForm": "6% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 g tube",
+    "shelfLife": "",
+    "storageConditions": "Keep the tube tightly capped in its original carton.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

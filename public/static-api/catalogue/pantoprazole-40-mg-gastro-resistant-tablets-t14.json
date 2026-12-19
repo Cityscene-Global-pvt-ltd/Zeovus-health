@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T14",
+    "name": "Pantoprazole 40 mg Gastro-Resistant Tablets",
+    "slug": "pantoprazole-40-mg-gastro-resistant-tablets-t14",
+    "genericNameAndForm": "Pantoprazole gastro-resistant tablets.",
+    "strengthAndComposition": "20 mg or 40 mg of pantoprazole per tablet.",
+    "therapeuticCategory": "Proton pump inhibitor",
+    "description": "Pantoprazole suppresses gastric acid secretion and is used in reflux disease and other acid-related disorders. The gastro-resistant coating protects the medicine during passage through the stomach. The active ingredient is released after the tablet reaches the intestine. The gastro-resistant tablets are available in strengths of 20 mg and 40 mg. The delayed release allows the active ingredient to reach the small intestine, where it becomes available for absorption. The tablet should remain intact during administration to preserve its protective coating. The blister presentations include 1 × 14 and 2 × 14 packs. The printed carton identifies the strength, batch and expiry date. Zeovus Health can quote for branded or generic presentations. Please specify the destination market and expected order volume.",
+    "availableVariants": "20 mg or 40 mg (1 × 14 and 2 × 14)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Pantoprazole sodium sesquihydrate",
+    "strengthAndDosageForm": "20 mg or 40 mg gastro-resistant tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 14 and 2 × 14 blister packs",
+    "shelfLife": "60 months",
+    "storageConditions": "Keep in the original packaging to protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Swallow whole to preserve the gastro-resistant coating.",
+    "therapeuticAreas": [
+      "Gastroenterology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

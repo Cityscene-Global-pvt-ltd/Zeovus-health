@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L19",
+    "name": "Levetiracetam 100 mg/mL Concentrate for Solution for Infusion",
+    "slug": "levetiracetam-100-mg-ml-concentrate-for-solution-for-infusion-l19",
+    "genericNameAndForm": "Levetiracetam concentrate for solution for infusion.",
+    "strengthAndComposition": "Levetiracetam 100 mg/mL.",
+    "therapeuticCategory": "Antiseizure medicine",
+    "description": "Levetiracetam is an antiseizure medicine that binds to synaptic vesicle protein SV2A. The intravenous concentrate provides a temporary alternative for people with epilepsy when oral administration is impractical. Renal function influences the selection of treatment. The concentrate for solution for infusion contains 100 mg/mL of levetiracetam. The 5 mL vial contains 500 mg of levetiracetam, with the final infusion volume determined during preparation by the clinical team. The injectable presentation is supplied in a sealed container. The 1 × 5 mL presentation comes in a labelled outer carton. The labelled route and concentration guide selection at the point of care. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "100 mg/mL (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Levetiracetam",
+    "strengthAndDosageForm": "100 mg/mL concentrate for solution for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 5 mL vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For professional dilution and infusion according to the prescribing information.",
+    "therapeuticAreas": [
+      "Neurology"
+    ],
+    "therapeuticAreaSlugs": [
+      "neurology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

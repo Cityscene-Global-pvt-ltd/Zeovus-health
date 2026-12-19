@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S19",
+    "name": "Tretinoin 10 mg Soft Gelatin Capsules",
+    "slug": "tretinoin-10-mg-soft-gelatin-capsules-s19",
+    "genericNameAndForm": "Tretinoin soft gelatin capsules.",
+    "strengthAndComposition": "10 mg of tretinoin per capsule.",
+    "therapeuticCategory": "Retinoid antineoplastic agent",
+    "description": "Oral tretinoin, also called all-trans retinoic acid, is used in specialist treatment of acute promyelocytic leukaemia. It promotes differentiation of abnormal promyelocytes. Treatment requires close monitoring for differentiation syndrome and stringent precautions to prevent exposure during pregnancy. Each oral soft capsule contains 10 mg of all-trans retinoic acid. The individual capsule strength allows the specialist to prescribe a regimen based on body surface area and the wider treatment protocol. The capsule is supplied ready for oral use. The bottle holds 100 units and is supplied in a printed carton. The outer carton displays the strength and the number of units supplied. Zeovus Health welcomes enquiries for branded and generic supply. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "10 mg (1 × 100)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Tretinoin (all-trans retinoic acid)",
+    "strengthAndDosageForm": "10 mg soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 100 capsules per bottle",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the tightly closed bottle. Protect from light.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Amber glass bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Specialist use only. Follow cytotoxic handling and pregnancy prevention precautions.",
+    "therapeuticAreas": [
+      "Oncology",
+      "Haematology"
+    ],
+    "therapeuticAreaSlugs": [
+      "oncology",
+      "haematology"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

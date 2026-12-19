@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "P05",
+    "name": "Tiotropium and Formoterol 18 mcg + 12 mcg Dry Powder Inhalation Capsules",
+    "slug": "tiotropium-and-formoterol-18-mcg-plus-12-mcg-dry-powder-inhalation-capsules-p05",
+    "genericNameAndForm": "Tiotropium and formoterol dry powder inhalation capsules.",
+    "strengthAndComposition": "Tiotropium and formoterol 18 mcg + 12 mcg per inhalation capsule.",
+    "therapeuticCategory": "Dual long-acting bronchodilator",
+    "description": "Tiotropium blocks muscarinic receptors and formoterol stimulates beta-2 receptors in airway smooth muscle. These complementary actions help maintain open airways in selected patients with chronic obstructive pulmonary disease. The combination is intended for maintenance bronchodilation. Each capsule provides 18 mcg + 12 mcg for use with a compatible dry powder inhaler. The two bronchodilators act at different receptor types and are delivered from a single capsule through the same inhalation device. The capsule belongs in the inhaler and must never be swallowed. The 1 × 30 pack contains inhalation capsules in a tightly closed HDPE bottle. The inhaler must be compatible with the particular capsule presentation. Zeovus Health can quote for branded or generic presentations. Please include the quantity required.",
+    "availableVariants": "18 mcg + 12 mcg (1 × 30)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Tiotropium bromide monohydrate and formoterol fumarate",
+    "strengthAndDosageForm": "18 mcg + 12 mcg dry powder inhalation capsules",
+    "routeOfAdministration": "Oral inhalation",
+    "packSizes": "1 × 30 inhalation capsules per bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed and protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP, Ph. Eur.",
+    "primaryPackaging": "HDPE bottle with a tightly fitting closure.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Use only with the compatible inhaler. Never swallow the capsules.",
+    "therapeuticAreas": [
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

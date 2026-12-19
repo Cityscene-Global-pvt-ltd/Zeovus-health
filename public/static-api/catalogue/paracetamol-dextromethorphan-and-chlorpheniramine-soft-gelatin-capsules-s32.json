@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S32",
+    "name": "Paracetamol, Dextromethorphan and Chlorpheniramine Soft Gelatin Capsules",
+    "slug": "paracetamol-dextromethorphan-and-chlorpheniramine-soft-gelatin-capsules-s32",
+    "genericNameAndForm": "Paracetamol, dextromethorphan and chlorpheniramine soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains paracetamol 325 mg, dextromethorphan hydrobromide 15 mg and chlorpheniramine maleate 4 mg.",
+    "therapeuticCategory": "Cold and cough preparation",
+    "description": "Paracetamol addresses pain and fever, dextromethorphan suppresses dry cough, and chlorpheniramine helps relieve sneezing and nasal discharge. The antihistamine can cause drowsiness. Other cough and cold preparations may contain one or more of the same ingredients. Each capsule contains paracetamol 325 mg, dextromethorphan hydrobromide 15 mg and chlorpheniramine maleate 4 mg. The cough suppressant is intended for a dry cough, so the nature of the cough is relevant when choosing this formulation. The soft gelatin shell holds a measured quantity of the preparation. The 10 × 10 blister format keeps each capsule sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination and quantity required.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Paracetamol, dextromethorphan hydrobromide and chlorpheniramine maleate",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Paracetamol 325 mg, dextromethorphan hydrobromide 15 mg and chlorpheniramine maleate 4 mg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP, Ph. Eur., JP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Respiratory care",
+      "Allergy and antihistamines",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care",
+      "allergy-and-antihistamines",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "O10",
+    "name": "Liquid Paraffin and White Soft Paraffin 42.5% + 57.5% Eye Ointment",
+    "slug": "liquid-paraffin-and-white-soft-paraffin-42-5-percent-plus-57-5-percent-eye-ointment-o10",
+    "genericNameAndForm": "Liquid paraffin and white soft paraffin eye ointment.",
+    "strengthAndComposition": "Liquid paraffin 42.5% w/w and white soft paraffin 57.5% w/w.",
+    "therapeuticCategory": "Ocular lubricant",
+    "description": "Liquid paraffin and white soft paraffin form a lubricating layer over the ocular surface. The combination helps reduce friction and moisture loss in dry eyes. Its thicker consistency can temporarily blur vision as the ointment spreads. The formulation contains liquid paraffin 42.5% w/w and white soft paraffin 57.5% w/w. The semisolid preparation remains in contact with the surface of the eye for longer than a typical aqueous drop. The tube has a narrow nozzle designed for controlled application to the eye. The 1 × 5 g tube comes with a patient information leaflet. The nozzle should remain clean and capped between applications. Zeovus Health welcomes enquiries for branded and generic supply. Please specify the destination market and expected order volume.",
+    "availableVariants": "42.5% w/w + 57.5% w/w (1 × 5 g)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Liquid paraffin and white soft paraffin",
+    "strengthAndDosageForm": "42.5% w/w + 57.5% w/w eye ointment",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 g tube",
+    "shelfLife": "",
+    "storageConditions": "Keep the tube tightly capped in its original carton.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sterile ophthalmic tube with a narrow applicator tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the nozzle clear of the eye and other surfaces. Recap after use.",
+    "therapeuticAreas": [
+      "Eye care"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care"
+    ],
+    "dosageForm": "Ointments"
+  }
+}

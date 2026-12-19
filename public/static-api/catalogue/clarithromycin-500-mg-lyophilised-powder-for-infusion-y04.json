@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y04",
+    "name": "Clarithromycin 500 mg Lyophilised Powder for Infusion",
+    "slug": "clarithromycin-500-mg-lyophilised-powder-for-infusion-y04",
+    "genericNameAndForm": "Clarithromycin lyophilised powder for infusion.",
+    "strengthAndComposition": "500 mg of clarithromycin per vial.",
+    "therapeuticCategory": "Macrolide antibiotic",
+    "description": "Clarithromycin binds to the bacterial ribosome and inhibits protein production. The intravenous presentation is used in selected susceptible infections when initial oral therapy is inappropriate. Potential medicine interactions and effects on heart rhythm are relevant to clinical selection. The preparation provides 500 mg of clarithromycin per vial. The site of infection and the susceptibility of the organism help the prescriber determine whether this antibiotic is suitable. The powder is supplied in a freeze-dried form for reconstitution before administration. A printed carton protects the vial and contains the prescribing information. The final concentration depends on the preparation instructions for the selected product. Zeovus Health welcomes enquiries for branded and generic supply. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "500 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Clarithromycin",
+    "strengthAndDosageForm": "500 mg lyophilised powder for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "60 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic reconstitution by a healthcare professional. Follow the labelled in-use period.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

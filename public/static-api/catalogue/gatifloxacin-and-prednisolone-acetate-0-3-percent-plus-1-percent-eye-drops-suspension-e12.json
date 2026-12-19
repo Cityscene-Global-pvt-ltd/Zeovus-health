@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E12",
+    "name": "Gatifloxacin and Prednisolone Acetate 0.3% + 1% Eye Drops, Suspension",
+    "slug": "gatifloxacin-and-prednisolone-acetate-0-3-percent-plus-1-percent-eye-drops-suspension-e12",
+    "genericNameAndForm": "Gatifloxacin and prednisolone acetate eye drops, suspension.",
+    "strengthAndComposition": "Gatifloxacin 0.3% w/v and prednisolone acetate 1% w/v.",
+    "therapeuticCategory": "Ophthalmic antibiotic and corticosteroid",
+    "description": "Gatifloxacin is a fluoroquinolone antibiotic, while prednisolone acetate is a corticosteroid that controls inflammation. The combination is intended for selected ophthalmic conditions where both actions are appropriate. Eye examination helps exclude infections that steroids could aggravate. The formulation contains gatifloxacin 0.3% w/v and prednisolone acetate 1% w/v. Examination of the eye helps identify corneal changes or signs of infection that could affect the suitability of a steroid. The dropper dispenses the liquid directly onto the surface of the eye. The 1 × 5 mL dropper bottle comes with a patient information leaflet. The cap protects the dropper tip between applications. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "0.3% w/v + 1% w/v (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Gatifloxacin sesquihydrate and prednisolone acetate",
+    "strengthAndDosageForm": "0.3% w/v + 1% w/v eye drops, suspension",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL dropper bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed in its original carton.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Shake the suspension well before use. Keep the dropper tip clean.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

@@ -34,10 +34,9 @@ export default function CountryGuide() {
 
   return (
     <div className="bg-white">
-      {/* Header Band in AbbVie Inset Rounded Navy */}
-      <div className="bg-white px-3 sm:px-6 lg:px-8 pt-2">
-        <section className="max-w-7xl mx-auto rounded-tl-[28px] sm:rounded-tl-[40px] bg-zeovus-navy text-white overflow-hidden">
-          <div className="max-w-5xl mx-auto px-6 sm:px-10 py-14 sm:py-16">
+      {/* Full-bleed Header Band */}
+      <section className="w-full bg-zeovus-navy text-white overflow-hidden">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-1.5 text-xs font-ui text-slate-300">
               <li>
@@ -81,8 +80,7 @@ export default function CountryGuide() {
             {country.intro}
           </p>
         </div>
-        </section>
-      </div>
+      </section>
 
       {/* Main Content */}
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 space-y-12">
@@ -107,7 +105,7 @@ export default function CountryGuide() {
         </section>
 
         {/* Market CTA */}
-        <section className="bg-zeovus-blue rounded-tl-2xl text-white p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <section className="bg-zeovus-blue rounded-tl-2xl text-white p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-1">
             <h2 className="text-2xl font-bold tracking-[-0.02em]">
               Discuss {country.name} supply or registration documentation
@@ -116,13 +114,22 @@ export default function CountryGuide() {
               Share your target molecules, pack counts, or tender schedule for a line-by-line export quotation.
             </p>
           </div>
-          <Link
-            to={`${country.ctaUrl || '/contact/'}?country=${encodeURIComponent(country.name)}`}
-            className="inline-flex items-center gap-2 px-6 py-3.5 bg-white text-zeovus-blue-dark hover:bg-zeovus-blue-light font-ui text-sm font-bold transition-colors shrink-0"
-          >
-            <span>{country.ctaText}</span>
-            <ArrowRight className="w-4 h-4" aria-hidden="true" />
-          </Link>
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <Link
+              to="/products/"
+              className="inline-flex items-center gap-2 px-5 py-3.5 border border-white/75 text-white hover:bg-white/15 font-ui text-sm font-bold transition-colors"
+            >
+              <span>View products</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+            <Link
+              to={`${country.ctaUrl || '/contact/'}?country=${encodeURIComponent(country.name)}`}
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-white text-zeovus-blue-dark hover:bg-zeovus-blue-light font-ui text-sm font-bold transition-colors"
+            >
+              <span>{country.ctaText}</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
         </section>
       </div>
     </div>

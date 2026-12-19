@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S27",
+    "name": "Paracetamol, Ibuprofen and Caffeine 350 mg + 200 mg + 30 mg Soft Gelatin Capsules",
+    "slug": "paracetamol-ibuprofen-and-caffeine-350-mg-plus-200-mg-plus-30-mg-soft-gelatin-capsules-s27",
+    "genericNameAndForm": "Paracetamol, ibuprofen and caffeine soft gelatin capsules.",
+    "strengthAndComposition": "Paracetamol 350 mg, ibuprofen 200 mg and caffeine 30 mg per capsule.",
+    "therapeuticCategory": "Combination analgesic",
+    "description": "Paracetamol and ibuprofen relieve pain through different mechanisms. Ibuprofen also reduces inflammation, while caffeine acts as an analgesic adjunct. Each capsule combines all three components, making concurrent use of other analgesic or caffeine-containing products relevant to safety. Each capsule contains paracetamol 350 mg, ibuprofen 200 mg and caffeine 30 mg. The choice of pain relief depends on the cause of the symptoms, other medicines in use and individual risk factors. The soft gelatin shell holds a measured quantity of the preparation. The 10 × 10 blister pack protects individual units until opening. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health welcomes enquiries for branded and generic supply. Please specify the destination market and expected order volume.",
+    "availableVariants": "350 mg + 200 mg + 30 mg (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Paracetamol, ibuprofen and caffeine",
+    "strengthAndDosageForm": "350 mg + 200 mg + 30 mg soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur., JP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

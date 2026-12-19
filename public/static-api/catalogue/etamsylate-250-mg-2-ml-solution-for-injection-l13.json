@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L13",
+    "name": "Etamsylate 250 mg/2 mL Solution for Injection",
+    "slug": "etamsylate-250-mg-2-ml-solution-for-injection-l13",
+    "genericNameAndForm": "Etamsylate solution for injection.",
+    "strengthAndComposition": "Etamsylate 250 mg/2 mL.",
+    "therapeuticCategory": "Haemostatic agent",
+    "description": "Etamsylate is a haemostatic medicine used in selected settings involving capillary bleeding. Its effects relate to primary haemostasis and interactions between platelets and the vessel wall. The nature and cause of bleeding guide clinical selection. The solution for injection contains 250 mg/2 mL of etamsylate. The amount of medicine in the whole container depends on both the concentration of the liquid and the volume supplied. The label identifies the intended route of administration. The printed carton contains the 1 × 2 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include your destination country, pack preference and estimated order quantity.",
+    "availableVariants": "250 mg/2 mL (1 × 2 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Etamsylate",
+    "strengthAndDosageForm": "250 mg/2 mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 2 mL ampoule",
+    "shelfLife": "60 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Haematology"
+    ],
+    "therapeuticAreaSlugs": [
+      "haematology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

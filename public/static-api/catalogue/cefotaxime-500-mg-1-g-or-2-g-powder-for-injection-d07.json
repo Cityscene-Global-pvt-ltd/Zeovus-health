@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "D07",
+    "name": "Cefotaxime 500 mg, 1 g or 2 g Powder for Injection",
+    "slug": "cefotaxime-500-mg-1-g-or-2-g-powder-for-injection-d07",
+    "genericNameAndForm": "Cefotaxime powder for injection.",
+    "strengthAndComposition": "500 mg, 1 g or 2 g of cefotaxime per vial.",
+    "therapeuticCategory": "Third-generation cephalosporin",
+    "description": "Cefotaxime disrupts bacterial cell wall synthesis and is used for serious susceptible infections, including certain cases of bacterial meningitis. Its clinical use depends on the infection site, likely pathogens and local antibacterial resistance patterns. The vial strengths available for this preparation are 500 mg, 1 g or 2 g. The site of infection and the susceptibility of the organism help the prescriber determine whether this antibiotic is suitable. The dry presentation is intended for professional preparation before use. The labelled vial is packed in a printed carton with prescribing information. The prepared solution has a separate period of use after reconstitution. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination market and expected order volume.",
+    "availableVariants": "500 mg, 1 g or 2 g (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Cefotaxime sodium",
+    "strengthAndDosageForm": "500 mg, 1 g or 2 g powder for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the outer carton to protect from light.",
+    "pharmacopoeialStandards": "BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For aseptic preparation by a healthcare professional using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

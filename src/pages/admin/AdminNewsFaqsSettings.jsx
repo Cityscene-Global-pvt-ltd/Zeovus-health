@@ -378,11 +378,19 @@ export function AdminSettings() {
 
           <div className="bg-white border border-zeovus-border p-6 space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-4">
-              <h2 className="font-display text-xl font-bold uppercase text-zeovus-ink">Uploaded Media</h2>
+              <div>
+                <h2 className="font-display text-xl font-bold uppercase text-zeovus-ink">Uploaded Media (Images &amp; Videos)</h2>
+                <p className="text-xs text-zeovus-slate mt-1">
+                  Upload images or MP4/WEBM videos here, then paste the path into{' '}
+                  <code className="text-zeovus-blue">home_hero_video_url</code>,{' '}
+                  <code className="text-zeovus-blue">home_hero_video_secondary_url</code>, or{' '}
+                  <code className="text-zeovus-blue">capabilities_hero_video_url</code> above.
+                </p>
+              </div>
               <label className="inline-flex items-center gap-2 px-4 py-2 bg-zeovus-blue text-white font-ui text-xs font-bold uppercase cursor-pointer">
                 <Upload className="w-4 h-4" aria-hidden="true" />
-                <span>Upload Image</span>
-                <input type="file" accept=".png,.jpg,.jpeg,.webp,.svg" onChange={handleUploadMedia} className="sr-only" />
+                <span>Upload Image / Video</span>
+                <input type="file" accept=".png,.jpg,.jpeg,.webp,.svg,.mp4,.webm" onChange={handleUploadMedia} className="sr-only" />
               </label>
             </div>
 
@@ -390,13 +398,20 @@ export function AdminSettings() {
               <p className="text-sm text-zeovus-slate">No custom media uploaded yet.</p>
             ) : (
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                {media.map((m) => (
-                  <div key={m.id} className="border border-zeovus-border p-3 bg-zeovus-stone space-y-2">
-                    <img src={m.filePath} alt={m.title} className="w-full aspect-video object-cover bg-white" />
-                    <p className="text-xs font-semibold truncate">{m.title}</p>
-                    <code className="block text-[11px] text-zeovus-blue break-all">{m.filePath}</code>
-                  </div>
-                ))}
+                {media.map((m) => {
+                  const isVideo = /\.(mp4|webm)$/i.test(m.filePath || '') || (m.mimeType || '').startsWith('video/');
+                  return (
+                    <div key={m.id} className="border border-zeovus-border p-3 bg-zeovus-stone space-y-2">
+                      {isVideo ? (
+                        <video src={m.filePath} controls muted className="w-full aspect-video object-cover bg-zeovus-navy" />
+                      ) : (
+                        <img src={m.filePath} alt={m.title} className="w-full aspect-video object-cover bg-white" />
+                      )}
+                      <p className="text-xs font-semibold truncate">{m.title}</p>
+                      <code className="block text-[11px] text-zeovus-blue break-all">{m.filePath}</code>
+                    </div>
+                  );
+                })}
               </div>
             )}
           </div>

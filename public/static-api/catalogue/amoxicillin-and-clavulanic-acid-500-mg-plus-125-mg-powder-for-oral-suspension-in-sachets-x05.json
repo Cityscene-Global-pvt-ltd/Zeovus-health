@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "X05",
+    "name": "Amoxicillin and Clavulanic Acid 500 mg + 125 mg Powder for Oral Suspension in Sachets",
+    "slug": "amoxicillin-and-clavulanic-acid-500-mg-plus-125-mg-powder-for-oral-suspension-in-sachets-x05",
+    "genericNameAndForm": "Amoxicillin and clavulanic acid powder for oral suspension in sachets.",
+    "strengthAndComposition": "500 mg of amoxicillin and 125 mg of clavulanic acid per sachet.",
+    "therapeuticCategory": "Penicillin and beta-lactamase inhibitor",
+    "description": "Amoxicillin is a penicillin antibiotic. Clavulanic acid blocks some bacterial beta-lactamases that would otherwise inactivate it. Together they treat selected infections caused by susceptible organisms. The two components are present in a ratio of approximately 4 to one by weight. The formulation provides 500 mg of amoxicillin and 125 mg of clavulanic acid per sachet. The prescriber considers a history of penicillin allergy and local patterns of bacterial resistance when selecting treatment. The powder is portioned into individual sachets for preparation as an oral suspension. The foil sachets come in 1 × 10, 1 × 12 and 1 × 16 cartons. Contact Zeovus Health for branded or generic supply options. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "500 mg + 125 mg (1 × 10, 1 × 12 and 1 × 16)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Amoxicillin trihydrate and potassium clavulanate",
+    "strengthAndDosageForm": "500 mg + 125 mg powder for oral suspension in sachets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10, 1 × 12 and 1 × 16 sachets",
+    "shelfLife": "",
+    "storageConditions": "Keep the sachets in their original carton and protect from moisture.",
+    "pharmacopoeialStandards": "Amoxicillin trihydrate (IP, BP, USP) and potassium clavulanate (IP, BP)",
+    "primaryPackaging": "Sealed laminated foil sachet.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep sachets sealed until preparation. Follow the mixing instructions in the leaflet.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Sachets"
+  }
+}

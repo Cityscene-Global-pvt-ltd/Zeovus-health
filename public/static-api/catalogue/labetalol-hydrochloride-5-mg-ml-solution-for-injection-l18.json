@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L18",
+    "name": "Labetalol Hydrochloride 5 mg/mL Solution for Injection",
+    "slug": "labetalol-hydrochloride-5-mg-ml-solution-for-injection-l18",
+    "genericNameAndForm": "Labetalol hydrochloride solution for injection.",
+    "strengthAndComposition": "Labetalol hydrochloride 5 mg/mL.",
+    "therapeuticCategory": "Alpha and beta blocker",
+    "description": "Labetalol lowers blood pressure through combined alpha- and beta-adrenergic receptor blockade. The intravenous formulation is used in monitored settings when a prompt, controlled reduction in blood pressure is needed. Heart rate and blood pressure guide clinical management. The solution for injection contains 5 mg/mL of labetalol hydrochloride. The 20 mL ampoule contains a total of 100 mg of labetalol hydrochloride for use in a monitored clinical setting. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 20 mL presentation and prescribing information. The clinical team checks the label and container integrity before use. Zeovus Health welcomes enquiries for branded and generic supply. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "5 mg/mL (1 × 20 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Labetalol hydrochloride",
+    "strengthAndDosageForm": "5 mg/mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 20 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Cardiovascular care"
+    ],
+    "therapeuticAreaSlugs": [
+      "cardiovascular-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L11",
+    "name": "Clindamycin 150 mg/mL Solution for Injection",
+    "slug": "clindamycin-150-mg-ml-solution-for-injection-l11",
+    "genericNameAndForm": "Clindamycin solution for injection.",
+    "strengthAndComposition": "Clindamycin 150 mg/mL.",
+    "therapeuticCategory": "Lincosamide antibiotic",
+    "description": "Clindamycin phosphate is converted in the body to active clindamycin. It inhibits protein synthesis in susceptible bacteria and is used for selected serious infections involving Gram-positive organisms or anaerobes. Antibiotic-associated colitis is a significant safety consideration. The solution for injection contains 150 mg/mL of clindamycin. The site of infection and the susceptibility of the organism help the prescriber determine whether this antibiotic is suitable. The liquid is intended for administration by trained healthcare professionals. The primary container and outer carton identify the medicine and its strength. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "150 mg/mL (1 × 2 mL and 1 × 4 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Clindamycin phosphate",
+    "strengthAndDosageForm": "150 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular or intravenous",
+    "packSizes": "1 × 2 mL and 1 × 4 mL ampoules",
+    "shelfLife": "18 months",
+    "storageConditions": "Store at or below 25°C. Do not refrigerate or freeze.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

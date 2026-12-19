@@ -251,8 +251,8 @@ export default function Navbar({ bootstrap }) {
             </nav>
           </div>
 
-          {/* Right: Language switcher + Parent organization link */}
-          <div className="hidden lg:flex items-center gap-6 text-xs font-semibold uppercase tracking-[0.1em] text-zeovus-navy">
+          {/* Right: Language switcher + Parent organization link (matched to primary nav typography) */}
+          <div className="hidden lg:flex items-center gap-6 text-[15px] font-medium tracking-tight text-zeovus-navy">
             <div className="relative">
               <button
                 type="button"

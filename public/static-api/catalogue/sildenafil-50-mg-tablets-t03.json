@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T03",
+    "name": "Sildenafil 50 mg Tablets",
+    "slug": "sildenafil-50-mg-tablets-t03",
+    "genericNameAndForm": "Sildenafil tablets.",
+    "strengthAndComposition": "25 mg, 50 mg or 100 mg of sildenafil per tablet.",
+    "therapeuticCategory": "PDE5 inhibitor",
+    "description": "Sildenafil treats erectile dysfunction in adult men. It inhibits phosphodiesterase type 5, helping blood vessels in the penis relax during sexual stimulation. Concomitant use with nitrate medicines can cause a dangerous fall in blood pressure. The tablets are available in strengths of 25 mg, 50 mg and 100 mg. The amount of sildenafil is expressed as the active base, with sildenafil citrate serving as the source of the medicine. The oral tablet format allows each unit to be dispensed separately. The 1 × 4 blister format keeps each tablet sealed until use. The enclosed patient leaflet explains appropriate use and important precautions. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "25 mg, 50 mg or 100 mg (1 × 4)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Sildenafil citrate",
+    "strengthAndDosageForm": "25 mg, 50 mg or 100 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 4 blister pack",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Endocrinology"
+    ],
+    "therapeuticAreaSlugs": [
+      "endocrinology"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

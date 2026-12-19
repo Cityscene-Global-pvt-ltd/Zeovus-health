@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L06",
+    "name": "Alpha-Beta Arteether 150 mg/2 mL Solution for Injection",
+    "slug": "alpha-beta-arteether-150-mg-2-ml-solution-for-injection-l06",
+    "genericNameAndForm": "Alpha-beta arteether solution for injection.",
+    "strengthAndComposition": "Alpha-beta arteether 150 mg/2 mL.",
+    "therapeuticCategory": "Antimalarial",
+    "description": "Alpha-beta arteether is an oil-soluble derivative of artemisinin with activity against blood stages of malaria parasites. The oily intramuscular presentation has different properties from injectable artesunate. National malaria treatment protocols determine the place of each medicine. The solution for injection contains 150 mg/2 mL of alpha-beta arteether. Patients with suspected severe malaria need urgent assessment and close observation for complications during hospital treatment. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 2 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "150 mg/2 mL (1 × 2 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Alpha-beta arteether",
+    "strengthAndDosageForm": "150 mg/2 mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "1 × 2 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the outer carton to protect from light.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

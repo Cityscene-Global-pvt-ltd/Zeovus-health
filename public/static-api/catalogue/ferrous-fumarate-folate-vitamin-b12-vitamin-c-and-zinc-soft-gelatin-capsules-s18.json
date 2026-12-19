@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S18",
+    "name": "Ferrous Fumarate, Folate, Vitamin B12, Vitamin C and Zinc Soft Gelatin Capsules",
+    "slug": "ferrous-fumarate-folate-vitamin-b12-vitamin-c-and-zinc-soft-gelatin-capsules-s18",
+    "genericNameAndForm": "Ferrous fumarate, folate, vitamin B12, vitamin C and zinc soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains ferrous fumarate 305 mg, folic acid 0.75 mg, cyanocobalamin 5 mcg, ascorbic acid 75 mg and zinc 5 mg.",
+    "therapeuticCategory": "Haematinic and mineral supplement",
+    "description": "Ferrous fumarate provides iron for haemoglobin synthesis. Vitamin C supports absorption of non-haem iron, while folic acid and cyanocobalamin support normal red blood cell formation. Zinc completes the combination and contributes to normal cell division. Each capsule contains ferrous fumarate 305 mg, folic acid 0.75 mg, cyanocobalamin 5 mcg, ascorbic acid 75 mg and zinc 5 mg. When several supplements are used together, the amount of each nutrient from all sources contributes to the total intake. Each capsule is sealed separately in a 10 × 10 blister pack. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ferrous fumarate, folic acid, cyanocobalamin, ascorbic acid and zinc",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Ferrous fumarate 305 mg, folic acid 0.75 mg, cyanocobalamin 5 mcg, ascorbic acid 75 mg and zinc 5 mg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Haematology",
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "haematology",
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

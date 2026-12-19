@@ -124,13 +124,6 @@ export default function About() {
         <section className="py-14 bg-zeovus-surface border-b border-zeovus-border">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-8">
             <div className="max-w-2xl space-y-4">
-              <img
-                src={assetUrl('/assets/zeovus-group-logo.png')}
-                alt="Zeovus Group"
-                width="160"
-                height="41"
-                className="h-9 sm:h-10 w-auto object-contain notranslate"
-              />
               <h2 className="text-3xl font-bold tracking-[-0.025em] leading-[1.15] text-zeovus-navy">
                 {groupSec.heading}
               </h2>
@@ -138,8 +131,15 @@ export default function About() {
                 {groupSec.body}
               </p>
             </div>
-            {groupSec.ctaText && groupSec.ctaUrl && (
-              <div className="shrink-0">
+            <div className="flex flex-col items-start md:items-end gap-4 shrink-0">
+              <img
+                src={assetUrl('/assets/zeovus-group-logo.png')}
+                alt="Zeovus Group"
+                width="180"
+                height="46"
+                className="h-11 sm:h-12 w-auto object-contain notranslate"
+              />
+              {groupSec.ctaText && groupSec.ctaUrl && (
                 <a
                   href={groupSec.ctaUrl}
                   target="_blank"
@@ -149,8 +149,8 @@ export default function About() {
                   <span>{groupSec.ctaText}</span>
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
-              </div>
-            )}
+              )}
+            </div>
           </div>
         </section>
       )}

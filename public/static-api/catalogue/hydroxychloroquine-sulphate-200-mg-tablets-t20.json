@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T20",
+    "name": "Hydroxychloroquine Sulphate 200 mg Tablets",
+    "slug": "hydroxychloroquine-sulphate-200-mg-tablets-t20",
+    "genericNameAndForm": "Hydroxychloroquine sulphate tablets.",
+    "strengthAndComposition": "200 mg of hydroxychloroquine sulphate per tablet.",
+    "therapeuticCategory": "Antirheumatic and antimalarial agent",
+    "description": "Hydroxychloroquine is used in rheumatoid arthritis and lupus, as well as selected cases of malaria caused by susceptible parasites. It modifies immune activity. Eye monitoring is an important consideration during prolonged treatment because of possible retinal toxicity. Each tablet contains 200 mg of hydroxychloroquine sulphate. The label expresses the tablet strength as hydroxychloroquine sulphate, which has a different mass from the corresponding amount of base. The oral tablet format allows each unit to be dispensed separately. The available blister formats are 1 × 10 and 3 × 10. The outer carton displays the strength and the number of units supplied. Importers and distributors can request a quotation from Zeovus Health. Please specify the destination country, preferred pack and order quantity.",
+    "availableVariants": "200 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Hydroxychloroquine sulphate",
+    "strengthAndDosageForm": "200 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Pain and inflammation",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation",
+      "anti-infectives"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

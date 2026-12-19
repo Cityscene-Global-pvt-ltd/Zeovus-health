@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E13",
+    "name": "Loteprednol Etabonate 0.5% Eye Drops, Suspension",
+    "slug": "loteprednol-etabonate-0-5-percent-eye-drops-suspension-e13",
+    "genericNameAndForm": "Loteprednol etabonate eye drops, suspension.",
+    "strengthAndComposition": "Loteprednol etabonate 0.5% w/v.",
+    "therapeuticCategory": "Ophthalmic corticosteroid",
+    "description": "Loteprednol etabonate reduces steroid-responsive ocular inflammation, including inflammation following certain eye procedures. It is supplied as a suspension. An ophthalmic professional evaluates the cause of inflammation and monitors eye pressure when treatment continues for an extended period. Loteprednol etabonate is supplied as an eye drop suspension at a strength of 0.5%. Examination of the eye helps identify corneal changes or signs of infection that could affect the suitability of a steroid. The dropper dispenses the liquid directly onto the surface of the eye. Available dropper bottle sizes include 1 × 5 mL and 1 × 10 mL. The cap protects the dropper tip between applications. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Specify the destination and quantity required.",
+    "availableVariants": "0.5% w/v (1 × 5 mL and 1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Loteprednol etabonate",
+    "strengthAndDosageForm": "0.5% w/v eye drops, suspension",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL and 1 × 10 mL dropper bottles",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C. Do not freeze.",
+    "pharmacopoeialStandards": "",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Shake the suspension well before use. Keep the dropper tip clean.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

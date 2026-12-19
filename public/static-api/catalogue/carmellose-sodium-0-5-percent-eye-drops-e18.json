@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E18",
+    "name": "Carmellose Sodium 0.5% Eye Drops",
+    "slug": "carmellose-sodium-0-5-percent-eye-drops-e18",
+    "genericNameAndForm": "Carmellose sodium eye drops.",
+    "strengthAndComposition": "Carmellose sodium 0.5% w/v.",
+    "therapeuticCategory": "Ocular lubricant",
+    "description": "Carmellose sodium is a lubricating polymer also known as sodium carboxymethylcellulose. It helps retain moisture on the ocular surface and provides temporary relief from burning, grittiness and discomfort associated with dry eye symptoms. Carmellose sodium is supplied as eye drops at a strength of 0.5%. A 0.5% solution contains 5 mg of the lubricating polymer in each millilitre, independently of the total bottle volume. The ophthalmic bottle has a narrow tip that allows the preparation to be dispensed in drops. The 1 × 10 mL dropper bottle is packed in a printed carton. The opening date helps users track the permitted period of use. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please include the required quantity and destination.",
+    "availableVariants": "0.5% w/v (1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Carmellose sodium (sodium carboxymethylcellulose)",
+    "strengthAndDosageForm": "0.5% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 10 mL dropper bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed in its original carton.",
+    "pharmacopoeialStandards": "IP, BP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

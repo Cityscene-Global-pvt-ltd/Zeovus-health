@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L20",
+    "name": "Levocarnitine 1 g/5 mL Solution for Injection",
+    "slug": "levocarnitine-1-g-5-ml-solution-for-injection-l20",
+    "genericNameAndForm": "Levocarnitine solution for injection.",
+    "strengthAndComposition": "Levocarnitine 1 g/5 mL.",
+    "therapeuticCategory": "Carnitine replacement",
+    "description": "Levocarnitine transports long-chain fatty acids into mitochondria, where cells use them to generate energy. Intravenous replacement is used for selected carnitine deficiency states, including deficiency associated with haemodialysis. The clinical indication determines the monitoring approach. The solution for injection contains 1 g/5 mL of levocarnitine. The product label distinguishes the strength of the preparation from the volume of liquid in each individual container. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 5 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "1 g/5 mL (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Levocarnitine",
+    "strengthAndDosageForm": "1 g/5 mL solution for injection",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 5 mL vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Diabetes and metabolic health",
+      "Nephrology"
+    ],
+    "therapeuticAreaSlugs": [
+      "diabetes-and-metabolic-health",
+      "nephrology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

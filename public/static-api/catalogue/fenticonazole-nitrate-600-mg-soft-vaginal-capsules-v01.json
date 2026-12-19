@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "V01",
+    "name": "Fenticonazole Nitrate 600 mg Soft Vaginal Capsules",
+    "slug": "fenticonazole-nitrate-600-mg-soft-vaginal-capsules-v01",
+    "genericNameAndForm": "Fenticonazole nitrate soft vaginal capsules.",
+    "strengthAndComposition": "200 mg, 600 mg or 1000 mg of fenticonazole nitrate per capsule.",
+    "therapeuticCategory": "Gynaecological antifungal (imidazole derivative)",
+    "description": "Fenticonazole nitrate 600 mg soft vaginal capsules are used to treat vulvovaginal candidiasis, a yeast infection of the vagina and vulva. Each soft gelatin capsule contains 600 mg of fenticonazole nitrate, equivalent to 527.1 mg of fenticonazole base. Fenticonazole belongs to the imidazole class of antifungals. It acts locally by disrupting the cell membrane of susceptible yeasts, including Candida albicans. Only a very small amount of the medicine enters the bloodstream after vaginal administration. The 600 mg strength is designed for single-dose treatment. The capsule is for vaginal use only and must not be swallowed. Each capsule is individually sealed in a blister pack. The outer carton includes a patient information leaflet with instructions for use, safety precautions and storage.",
+    "availableVariants": "200 mg (1 × 3), 600 mg (1 × 1, 1 × 2) and 1000 mg (1 × 1, 1 × 2)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Fenticonazole nitrate",
+    "strengthAndDosageForm": "200 mg, 600 mg and 1000 mg soft vaginal capsules",
+    "routeOfAdministration": "Intravaginal",
+    "packSizes": "1 × 1, 1 × 2 and 1 × 3 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "BP, Ph. Eur.",
+    "primaryPackaging": "PVC/PVdC–aluminium or PVC–aluminium blister packs.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not refrigerate or freeze.",
+    "therapeuticAreas": [
+      "Women’s health",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "womens-health",
+      "anti-infectives"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

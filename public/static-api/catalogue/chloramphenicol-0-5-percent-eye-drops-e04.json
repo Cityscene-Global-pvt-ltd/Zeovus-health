@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E04",
+    "name": "Chloramphenicol 0.5% Eye Drops",
+    "slug": "chloramphenicol-0-5-percent-eye-drops-e04",
+    "genericNameAndForm": "Chloramphenicol eye drops.",
+    "strengthAndComposition": "Chloramphenicol 0.5% w/v.",
+    "therapeuticCategory": "Ophthalmic antibiotic",
+    "description": "Chloramphenicol treats susceptible bacterial infections affecting the surface of the eye, including bacterial conjunctivitis. It binds to bacterial ribosomes and interferes with protein production. Symptoms such as significant pain or visual changes require prompt clinical assessment. Chloramphenicol is supplied as eye drops at a strength of 0.5%. Bacterial eye infections can resemble viral or allergic conditions, so the cause of redness matters when selecting therapy. The dropper bottle delivers the preparation to the eye without a separate applicator. The dropper bottle formats include 1 × 5 mL and 1 × 10 mL. The cap protects the dropper tip between applications. Importers and distributors can request a quotation from Zeovus Health. For a quotation, specify the destination country and order quantity.",
+    "availableVariants": "0.5% w/v (1 × 5 mL and 1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Chloramphenicol",
+    "strengthAndDosageForm": "0.5% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL and 1 × 10 mL dropper bottles",
+    "shelfLife": "24 months",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Maintain the cold chain during transport.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

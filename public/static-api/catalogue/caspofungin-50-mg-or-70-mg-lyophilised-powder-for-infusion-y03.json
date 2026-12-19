@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "Y03",
+    "name": "Caspofungin 50 mg or 70 mg Lyophilised Powder for Infusion",
+    "slug": "caspofungin-50-mg-or-70-mg-lyophilised-powder-for-infusion-y03",
+    "genericNameAndForm": "Caspofungin lyophilised powder for infusion.",
+    "strengthAndComposition": "50 mg or 70 mg of caspofungin per vial.",
+    "therapeuticCategory": "Echinocandin antifungal",
+    "description": "Caspofungin inhibits the synthesis of glucan in fungal cell walls. Its uses include invasive candidiasis and selected cases of invasive aspergillosis where other therapies have failed or are poorly tolerated. Hospital teams consider organism susceptibility and liver function during treatment. The vial strengths available for this preparation are 50 mg or 70 mg. Refrigerated transport and temperature monitoring help maintain the labelled conditions from dispatch through receipt at the hospital pharmacy. The powder is supplied in a freeze-dried form for reconstitution before administration. The labelled vial is packed in a printed carton with prescribing information. The final concentration depends on the preparation instructions for the selected product. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination market.",
+    "availableVariants": "50 mg or 70 mg (1 × 1)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Caspofungin acetate",
+    "strengthAndDosageForm": "50 mg or 70 mg lyophilised powder for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 vial",
+    "shelfLife": "24 months",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Maintain the cold chain during transport. Reconstitute using the specified diluent.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Dry injectables (powders for injection)"
+  }
+}

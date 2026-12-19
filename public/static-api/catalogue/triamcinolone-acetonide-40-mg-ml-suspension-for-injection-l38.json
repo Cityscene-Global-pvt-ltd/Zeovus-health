@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L38",
+    "name": "Triamcinolone Acetonide 40 mg/mL Suspension for Injection",
+    "slug": "triamcinolone-acetonide-40-mg-ml-suspension-for-injection-l38",
+    "genericNameAndForm": "Triamcinolone acetonide suspension for injection.",
+    "strengthAndComposition": "Triamcinolone acetonide 40 mg/mL.",
+    "therapeuticCategory": "Depot corticosteroid",
+    "description": "Triamcinolone acetonide is supplied as a suspension for selected inflammatory conditions affecting joints or requiring systemic corticosteroid therapy. The suspended particles provide a depot effect. The formulation is intended for specific injection routes and must never be given intravenously. The suspension for injection contains 40 mg/mL of triamcinolone acetonide. The physical form matters because a suspension has different handling requirements from an injectable corticosteroid supplied as a clear solution. The suspended particles distinguish this preparation from clear corticosteroid solutions for injection. The printed carton contains the 1 × 1 mL presentation and prescribing information. The clinical team checks the label and container integrity before use. Zeovus Health can quote for branded or generic presentations. Specify the destination and quantity required.",
+    "availableVariants": "40 mg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Triamcinolone acetonide",
+    "strengthAndDosageForm": "40 mg/mL suspension for injection",
+    "routeOfAdministration": "Intra-articular or intramuscular",
+    "packSizes": "1 × 1 mL vial",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 25°C. Do not freeze.",
+    "pharmacopoeialStandards": "IP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile glass vial with a rubber stopper and crimp seal.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Suspension for designated injection sites only. Never administer intravenously.",
+    "therapeuticAreas": [
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

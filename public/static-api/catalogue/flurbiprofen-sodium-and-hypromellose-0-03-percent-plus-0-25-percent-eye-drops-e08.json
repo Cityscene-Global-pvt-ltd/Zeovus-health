@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E08",
+    "name": "Flurbiprofen Sodium and Hypromellose 0.03% + 0.25% Eye Drops",
+    "slug": "flurbiprofen-sodium-and-hypromellose-0-03-percent-plus-0-25-percent-eye-drops-e08",
+    "genericNameAndForm": "Flurbiprofen sodium and hypromellose eye drops.",
+    "strengthAndComposition": "Flurbiprofen sodium 0.03% w/v and hypromellose 0.25% w/v.",
+    "therapeuticCategory": "Ophthalmic anti-inflammatory preparation",
+    "description": "Flurbiprofen sodium is a nonsteroidal anti-inflammatory medicine that inhibits prostaglandin production. Hypromellose, also called hydroxypropyl methylcellulose, increases viscosity and lubricates the ocular surface. The combination brings these two properties together in a topical eye preparation. The formulation contains flurbiprofen sodium 0.03% w/v and hypromellose 0.25% w/v. The concentration of hypromellose describes the lubricating component separately from the smaller amount of flurbiprofen sodium in the drops. The dropper dispenses the liquid directly onto the surface of the eye. The 1 × 5 mL dropper bottle comes with a patient information leaflet. The opening date helps users track the permitted period of use. Zeovus Health welcomes enquiries for branded and generic supply. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "0.03% w/v + 0.25% w/v (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Flurbiprofen sodium and hypromellose",
+    "strengthAndDosageForm": "0.03% w/v + 0.25% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL dropper bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed in its original carton.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

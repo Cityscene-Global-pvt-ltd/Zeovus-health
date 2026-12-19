@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "N03",
+    "name": "Fluticasone Propionate 0.05% w/v Nasal Spray",
+    "slug": "fluticasone-propionate-0-05-percent-w-v-nasal-spray-n03",
+    "genericNameAndForm": "Fluticasone propionate nasal spray.",
+    "strengthAndComposition": "Fluticasone propionate 0.05% w/v.",
+    "therapeuticCategory": "Intranasal corticosteroid",
+    "description": "Fluticasone propionate acts locally to reduce inflammation associated with seasonal and perennial allergic rhinitis. It helps relieve nasal congestion, sneezing and irritation. The delivered amount per spray depends on the solution or suspension concentration and pump design. Fluticasone propionate is supplied as a nasal spray at a strength of 0.05% w/v. Each millilitre of this preparation contains 0.5 mg of fluticasone propionate, with a smaller quantity delivered in each spray. The preparation acts through the nasal route and is supplied in a bottle with a dedicated applicator. The bottle comes in a 1 × 12 mL presentation. A protective cap covers the applicator between uses. Zeovus Health welcomes enquiries for branded and generic supply. Specify the destination and quantity required.",
+    "availableVariants": "0.05% w/v (1 × 12 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Fluticasone propionate",
+    "strengthAndDosageForm": "0.05% w/v nasal spray",
+    "routeOfAdministration": "Intranasal",
+    "packSizes": "1 × 12 mL bottle",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "HDPE bottle with a metered nasal pump and protective cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the applicator clean. Do not share the bottle.",
+    "therapeuticAreas": [
+      "Allergy and antihistamines",
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "allergy-and-antihistamines",
+      "respiratory-care"
+    ],
+    "dosageForm": "Nasal Spray"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "H02",
+    "name": "Fluconazole 150 mg Hard Capsules",
+    "slug": "fluconazole-150-mg-hard-capsules-h02",
+    "genericNameAndForm": "Fluconazole hard capsules.",
+    "strengthAndComposition": "50 mg, 100 mg, 150 mg or 200 mg of fluconazole per capsule.",
+    "therapeuticCategory": "Triazole antifungal",
+    "description": "Fluconazole treats susceptible fungal infections, including several forms of candidiasis. It interferes with production of ergosterol, a component of the fungal cell membrane. Infection site, organism susceptibility and interactions with other medicines influence the choice of oral treatment. Each capsule contains 50 mg, 100 mg, 150 mg or 200 mg of fluconazole. The 150 mg capsule is one of several oral strengths, each suited to specific indications and prescribed treatment regimens. The hard capsule encloses a measured fill for oral administration. The blister presentations include 1 × 1, 1 × 7 and 1 × 10 packs. The printed carton identifies the strength, batch and expiry date. Importers and distributors can request a quotation from Zeovus Health. Specify the destination market.",
+    "availableVariants": "50 mg, 100 mg, 150 mg or 200 mg (1 × 1, 1 × 7 and 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Fluconazole",
+    "strengthAndDosageForm": "50 mg, 100 mg, 150 mg or 200 mg hard capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 1, 1 × 7 and 1 × 10 blister packs",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid opening or altering capsules unless directed in the patient leaflet.",
+    "therapeuticAreas": [
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "anti-infectives"
+    ],
+    "dosageForm": "Capsules"
+  }
+}

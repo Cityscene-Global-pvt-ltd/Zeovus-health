@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L44",
+    "name": "Vasopressin 20 IU/mL Solution for Injection",
+    "slug": "vasopressin-20-iu-ml-solution-for-injection-l44",
+    "genericNameAndForm": "Vasopressin solution for injection.",
+    "strengthAndComposition": "Vasopressin 20 IU/mL.",
+    "therapeuticCategory": "Vasopressor and antidiuretic hormone",
+    "description": "Vasopressin, also known as argipressin, acts on vascular smooth muscle and renal water handling. It is used in selected specialist settings where its vasoconstrictor or antidiuretic effects are required. Strength is expressed in international units per millilitre. The solution for injection contains 20 IU/mL of vasopressin. Refrigerated transport and temperature monitoring help maintain the labelled conditions from dispatch through receipt at the hospital pharmacy. The liquid is intended for administration by trained healthcare professionals. The printed carton contains the 1 × 1 mL presentation and prescribing information. The container should remain sealed until the clinical team is ready to use it. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "20 IU/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Vasopressin",
+    "strengthAndDosageForm": "20 IU/mL solution for injection",
+    "routeOfAdministration": "Parenteral",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "24 months",
+    "storageConditions": "Refrigerate at 2–8°C. Do not freeze.",
+    "pharmacopoeialStandards": "IP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Maintain the cold chain during transport.",
+    "therapeuticAreas": [
+      "Anaesthesia and critical care",
+      "Cardiovascular care"
+    ],
+    "therapeuticAreaSlugs": [
+      "anaesthesia-and-critical-care",
+      "cardiovascular-care"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

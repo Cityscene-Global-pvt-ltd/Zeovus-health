@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S48",
+    "name": "Vitamin B Complex Soft Gelatin Capsules",
+    "slug": "vitamin-b-complex-soft-gelatin-capsules-s48",
+    "genericNameAndForm": "Vitamin B complex soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains thiamine 2 mg, riboflavin 2 mg, nicotinamide 10 mg, calcium D-pantothenate 5 mg, vitamin B6 2 mg and vitamin B12 1 mcg.",
+    "therapeuticCategory": "B vitamin supplement",
+    "description": "Six B vitamins contribute to this formulation. Thiamine, riboflavin, nicotinamide and pantothenate participate in energy metabolism. Vitamins B6 and B12 also play roles in nervous system function and normal red blood cell formation. Each capsule contains thiamine 2 mg, riboflavin 2 mg, nicotinamide 10 mg, calcium D-pantothenate 5 mg, vitamin B6 2 mg and vitamin B12 1 mcg. The declared amount for each nutrient helps healthcare professionals compare the formulation with other sources in an individual’s diet. The soft gelatin shell holds a measured quantity of the preparation. The 10 × 10 blister pack protects individual units until opening. The outer carton displays the strength and the number of units supplied. Zeovus Health welcomes enquiries for branded and generic supply.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Thiamine, riboflavin, nicotinamide, calcium D-pantothenate, vitamin B6 and vitamin B12",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Thiamine 2 mg, riboflavin 2 mg, nicotinamide 10 mg, calcium D-pantothenate 5 mg, vitamin B6 2 mg and vitamin B12 1 mcg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "BP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E15",
+    "name": "Dexamethasone Phosphate and Neomycin 0.1% + 0.35% Eye Drops",
+    "slug": "dexamethasone-phosphate-and-neomycin-0-1-percent-plus-0-35-percent-eye-drops-e15",
+    "genericNameAndForm": "Dexamethasone phosphate and neomycin eye drops.",
+    "strengthAndComposition": "Dexamethasone phosphate 0.1% w/v and neomycin 0.35% w/v.",
+    "therapeuticCategory": "Ophthalmic corticosteroid and antibiotic",
+    "description": "Dexamethasone reduces inflammatory responses, while neomycin interferes with bacterial protein synthesis. An eye care professional may select this combination when both a steroid and a topical antibiotic are indicated. Neomycin sensitivity is an important consideration. The formulation contains dexamethasone phosphate 0.1% w/v and neomycin 0.35% w/v. Examination of the eye helps identify corneal changes or signs of infection that could affect the suitability of a steroid. The dropper bottle delivers the preparation to the eye without a separate applicator. The 1 × 5 mL dropper bottle is packed in a printed carton. Keeping the tip clear of the eye helps prevent contamination. Zeovus Health accepts enquiries from pharmaceutical importers and distributors. Please specify the destination market and expected order volume.",
+    "availableVariants": "0.1% w/v + 0.35% w/v (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Dexamethasone sodium phosphate and neomycin sulphate",
+    "strengthAndDosageForm": "0.1% w/v + 0.35% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL dropper bottle",
+    "shelfLife": "",
+    "storageConditions": "Keep the bottle tightly closed in its original carton.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives",
+      "Pain and inflammation"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives",
+      "pain-and-inflammation"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

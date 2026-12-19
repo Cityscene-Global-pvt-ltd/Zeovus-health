@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L25",
+    "name": "Nandrolone Decanoate 50 mg/mL Solution for Injection",
+    "slug": "nandrolone-decanoate-50-mg-ml-solution-for-injection-l25",
+    "genericNameAndForm": "Nandrolone decanoate solution for injection.",
+    "strengthAndComposition": "Nandrolone decanoate 50 mg/mL.",
+    "therapeuticCategory": "Anabolic steroid",
+    "description": "Nandrolone decanoate is a long-acting ester of nandrolone in an oily injectable preparation. The ester is released gradually from the injection site. Medical use is restricted to approved indications and is subject to national controls on anabolic steroids. The solution for injection contains 50 mg/mL of nandrolone decanoate. The product label distinguishes the strength of the preparation from the volume of liquid in each individual container. The injectable presentation is supplied in a sealed container. The 1 × 1 mL presentation comes in a labelled outer carton. The container should remain sealed until the clinical team is ready to use it. Zeovus Health welcomes enquiries for branded and generic supply. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "50 mg/mL (1 × 1 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Nandrolone decanoate",
+    "strengthAndDosageForm": "50 mg/mL solution for injection",
+    "routeOfAdministration": "Intramuscular",
+    "packSizes": "1 × 1 mL ampoule",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "Inspect the container before use. Follow aseptic handling procedures.",
+    "therapeuticAreas": [
+      "Endocrinology"
+    ],
+    "therapeuticAreaSlugs": [
+      "endocrinology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

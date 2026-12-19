@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "T15",
+    "name": "Rosuvastatin 10 mg Tablets",
+    "slug": "rosuvastatin-10-mg-tablets-t15",
+    "genericNameAndForm": "Rosuvastatin tablets.",
+    "strengthAndComposition": "5 mg, 10 mg, 20 mg or 40 mg of rosuvastatin per tablet.",
+    "therapeuticCategory": "Lipid-lowering agent",
+    "description": "Rosuvastatin reduces the production of cholesterol in the liver and increases clearance of LDL cholesterol from the blood. It is used alongside dietary measures to manage raised cholesterol and reduce cardiovascular risk in appropriately selected patients. The tablets are available in strengths of 5 mg, 10 mg, 20 mg and 40 mg. A follow-up lipid profile helps the clinician assess the response and decide whether the prescribed strength remains appropriate. The tablet provides a measured oral unit without the need to prepare a liquid. The blister presentations include 1 × 10 and 3 × 10 packs. The enclosed patient leaflet explains appropriate use and important precautions. Importers and distributors can request a quotation from Zeovus Health. Specify the destination market.",
+    "availableVariants": "5 mg, 10 mg, 20 mg or 40 mg (1 × 10 and 3 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Rosuvastatin calcium",
+    "strengthAndDosageForm": "5 mg, 10 mg, 20 mg or 40 mg tablets",
+    "routeOfAdministration": "Oral",
+    "packSizes": "1 × 10 and 3 × 10 blister packs",
+    "shelfLife": "48 months",
+    "storageConditions": "Keep in the original packaging to protect from moisture.",
+    "pharmacopoeialStandards": "IP, BP, USP, Ph. Eur.",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Do not use tablets from a damaged pack.",
+    "therapeuticAreas": [
+      "Cardiovascular care",
+      "Diabetes and metabolic health"
+    ],
+    "therapeuticAreaSlugs": [
+      "cardiovascular-care",
+      "diabetes-and-metabolic-health"
+    ],
+    "dosageForm": "Tablets"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S03",
+    "name": "Alpha-Lipoic Acid, B Vitamins and Vitamin D3 Soft Gelatin Capsules",
+    "slug": "alpha-lipoic-acid-b-vitamins-and-vitamin-d3-soft-gelatin-capsules-s03",
+    "genericNameAndForm": "Alpha-lipoic acid, B vitamins and vitamin D3 soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains alpha-lipoic acid 100 mg, vitamin B6 3 mg, vitamin D3 1000 IU, methylcobalamin 500 mcg and folic acid 1.5 mg.",
+    "therapeuticCategory": "Vitamin and antioxidant combination",
+    "description": "Alpha-lipoic acid participates in cellular energy metabolism. Methylcobalamin and vitamin B6 contribute to normal nervous system function, while folic acid supports cell division. Vitamin D3 adds a fat-soluble nutrient involved in calcium absorption. Each capsule contains alpha-lipoic acid 100 mg, vitamin B6 3 mg, vitamin D3 1000 IU, methylcobalamin 500 mcg and folic acid 1.5 mg. The individual nutrient amounts on the label make it possible to check for overlap with other supplements already in use. The 10 × 1 × 10 blister format keeps each capsule sealed until use. The printed carton identifies the strength, batch and expiry date. Importers and distributors can request a quotation from Zeovus Health. Include the pack size, destination and quantity in your request.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Alpha-lipoic acid, vitamin B6, vitamin D3, methylcobalamin and folic acid",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Alpha-lipoic acid 100 mg, vitamin B6 3 mg, vitamin D3 1000 IU, methylcobalamin 500 mcg and folic acid 1.5 mg",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 1 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

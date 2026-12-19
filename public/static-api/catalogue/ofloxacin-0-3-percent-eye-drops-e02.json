@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "E02",
+    "name": "Ofloxacin 0.3% Eye Drops",
+    "slug": "ofloxacin-0-3-percent-eye-drops-e02",
+    "genericNameAndForm": "Ofloxacin eye drops.",
+    "strengthAndComposition": "Ofloxacin 0.3% w/v.",
+    "therapeuticCategory": "Ophthalmic fluoroquinolone",
+    "description": "Ofloxacin is used for external eye infections caused by susceptible bacteria. It interferes with bacterial DNA replication. The topical preparation delivers the antibacterial agent to the ocular surface and is selected according to the nature of the infection. Ofloxacin is supplied as eye drops at a strength of 0.3%. Bacterial eye infections can resemble viral or allergic conditions, so the cause of redness matters when selecting therapy. The ophthalmic bottle has a narrow tip that allows the preparation to be dispensed in drops. The 1 × 5 mL dropper bottle is packed in a printed carton. The opening date helps users track the permitted period of use. Zeovus Health welcomes enquiries for branded and generic supply. Specify the order quantity.",
+    "availableVariants": "0.3% w/v (1 × 5 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ofloxacin",
+    "strengthAndDosageForm": "0.3% w/v eye drops",
+    "routeOfAdministration": "Ophthalmic",
+    "packSizes": "1 × 5 mL dropper bottle",
+    "shelfLife": "24 months",
+    "storageConditions": "Store at or below 25°C in the original packaging.",
+    "pharmacopoeialStandards": "IP, BP, USP",
+    "primaryPackaging": "Sterile multidose dropper bottle with a screw cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Avoid touching the dropper tip. Replace the cap promptly after use.",
+    "therapeuticAreas": [
+      "Eye care",
+      "Anti-infectives"
+    ],
+    "therapeuticAreaSlugs": [
+      "eye-care",
+      "anti-infectives"
+    ],
+    "dosageForm": "Eye drops"
+  }
+}

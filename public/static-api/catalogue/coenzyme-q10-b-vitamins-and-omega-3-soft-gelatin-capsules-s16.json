@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S16",
+    "name": "Coenzyme Q10, B Vitamins and Omega-3 Soft Gelatin Capsules",
+    "slug": "coenzyme-q10-b-vitamins-and-omega-3-soft-gelatin-capsules-s16",
+    "genericNameAndForm": "Coenzyme Q10, B vitamins and omega-3 soft gelatin capsules.",
+    "strengthAndComposition": "Each capsule contains ubidecarenone 50 mg, methylcobalamin 1500 mcg, alpha-lipoic acid 100 mg, benfotiamine 150 mg, EPA 90 mg and DHA 60 mg from fish oil.",
+    "therapeuticCategory": "Coenzyme and fatty acid combination",
+    "description": "Ubidecarenone, also called coenzyme Q10, participates in mitochondrial energy production. Fish oil supplies EPA and DHA in separately measured amounts. Benfotiamine, methylcobalamin and alpha-lipoic acid complete the formula, combining water-soluble vitamin derivatives with lipid-based ingredients. Each capsule provides 50 mg of coenzyme Q10 and 150 mg of benfotiamine alongside the other ingredients. When several supplements are used together, the amount of each nutrient from all sources contributes to the total intake. The soft gelatin shell encloses a premeasured fill for oral use. Each capsule is sealed separately in a 10 × 1 × 10 blister pack. The printed carton identifies the strength, batch and expiry date. Contact Zeovus Health for branded or generic supply options. Please include the quantity required.",
+    "availableVariants": "Soft Gelatin Capsules (10 × 1 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Ubidecarenone, methylcobalamin, alpha-lipoic acid, benfotiamine and fish oil providing EPA and DHA",
+    "strengthAndDosageForm": "Soft gelatin capsules containing Ubidecarenone 50 mg, methylcobalamin 1500 mcg, alpha-lipoic acid 100 mg, benfotiamine 150 mg, EPA 90 mg and DHA 60 mg from fish oil",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 1 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "IP, BP, USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "S02",
+    "name": "Vitamin E 1000 IU Soft Gelatin Capsules",
+    "slug": "vitamin-e-1000-iu-soft-gelatin-capsules-s02",
+    "genericNameAndForm": "Vitamin E soft gelatin capsules.",
+    "strengthAndComposition": "1000 IU of vitamin E per capsule.",
+    "therapeuticCategory": "Vitamin E preparation",
+    "description": "Vitamin E is a fat-soluble nutrient that helps protect cell membranes against oxidative damage. This high-strength presentation expresses vitamin activity in international units. The chemical form of vitamin E determines the corresponding amount in milligrams. Each capsule contains 1000 IU of vitamin E. Vitamin E can affect bleeding risk at high intakes, particularly in people who also receive medicines that reduce blood clotting. The soft gelatin shell holds a measured quantity of the preparation. Each capsule is sealed separately in a 10 × 10 blister pack. The outer carton displays the strength and the number of units supplied. Pharmaceutical distributors, hospital procurement teams and importers can contact Zeovus Health for a branded or generic supply quotation. Specify the destination market.",
+    "availableVariants": "1000 IU (10 × 10)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Vitamin E",
+    "strengthAndDosageForm": "1000 IU soft gelatin capsules",
+    "routeOfAdministration": "Oral",
+    "packSizes": "10 × 10 blister packs",
+    "shelfLife": "",
+    "storageConditions": "Keep in the original packaging in a dry place away from direct sunlight.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Sealed blister strips.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Handle gently to avoid puncturing the soft capsule shell.",
+    "therapeuticAreas": [
+      "Nutrition and antioxidants"
+    ],
+    "therapeuticAreaSlugs": [
+      "nutrition-and-antioxidants"
+    ],
+    "dosageForm": "Softgels"
+  }
+}

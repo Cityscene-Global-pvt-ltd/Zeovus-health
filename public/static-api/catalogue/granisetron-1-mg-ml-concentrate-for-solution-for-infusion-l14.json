@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "data": {
+    "productId": "L14",
+    "name": "Granisetron 1 mg/mL Concentrate for Solution for Infusion",
+    "slug": "granisetron-1-mg-ml-concentrate-for-solution-for-infusion-l14",
+    "genericNameAndForm": "Granisetron concentrate for solution for infusion.",
+    "strengthAndComposition": "Granisetron 1 mg/mL.",
+    "therapeuticCategory": "5-HT3 receptor antagonist",
+    "description": "Granisetron helps prevent and control nausea and vomiting associated with certain cancer treatments. It blocks serotonin at 5-HT3 receptors involved in the vomiting reflex. The injectable formulation provides a parenteral option when oral treatment is unsuitable. The concentrate for solution for infusion contains 1 mg/mL of granisetron. The smaller ampoule contains 1 mg of granisetron, while the larger 3 mL presentation supplies 3 mg at the same concentration. The label identifies the intended route of administration. The outer carton carries the batch number and expiry date. The container should remain sealed until the clinical team is ready to use it. Importers and distributors can request a quotation from Zeovus Health. Include your destination country, pack preference and estimated order quantity.",
+    "availableVariants": "1 mg/mL (1 × 1 mL and 1 × 3 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Granisetron hydrochloride",
+    "strengthAndDosageForm": "1 mg/mL concentrate for solution for infusion",
+    "routeOfAdministration": "Intravenous",
+    "packSizes": "1 × 1 mL and 1 × 3 mL ampoules",
+    "shelfLife": "36 months",
+    "storageConditions": "Keep in the original packaging until use.",
+    "pharmacopoeialStandards": "BP, Ph. Eur.",
+    "primaryPackaging": "Sealed glass ampoule.",
+    "secondaryPackaging": "Printed carton with a prescribing information leaflet.",
+    "specialHandling": "For professional dilution and infusion according to the prescribing information.",
+    "therapeuticAreas": [
+      "Gastroenterology",
+      "Oncology"
+    ],
+    "therapeuticAreaSlugs": [
+      "gastroenterology",
+      "oncology"
+    ],
+    "dosageForm": "Injectables (liquid)"
+  }
+}

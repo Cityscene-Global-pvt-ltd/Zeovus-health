@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": {
+    "productId": "N08",
+    "name": "Oxymetazoline Hydrochloride 0.025% or 0.05% w/v Nasal Drops",
+    "slug": "oxymetazoline-hydrochloride-0-025-percent-or-0-05-percent-w-v-nasal-drops-n08",
+    "genericNameAndForm": "Oxymetazoline hydrochloride nasal drops.",
+    "strengthAndComposition": "Oxymetazoline hydrochloride 0.025% or 0.05% w/v.",
+    "therapeuticCategory": "Nasal decongestant",
+    "description": "Oxymetazoline narrows blood vessels in the nasal lining, reducing swelling and providing short-term relief of congestion. The appropriate concentration depends on the age group and authorised product instructions. Prolonged use can lead to rebound congestion. The available strengths are 0.025% or 0.05% w/v. The label identifies the intended age group and the maximum period of continuous use for the particular strength of nasal drops. The preparation acts through the nasal route and is supplied in a bottle with a dedicated applicator. The bottle comes in a 1 × 10 mL presentation. The protective cap helps keep the applicator clean between uses. Zeovus Health welcomes enquiries for branded and generic supply. Include the destination market and required quantity with your enquiry.",
+    "availableVariants": "0.025% or 0.05% w/v (1 × 10 mL)",
+    "supplyOptions": "Contact Zeovus Health for a branded or generic supply quote.",
+    "api": "Oxymetazoline hydrochloride",
+    "strengthAndDosageForm": "0.025% or 0.05% w/v nasal drops",
+    "routeOfAdministration": "Intranasal",
+    "packSizes": "1 × 10 mL bottle",
+    "shelfLife": "36 months",
+    "storageConditions": "Store at or below 30°C in the original packaging.",
+    "pharmacopoeialStandards": "USP",
+    "primaryPackaging": "Squeeze bottle with a nasal dropper tip and cap.",
+    "secondaryPackaging": "Printed carton with a patient information leaflet.",
+    "specialHandling": "Keep the applicator clean. Do not share the bottle.",
+    "therapeuticAreas": [
+      "Respiratory care"
+    ],
+    "therapeuticAreaSlugs": [
+      "respiratory-care"
+    ],
+    "dosageForm": "Nasal drops"
+  }
+}
