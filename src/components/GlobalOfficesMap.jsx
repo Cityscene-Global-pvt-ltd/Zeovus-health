@@ -14,8 +14,8 @@ const OFFICES = [
       'Royal Palms Estate, Aarey Milk Colony',
       'Goregaon (East), Mumbai - 400065, India',
     ],
-    // Exact Natural Earth Equirectangular projection for Mumbai (72.88E, 19.08N)
-    pinX: 693.9,
+    // Exact Equirectangular [-180,180] projection for Mumbai (72.88E, 19.08N)
+    pinX: 702.4,
     pinY: 213.3,
     backdrop: 'from-[#071D49] via-[#00356B] to-[#004C97]',
     landmarkLabel: 'Mumbai Headquarters',
@@ -31,8 +31,8 @@ const OFFICES = [
       'Tampa, Florida 33626',
       'USA',
     ],
-    // Exact Natural Earth Equirectangular projection for Tampa (82.46W, 27.95N)
-    pinX: 250.1,
+    // Exact Equirectangular [-180,180] projection for Tampa (82.46W, 27.95N)
+    pinX: 271.0,
     pinY: 184.2,
     backdrop: 'from-[#071D49] via-[#00356B] to-[#0066CC]',
     landmarkLabel: 'North America Desk',
@@ -48,8 +48,8 @@ const OFFICES = [
       'Doha',
       'Qatar',
     ],
-    // Exact Natural Earth Equirectangular projection for Doha (51.53E, 25.29N)
-    pinX: 632.9,
+    // Exact Equirectangular [-180,180] projection for Doha (51.53E, 25.29N)
+    pinX: 643.1,
     pinY: 192.9,
     backdrop: 'from-[#071D49] via-[#0B3B75] to-[#0057A8]',
     landmarkLabel: 'Middle East Desk',
